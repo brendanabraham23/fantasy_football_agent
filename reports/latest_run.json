@@ -5,7 +5,7 @@
   "league_id": "1389327094277767168",
   "season": 2026,
   "week": 12,
-  "generated_at": "2026-11-29T20:46:49+00:00",
+  "generated_at": "2026-11-29T22:16:43+00:00",
   "options": {
    "news": true,
    "weather": true
@@ -254,7 +254,7 @@
    "mult_sentiment": 1.006,
    "base": 19.47,
    "adj": 19.04,
-   "trending_adds": 68037,
+   "trending_adds": 70512,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -459,7 +459,7 @@
    "def_ratio": 1.24,
    "implied": 20.5,
    "weather": "Indoors",
-   "sentiment": 0.229,
+   "sentiment": 0.169,
    "n_articles": 15,
    "headlines": [
     [
@@ -468,24 +468,40 @@
      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRDFfU1B2Z0Q1b0x3Zzd3c3JuYjFZNk1LcWthQXBubzIwa05CVU1wWUlTRVVoLW42SzdRZ2JpMkRGWGV1d201ZUFiMl9scjVCLXp5U251RFhfRHIxdGxTb2N0NFQ3SURkWWJHR0VlRm1oSkwzbndDaFl1ODVSVEhfVU9SWEV4TmZHaWlB?oc=5"
     ],
     [
-     "Joe Milton's breakout game hands the Eagles a tricky offseason quarterback call with options on the horizon - A to Z Sports",
-     0.6,
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWI1dWpNT2lKajJfLWdhVWNGdEppZlBUZU9panhRVXdCXzVFVHU5ejBNbTgtd0dlTDk0aUFPQl9OZ3A0SU4yaWozay1RUVl0Ym5EeDNmc3BjekxfQVBSYjE5R0t6T09DSC1Yd25XUm5DcXdwQmM2Ukx3MEs2TmtsNERmYUJNeFBXdWY1a2ItRQ?oc=5"
-    ],
-    [
      "Joe Milton showed Eagles more than a big arm in comeback win over Cowboys - Yahoo Sports",
      0.5,
      "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN2hlQmdXRm0yb3owdnhQRmJqX09TVWFuU2IySTNUcjB0Z2txUzFrMlVNdHhaVHhnQjE1VUdvam0zTVZhRkZNZVFYZUFtZnA4REN1Rk1RRG5WTTdBRXNWRDJFbkkxMmZYRG9Dam5EbXhTcFoyS3JDMkxUM2J4MV9aTmNaT1BxN3VKRlE?oc=5"
+    ],
+    [
+     "Eagles News: \u201cJoe Milton showed he has the potential to be an NFL starter\u201d - Bleeding Green Nation",
+     0.4,
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjhLSjJhN0dPT3ZwRWxOZEZkRW96MmlFUlJkaGhBVGRMbTMxSVRXejMtaFExdlFmT0JTVEVwUFRMZUl0N3hSTUZTUG5jbWYyQjh6UG10ZVgxU3ZHdVJzRVl2ZGhiQnJ0ZFBXUEhNZEUxX25kY2R4Z0FSWmRVVW9meWlHUmsxVUFldlpBT09YVXgySGM5dFExazBjeHNPekp4cHFCbXV3RkppbUVwb3RwOXg0R1FzZkNDdGZN?oc=5"
     ]
    ],
    "articles": [
     {
-     "title": "Joe Milton resisted leaving Cowboys after being signed by Eagles but may have found a home in Philly",
+     "title": "Joe Milton Didn't Want To Join Eagles, Jay Glazer Reveals After Thanksgiving Win - FOX Sports",
+     "score": 0.0,
+     "source": "FOX Sports",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRlEzUXl1Y3o0dWNaVW1WLWVwSTNnOWpLMGM3NTdmbHd2M1UyMXJxMHFZekF1TTQtQlVrRDM4ZnY4MGlmNnpSakFGNEtZYTZSNUx5NmlCMXhBZFNlSHdQY2NBNFVqT09JWmFJTjNBaTkyWTgzVHF5M1VZTlE0cXRneVVuSUpPdHBqXy01OHljNmVsb2k40gGUAUFVX3lxTE9BUXdVZUVsN2FGRUdIVHRoZVN3Z0Z0NlIxbU81VUhLQWtDX05qekVaaVNDc0RkOTNwUUx2c0dCUFRRWGgxb2dONVBhYXN5TWw3RUVlY1R6Z1FHSk53Y0ZGVjgyeER3dTBHbExVY1BVU0I5UHU2RGdVVjl3WjBzSVllOFo0NFYtQVZXTUNFTEg5bnhrYW0?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-29T18:48:35+00:00"
+    },
+    {
+     "title": "Joe Milton resisted leaving Cowboys after being signed by Eagles but may have found a home in Philly - CBS Sports",
      "score": 0.05,
-     "source": "www.cbssports.com",
-     "link": "https://www.cbssports.com/nfl/news/eagles-joe-milton-resisted-leaving-cowboys-thanksgiving-comeback/",
+     "source": "CBS Sports",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXVhb1dZSHlTa1FrUlRVNDB0dEVMa3JURDRBOVVJdHNzSjdnQUNPdHhfOWlyd2dtWF9iT29YUTdvbDM5R0NwdmlKdW5SWnF6MEl3bTRxQjZkSGVmQVZHcFc5eEJqcGEzRGJfVS12TFFMVVIta3N2a1BSUjR0TVNSTGVURVhTLTdsUE1hbTFQa25iNHhzVldhSm40YW1ZUGVZY3c?oc=5",
      "scorer": "llm",
      "published": "2026-11-29T18:18:41+00:00"
+    },
+    {
+     "title": "Eagles Get Projected Cost Of Keeping Joe Milton As Jalen Hurts\u2019 Backup - Yahoo Sports",
+     "score": 0.0,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa3oxVkR5WVRQalFqeVFNZGxWcFA5ZFBZanY4aUNseXZyWWszRWxreHF1cElOT3NVWnVEOUlsS2VhMTNrMldvcVVhMWt5cUF0VHZoVklBdVd1NmFOWG4xYnlUWnlMVzJIb21zaWF1SGtRWFd6bHJ0NXdsd3hwX3hFLTU1V1Z6c0lXZ3pzQnA3UQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-29T18:14:29+00:00"
     },
     {
      "title": "Eagles News: \u201cJoe Milton showed he has the potential to be an NFL starter\u201d - Bleeding Green Nation",
@@ -536,10 +552,10 @@
      "published": "2026-11-28T23:33:00+00:00"
     },
     {
-     "title": "Former Vols QB Joe Milton wants you to stop using one of his most well-known nicknames because he \u2018disdains' it - Yahoo Sports",
+     "title": "Former Vols QB Joe Milton wants you to stop using one of his most well-known nicknames because he 'disdains' it - A to Z Sports",
      "score": 0.0,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQTR6Vlhnc2hpT0JVdzZHVWs4Q25aMXZlc2k2eC10VWN2OGVrRGtEUERITGQwVWtURmtRSU5mTWstME1neGlNc19BZWtYUzhjcmI2eWR2UXVoZE85bTF3RDljUWMtTi0tVURkWEY3aHFDWGFvNDZUS2VDaE1iYU43TnNmWHk?oc=5",
+     "source": "A to Z Sports",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa2I2czEzY2E2V28zUHBLZUVSaHl3bmRLMDR3UHRselpZOFd6cFhHWnRMTzVsWlhJOWxDMzg4Q0dVcnU2dEV2UngySDRqN204bXZFOThwcTZMcGNUbUt0a2lSSkFYZ2l0Qk00LUdaajlQZ2JWXzVrbkZ4Q2lfQmV5V0NKQXI4TWxXZVA5UlBRbTVKM0JJTVlvV1FXeExBYjQwTzNLSmdLNzdtWkdLN2JFUnRvNFAwZC1acXc?oc=5",
      "scorer": "llm",
      "published": "2026-11-28T22:41:59+00:00"
     },
@@ -552,12 +568,20 @@
      "published": "2026-11-28T22:00:39+00:00"
     },
     {
-     "title": "Yes, Joe Milton's Thanksgiving performance vs. Cowboys is an indictment on the Titans, but not one on QB Cam Ward - A to Z Sports",
+     "title": "Yes, Joe Milton's Thanksgiving performance vs. Cowboys is an indictment on the Titans, but not one on QB Cam Ward - Yahoo Sports",
      "score": 0.1,
-     "source": "A to Z Sports",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUy1McmU2MzI2RE12dW50c05LWF9jcVJSZnlRYUlMZVhmSkRLd2hGRWc1ZHpxclNEYjVqdmpOTUN2b3NGS2RvNVpnZmdaeXI3dXNfamJsYXNFemZkN1ZxaVdxODZUMzdaR1JEYm8xdm9uTk1iSDc4TF9TMmFvc1VFZlFXV3hja1lFcldaRGN4VUlFWHlzTnMw?oc=5",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUlkta0pTUGRQUy1xODhHdTNIaDFXU2R1STNiZzRLa0s0ZVBIYi1Yd01yVFp4YXNqRURXVWl4alRfMW1jNDdqU1h3OEp3bTdBU2RhVlR5bTJ4MVpIMkhFN0xHd3hzRU5ZNE9PUHhRSEdTTWJyb3NSYm1kelFwTDRXakl1cWlBTEJQeFVMY045S1MtUEMyb0dvTw?oc=5",
      "scorer": "llm",
      "published": "2026-11-28T21:43:20+00:00"
+    },
+    {
+     "title": "Can't-Miss Play: Joe Milton III's ridiculous 24-yard TD pass to Lemon cuts Cowboys' lead to 38-36 - NFL.com",
+     "score": 0.2,
+     "source": "NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkFtSHJ5b1QxYllmWk5nVHZ1b1ZRY2lmRTF3R2FmVlBCcnd3NWJhZXhfWThlSGR6SFhVTVI4QlZJSlhWODZlRU9UNWp1bko1YlJRblpjbnlMbGo1eXYwbEl2ek5Dalp5OTNINHQxVGxmSmpBWUNIX1BqOHJjSUNvdEZPQ2pEUnhMc215RWgzYWFHMlU3bHJNQ0hsUjBlNUJNM3R0amp6RE9abkVmYTVVQkFib291RG1Ocm9DbE9XTQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-28T20:33:26+00:00"
     },
     {
      "title": "Cowboys Called Out For Joe Milton \u2018Miscalculation\u2019 After Eagles\u2019 Big Win - Yahoo Sports",
@@ -574,39 +598,15 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0RUN2NJTjJRNDJUUXJTRTViUk45bThOV0pHTElBRFI2YU15eEhGaDBzLTlkZ09ZS0hFRHVGdjRnWFJGaGM5NnVvRXgwc2tjOEJsZ3lTUkdYQjM3aW1NNzNGN3JRZHRtRnZPTFhHWE5pdzROZU1DQjV3QXZFREhWTWhUY0VCMk1SaGE5T1I5ZjlHU3ZSRDBxWWZ0ckVHcUIydmlzQkw5ckJQb09OOHc?oc=5",
      "scorer": "llm",
      "published": "2026-11-28T20:03:20+00:00"
-    },
-    {
-     "title": "Joe Milton's favorite Week 12 moment didn't involve his touchdowns - Yahoo Sports",
-     "score": 0.2,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdFlxTzN5MlQ4WEh5dThRcjk2aGNCXzFlQTFWc2pyUmZiZUJXQXUwdWJTRkhPNjU0VGY2X2ZSNkJrSUZ0YW5FUXFyaUVOeUd2bEpzNTFVMmRXNlZnQVFxUjh6cEdqMWotVXdNVW03eFU4bUVzaHVVRmdKdXlJdHBMLWg1QUtlUWU5?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-28T18:50:27+00:00"
-    },
-    {
-     "title": "Eagles Have No Reason to Give Anyone But Joe Milton Chance to See What He Has - Yahoo Sports",
-     "score": 0.5,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS0xxX0M2VUQyUmxFc0RTbTFkX1ZXU3JMSnh0Q3ZpMFRhZFFMdWFMaDNaTnJPZGNIanExMl94MVRBWUdvUGJMLWFtSkEyak12NWVCNGFqakJnV1J4TmdsckJndlAxQnlGN0pCWlFlekN1cHYyQVpuYTVaR1p6VDVEQ2s4T2xxMXM?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-28T16:53:17+00:00"
-    },
-    {
-     "title": "Joe Milton's breakout game hands the Eagles a tricky offseason quarterback call with options on the horizon - A to Z Sports",
-     "score": 0.6,
-     "source": "A to Z Sports",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWI1dWpNT2lKajJfLWdhVWNGdEppZlBUZU9panhRVXdCXzVFVHU5ejBNbTgtd0dlTDk0aUFPQl9OZ3A0SU4yaWozay1RUVl0Ym5EeDNmc3BjekxfQVBSYjE5R0t6T09DSC1Yd25XUm5DcXdwQmM2Ukx3MEs2TmtsNERmYUJNeFBXdWY1a2ItRQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-28T12:00:00+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 1.086,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.018,
+   "mult_sentiment": 1.014,
    "base": 16.312,
-   "adj": 18.03,
-   "trending_adds": 122812,
+   "adj": 17.96,
+   "trending_adds": 122064,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -1486,7 +1486,7 @@
    "mult_sentiment": 1.001,
    "base": 15.532,
    "adj": 12.66,
-   "trending_adds": 103496,
+   "trending_adds": 105176,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -2014,7 +2014,7 @@
    "mult_sentiment": 1.026,
    "base": 11.934,
    "adj": 11.2,
-   "trending_adds": 530298,
+   "trending_adds": 533232,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -2190,7 +2190,7 @@
    "mult_sentiment": 1.005,
    "base": 9.966999999999999,
    "adj": 10.95,
-   "trending_adds": 65965,
+   "trending_adds": 62095,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2307,7 +2307,7 @@
    "mult_sentiment": 1.0,
    "base": 8.567,
    "adj": 10.28,
-   "trending_adds": 336684,
+   "trending_adds": 314102,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2346,7 +2346,7 @@
    "mult_sentiment": 1.0,
    "base": 8.206999999999999,
    "adj": 9.85,
-   "trending_adds": 56240,
+   "trending_adds": 54528,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2385,7 +2385,7 @@
    "mult_sentiment": 1.0,
    "base": 8.687999999999999,
    "adj": 9.77,
-   "trending_adds": 57092,
+   "trending_adds": 55188,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -2502,7 +2502,7 @@
    "mult_sentiment": 1.0,
    "base": 7.680999999999999,
    "adj": 8.51,
-   "trending_adds": 113292,
+   "trending_adds": 108912,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2580,7 +2580,7 @@
    "mult_sentiment": 1.0,
    "base": 8.94,
    "adj": 8.46,
-   "trending_adds": 64548,
+   "trending_adds": 60669,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -2658,7 +2658,7 @@
    "mult_sentiment": 1.0,
    "base": 7.564,
    "adj": 8.28,
-   "trending_adds": 42714,
+   "trending_adds": 43101,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2736,7 +2736,7 @@
    "mult_sentiment": 1.0,
    "base": 8.145,
    "adj": 8.24,
-   "trending_adds": 0,
+   "trending_adds": 30976,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -2814,7 +2814,7 @@
    "mult_sentiment": 1.0,
    "base": 10.197999999999999,
    "adj": 8.16,
-   "trending_adds": 63515,
+   "trending_adds": 63795,
    "slot": null,
    "notes": [],
    "matchup_grade": "F",
@@ -2892,7 +2892,7 @@
    "mult_sentiment": 1.0,
    "base": 7.774999999999999,
    "adj": 7.83,
-   "trending_adds": 40830,
+   "trending_adds": 53040,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -2931,7 +2931,7 @@
    "mult_sentiment": 1.0,
    "base": 6.393,
    "adj": 7.67,
-   "trending_adds": 364240,
+   "trending_adds": 324260,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -3243,7 +3243,7 @@
    "mult_sentiment": 1.0,
    "base": 7.590999999999999,
    "adj": 7.3,
-   "trending_adds": 70080,
+   "trending_adds": 75612,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -3282,7 +3282,7 @@
    "mult_sentiment": 1.0,
    "base": 7.193,
    "adj": 7.09,
-   "trending_adds": 33126,
+   "trending_adds": 29766,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -3321,7 +3321,7 @@
    "mult_sentiment": 1.0,
    "base": 6.948,
    "adj": 7.08,
-   "trending_adds": 38250,
+   "trending_adds": 45279,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -3399,7 +3399,7 @@
    "mult_sentiment": 1.0,
    "base": 7.941,
    "adj": 7.02,
-   "trending_adds": 49535,
+   "trending_adds": 50230,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -3633,7 +3633,7 @@
    "mult_sentiment": 1.0,
    "base": 7.118,
    "adj": 6.29,
-   "trending_adds": 206235,
+   "trending_adds": 227664,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -3828,7 +3828,7 @@
    "mult_sentiment": 1.0,
    "base": 5.451,
    "adj": 5.94,
-   "trending_adds": 70893,
+   "trending_adds": 69120,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -4023,7 +4023,7 @@
    "mult_sentiment": 1.0,
    "base": 4.444999999999999,
    "adj": 5.33,
-   "trending_adds": 39048,
+   "trending_adds": 37412,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -4142,7 +4142,7 @@
    "mult_sentiment": 1.0,
    "base": 4.648,
    "adj": 4.31,
-   "trending_adds": 68562,
+   "trending_adds": 69201,
    "slot": null,
    "notes": [
     "Questionable (Thumb)"
@@ -4222,7 +4222,7 @@
    "mult_sentiment": 1.0,
    "base": 2.9749999999999996,
    "adj": 3.57,
-   "trending_adds": 291935,
+   "trending_adds": 277508,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -5753,7 +5753,7 @@
    "mult_sentiment": 0.998,
    "base": 8.835999999999999,
    "adj": 9.01,
-   "trending_adds": 275328,
+   "trending_adds": 303129,
    "slot": "TE",
    "notes": [],
    "matchup_grade": "B",
@@ -6550,15 +6550,15 @@
    "ros_gain": 14.87,
    "drop_id": "13346",
    "bid": "$9 of $40",
-   "score": 11.67,
+   "score": 11.7,
    "bid_detail": {
     "value": 29.7,
     "horizon": 2,
     "rivals": 1,
     "teams": 11,
     "rival_max_budget": 35,
-    "trending_adds": 68037,
-    "pct": 0.214
+    "trending_adds": 70512,
+    "pct": 0.215
    }
   },
   {
@@ -6567,14 +6567,14 @@
    "ros_gain": 10.96,
    "drop_id": "13346",
    "bid": "$7 of $40",
-   "score": 10.13,
+   "score": 10.15,
    "bid_detail": {
     "value": 21.9,
     "horizon": 2,
     "rivals": 0,
     "teams": 11,
     "rival_max_budget": null,
-    "trending_adds": 103496,
+    "trending_adds": 105176,
     "pct": 0.177
    }
   },
@@ -6584,14 +6584,14 @@
    "ros_gain": 10.28,
    "drop_id": "13346",
    "bid": "$7 of $40",
-   "score": 9.96,
+   "score": 9.95,
    "bid_detail": {
     "value": 20.6,
     "horizon": 2,
     "rivals": 0,
     "teams": 11,
     "rival_max_budget": null,
-    "trending_adds": 122812,
+    "trending_adds": 122064,
     "pct": 0.174
    }
   },
@@ -6601,14 +6601,14 @@
    "ros_gain": 4.61,
    "drop_id": "13346",
    "bid": "$5 of $40",
-   "score": 8.58,
+   "score": 8.59,
    "bid_detail": {
     "value": 9.2,
     "horizon": 2,
     "rivals": 0,
     "teams": 11,
     "rival_max_budget": null,
-    "trending_adds": 530298,
+    "trending_adds": 533232,
     "pct": 0.119
    }
   },
@@ -6635,15 +6635,15 @@
    "ros_gain": 4.21,
    "drop_id": "13346",
    "bid": "$6 of $40",
-   "score": 8.4,
+   "score": 8.33,
    "bid_detail": {
     "value": 8.9,
     "horizon": 2,
     "rivals": 4,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 336684,
-    "pct": 0.139
+    "trending_adds": 314102,
+    "pct": 0.138
    }
   },
   {
@@ -6652,15 +6652,32 @@
    "ros_gain": 6.53,
    "drop_id": "13346",
    "bid": "$6 of $40",
-   "score": 7.45,
+   "score": 7.39,
    "bid_detail": {
     "value": 13.1,
     "horizon": 2,
     "rivals": 4,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 64548,
-    "pct": 0.158
+    "trending_adds": 60669,
+    "pct": 0.157
+   }
+  },
+  {
+   "player_id": "6650",
+   "weekly_gain": 0.0,
+   "ros_gain": 7.67,
+   "drop_id": null,
+   "bid": "$7 of $40",
+   "score": 7.3,
+   "bid_detail": {
+    "value": 15.3,
+    "horizon": 2,
+    "rivals": 6,
+    "teams": 11,
+    "rival_max_budget": 100,
+    "trending_adds": 30976,
+    "pct": 0.185
    }
   },
   {
@@ -6686,32 +6703,15 @@
    "ros_gain": 4.69,
    "drop_id": "13346",
    "bid": "$4 of $40",
-   "score": 6.41,
+   "score": 6.37,
    "bid_detail": {
     "value": 9.4,
     "horizon": 2,
     "rivals": 2,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 57092,
-    "pct": 0.108
-   }
-  },
-  {
-   "player_id": "4993",
-   "weekly_gain": 0.84,
-   "ros_gain": 3.0,
-   "drop_id": "13346",
-   "bid": "$5 of $40",
-   "score": 6.39,
-   "bid_detail": {
-    "value": 6.8,
-    "horizon": 2,
-    "rivals": 9,
-    "teams": 11,
-    "rival_max_budget": 100,
-    "trending_adds": 56240,
-    "pct": 0.125
+    "trending_adds": 55188,
+    "pct": 0.107
    }
   }
  ],
