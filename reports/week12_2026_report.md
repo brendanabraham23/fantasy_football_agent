@@ -1,18 +1,18 @@
 # Brendobendo - Week 12, 2026
-_Refounders Football League   - generated Sun Nov 29 04:46 PM_
+_Refounders Football League   - generated Sun Nov 29 05:47 PM_
 
 ## Recommended lineup
 
 | Slot | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | QB | Jared Goff | QB | DET | vs CHI | 26.7 | 21.2 | C (19/32) | 27.5 | Indoors | +0.02 (15) | - | **29.2** |
-| RB | Bucky Irving | RB | TB | vs CAR | 20.7 | 23.8 | A (32/32) | 23.2 | 59F, wind 7mph | +0.10 (15) | - | **24.4** |
+| RB | Bucky Irving | RB | TB | vs CAR | 20.7 | 23.8 | A (32/32) | 23.2 | 62F, wind 7mph | +0.10 (15) | - | **24.4** |
 | RB | James Cook III | RB | BUF | vs KC | 17.3 | 18.5 | D (7/32) | 24.8 | - | +0.32 (15) | - | **17.7** |
 | WR | Matthew Golden | WR | GB | @ LA | 15.3 | 22.2 | F (3/32) | 20.5 | Indoors | -0.18 (15) | - | **13.8** |
-| WR | Jalen Coker | WR | CAR | @ TB | 11.2 | 5.2 | C (13/32) | 20.2 | 59F, wind 7mph | -0.00 (15) | - | **9.8** |
-| TE | Darren Waller | TE | CAR | @ TB | 8.3 | 11.5 | B (23/32) | 20.2 | 59F, wind 7mph | -0.04 (15) | - | **9.0** |
-| FLEX | Breece Hall | RB | NYJ | @ MIA | 12.6 | 15.2 | A (27/32) | 22.8 | 76F, wind 6mph | +0.04 (15) | - | **15.0** |
-| K | Drew Stevens | K | WAS | @ ARI | 8.7 | 11.0 | C (19/32) | 24.0 | 76F, wind 3mph | +0.22 (15) | - | **10.3** |
+| WR | Jalen Coker | WR | CAR | @ TB | 11.2 | 5.2 | C (13/32) | 20.2 | 62F, wind 7mph | -0.00 (15) | - | **9.8** |
+| TE | Darren Waller | TE | CAR | @ TB | 8.3 | 11.5 | B (23/32) | 20.2 | 62F, wind 7mph | -0.04 (15) | - | **9.0** |
+| FLEX | Breece Hall | RB | NYJ | @ MIA | 12.6 | 15.2 | A (27/32) | 22.8 | 76F, wind 5mph | +0.04 (15) | - | **15.0** |
+| K | Drew Stevens | K | WAS | @ ARI | 8.8 | 11.0 | C (19/32) | 24.0 | 76F, wind 3mph | +0.22 (15) | - | **10.4** |
 | DEF | Denver Broncos | DEF | DEN | @ PIT | 8.4 | 11.5 | - (-) | 20.5 | - | +0.00 (0) | - | **10.6** |
 
 Projected lineup total (adjusted): **139.9**
@@ -20,11 +20,11 @@ Projected lineup total (adjusted): **139.9**
 ### Changes vs. your current Sleeper lineup
 
 - START **Denver Broncos** (DEF, 10.6 adj)
-- START **Matthew Golden** (WR, 13.8 adj)
 - START **Breece Hall** (RB, 15.0 adj)
+- START **Matthew Golden** (WR, 13.8 adj)
 - BENCH Buffalo Bills (DEF, 7.8 adj)
-- BENCH Denzel Boston (WR, 1.9 adj, Questionable (Toe))
-- BENCH Ashton Jeanty (RB, 11.7 adj)
+- BENCH Denzel Boston (WR, 2.0 adj, Questionable (Toe))
+- BENCH Ashton Jeanty (RB, 11.9 adj)
 
 ## Injury and bye alerts
 
@@ -42,32 +42,32 @@ Projected lineup total (adjusted): **139.9**
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Bucky Irving | RB | TB | vs CAR | 20.7 | 23.8 | A (32/32) | 23.2 | 59F, wind 7mph | +0.10 (15) | - | **24.4** |
+| 1 | Bucky Irving | RB | TB | vs CAR | 20.7 | 23.8 | A (32/32) | 23.2 | 62F, wind 7mph | +0.10 (15) | - | **24.4** |
 | 2 | James Cook III | RB | BUF | vs KC | 17.3 | 18.5 | D (7/32) | 24.8 | - | +0.32 (15) | - | **17.7** |
-| 3 | Breece Hall | RB | NYJ | @ MIA | 12.6 | 15.2 | A (27/32) | 22.8 | 76F, wind 6mph | +0.04 (15) | - | **15.0** |
-| 4 | Ashton Jeanty | RB | LV | @ CLE | 12.7 | 15.1 | D (12/32) | 16.2 | 47F, wind 6mph, rain 92% | +0.14 (15) | - | **11.7** |
+| 3 | Breece Hall | RB | NYJ | @ MIA | 12.6 | 15.2 | A (27/32) | 22.8 | 76F, wind 5mph | +0.04 (15) | - | **15.0** |
+| 4 | Ashton Jeanty | RB | LV | @ CLE | 13.4 | 15.1 | D (12/32) | 16.2 | 47F, wind 9mph, rain 100% | +0.14 (15) | - | **11.9** |
 
 ### WR
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Matthew Golden | WR | GB | @ LA | 15.3 | 22.2 | F (3/32) | 20.5 | Indoors | -0.18 (15) | - | **13.8** |
-| 2 | Jalen Coker | WR | CAR | @ TB | 11.2 | 5.2 | C (13/32) | 20.2 | 59F, wind 7mph | -0.00 (15) | - | **9.8** |
-| 3 | Devaughn Vele | WR | NO | @ CIN | 5.8 | 7.2 | D (9/32) | 19.0 | 50F, wind 12mph, rain 81% | +0.07 (15) | - | **5.7** |
-| 4 | Denzel Boston | WR | CLE | vs LV | 0.0 | 9.2 | B (23/32) | 22.2 | 47F, wind 6mph, rain 92% | -0.32 (15) | Questionable | **1.9** |
+| 2 | Jalen Coker | WR | CAR | @ TB | 11.2 | 5.2 | C (13/32) | 20.2 | 62F, wind 7mph | -0.00 (15) | - | **9.8** |
+| 3 | Devaughn Vele | WR | NO | @ CIN | 5.8 | 7.2 | D (9/32) | 19.0 | 50F, wind 9mph, rain 84% | +0.07 (15) | - | **5.7** |
+| 4 | Denzel Boston | WR | CLE | vs LV | 0.0 | 9.2 | B (23/32) | 22.2 | 47F, wind 9mph, rain 100% | -0.32 (15) | Questionable | **2.0** |
 
 ### TE
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Darren Waller | TE | CAR | @ TB | 8.3 | 11.5 | B (23/32) | 20.2 | 59F, wind 7mph | -0.04 (15) | - | **9.0** |
+| 1 | Darren Waller | TE | CAR | @ TB | 8.3 | 11.5 | B (23/32) | 20.2 | 62F, wind 7mph | -0.04 (15) | - | **9.0** |
 | 2 | Tucker Kraft | TE | GB | @ LA | 10.7 | 2.4 | D (8/32) | 20.5 | Indoors | -0.09 (15) | - | **8.1** |
 
 ### K
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Drew Stevens | K | WAS | @ ARI | 8.7 | 11.0 | C (19/32) | 24.0 | 76F, wind 3mph | +0.22 (15) | - | **10.3** |
+| 1 | Drew Stevens | K | WAS | @ ARI | 8.8 | 11.0 | C (19/32) | 24.0 | 76F, wind 3mph | +0.22 (15) | - | **10.4** |
 
 ### DEF
 
@@ -82,16 +82,16 @@ _On IR/taxi: Malik Willis (IR)_
 
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sam Darnold | QB | SEA | @ SF | 19.5 | - | +0.0 | +15.1 | 52407 | Denzel Boston | $8 of $40 |
-| Joe Milton | QB | PHI | @ DAL | 17.7 | 11.3 | +0.0 | +10.3 | 122620 | Denzel Boston | $7 of $40 |
-| Fernando Mendoza | QB | LV | @ CLE | 12.1 | 15.6 | +0.0 | +10.8 | 85592 | Denzel Boston | $7 of $40 |
+| Sam Darnold | QB | SEA | @ SF | 19.5 | - | +0.0 | +15.1 | 55245 | Denzel Boston | $8 of $40 |
+| Fernando Mendoza | QB | LV | @ CLE | 12.8 | 15.6 | +0.0 | +11.0 | 88824 | Denzel Boston | $7 of $40 |
+| Joe Milton | QB | PHI | @ DAL | 18.1 | 11.3 | +0.0 | +10.3 | 121564 | Denzel Boston | $7 of $40 |
+| Josh Cameron | WR | JAX | vs TEN | 10.3 | 8.2 | +0.5 | +4.2 | 379254 | Denzel Boston | $6 of $40 |
 | Cam Ward | QB | TEN | @ JAX | 16.2 | 27.1 | +0.0 | +17.0 | - | Denzel Boston | $4 of $40 |
-| Josh Cameron | WR | JAX | vs TEN | 10.3 | 8.2 | +0.5 | +4.2 | 363998 | Denzel Boston | $6 of $40 |
-| DJ Uiagalelei | QB | LAC | vs NE | 11.2 | 2.4 | +0.0 | +4.6 | 447426 | Denzel Boston | $5 of $40 |
-| Justice Hill | RB | BAL | @ HOU | 8.3 | 14.9 | +0.0 | +6.5 | 51174 | Denzel Boston | $6 of $40 |
-| Chase McLaughlin | K | TB | vs CAR | 8.2 | 6.5 | +0.0 | +7.7 | 24568 | - | $7 of $40 |
+| DJ Uiagalelei | QB | LAC | vs NE | 11.2 | 2.4 | +0.0 | +4.6 | 474912 | Denzel Boston | $5 of $40 |
+| Justice Hill | RB | BAL | @ HOU | 8.4 | 14.9 | +0.0 | +6.5 | 53442 | Denzel Boston | $6 of $40 |
+| Mack Hollins | WR | NE | @ LAC | 9.1 | 11.2 | +0.0 | +5.3 | 77199 | Denzel Boston | $5 of $40 |
 | Baker Mayfield | QB | TB | vs CAR | 18.7 | 17.6 | +0.0 | +13.7 | - | Denzel Boston | $4 of $40 |
-| Mack Hollins | WR | NE | @ LAC | 9.1 | 11.2 | +0.0 | +5.3 | 61737 | Denzel Boston | $5 of $40 |
+| Josh Johnson | QB | ARI | vs WAS | 13.6 | 4.8 | +0.0 | +6.6 | 27476 | Denzel Boston | $4 of $40 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
