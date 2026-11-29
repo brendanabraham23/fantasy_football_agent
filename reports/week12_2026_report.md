@@ -1,5 +1,5 @@
 # Brendobendo - Week 12, 2026
-_Refounders Football League   - generated Sun Nov 29 10:16 PM_
+_Refounders Football League   - generated Sun Nov 29 10:54 PM_
 
 ## Recommended lineup
 
@@ -19,12 +19,12 @@ Projected lineup total (adjusted): **140.2**
 
 ### Changes vs. your current Sleeper lineup
 
-- START **Matthew Golden** (WR, 13.8 adj)
-- START **Denver Broncos** (DEF, 10.5 adj)
 - START **Breece Hall** (RB, 15.2 adj)
+- START **Denver Broncos** (DEF, 10.5 adj)
+- START **Matthew Golden** (WR, 13.8 adj)
+- BENCH Buffalo Bills (DEF, 7.8 adj)
 - BENCH Denzel Boston (WR, 2.0 adj, Questionable (Toe))
 - BENCH Ashton Jeanty (RB, 11.7 adj)
-- BENCH Buffalo Bills (DEF, 7.8 adj)
 
 ## Injury and bye alerts
 
@@ -82,16 +82,16 @@ _On IR/taxi: Malik Willis (IR)_
 
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sam Darnold | QB | SEA | @ SF | 19.0 | - | +0.0 | +14.9 | 70512 | Denzel Boston | $9 of $40 |
-| Fernando Mendoza | QB | LV | @ CLE | 12.7 | 15.6 | +0.0 | +11.0 | 105176 | Denzel Boston | $7 of $40 |
-| Joe Milton | QB | PHI | @ DAL | 18.0 | 11.3 | +0.0 | +10.3 | 122064 | Denzel Boston | $7 of $40 |
-| DJ Uiagalelei | QB | LAC | vs NE | 11.2 | 2.4 | +0.0 | +4.6 | 533232 | Denzel Boston | $5 of $40 |
+| Sam Darnold | QB | SEA | @ SF | 19.0 | - | +0.0 | +14.9 | 67392 | Denzel Boston | $9 of $40 |
+| Fernando Mendoza | QB | LV | @ CLE | 12.7 | 15.6 | +0.0 | +11.0 | 97200 | Denzel Boston | $7 of $40 |
+| Joe Milton | QB | PHI | @ DAL | 18.0 | 11.3 | +0.0 | +10.3 | 121032 | Denzel Boston | $7 of $40 |
+| DJ Uiagalelei | QB | LAC | vs NE | 11.2 | 2.4 | +0.0 | +4.6 | 487323 | Denzel Boston | $5 of $40 |
 | Cam Ward | QB | TEN | @ JAX | 16.1 | 27.1 | +0.0 | +17.0 | - | Denzel Boston | $4 of $40 |
-| Josh Cameron | WR | JAX | vs TEN | 10.3 | 8.2 | +0.5 | +4.2 | 314102 | Denzel Boston | $6 of $40 |
-| Justice Hill | RB | BAL | @ HOU | 8.5 | 14.9 | +0.0 | +6.5 | 60669 | Denzel Boston | $6 of $40 |
-| Chase McLaughlin | K | TB | vs CAR | 8.2 | 6.5 | +0.0 | +7.7 | 30976 | - | $7 of $40 |
+| Josh Cameron | WR | JAX | vs TEN | 10.3 | 8.2 | +0.5 | +4.2 | 293594 | Denzel Boston | $5 of $40 |
+| Justice Hill | RB | BAL | @ HOU | 8.5 | 14.9 | +0.0 | +6.5 | 59562 | Denzel Boston | $6 of $40 |
+| Chase McLaughlin | K | TB | vs CAR | 8.2 | 6.5 | +0.0 | +7.7 | 31320 | - | $7 of $40 |
 | Baker Mayfield | QB | TB | vs CAR | 18.7 | 17.6 | +0.0 | +13.7 | - | Denzel Boston | $4 of $40 |
-| Xavier Hutchinson | WR | HOU | vs BAL | 9.8 | 10.3 | +0.0 | +4.7 | 55188 | Denzel Boston | $4 of $40 |
+| Mike Gesicki | TE | CIN | vs NO | 9.8 | 5.9 | +0.8 | +3.0 | 53348 | Denzel Boston | $5 of $40 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 

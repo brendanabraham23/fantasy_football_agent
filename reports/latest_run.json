@@ -5,7 +5,7 @@
   "league_id": "1389327094277767168",
   "season": 2026,
   "week": 12,
-  "generated_at": "2026-11-29T22:16:43+00:00",
+  "generated_at": "2026-11-29T22:54:39+00:00",
   "options": {
    "news": true,
    "weather": true
@@ -254,7 +254,7 @@
    "mult_sentiment": 1.006,
    "base": 19.47,
    "adj": 19.04,
-   "trending_adds": 70512,
+   "trending_adds": 67392,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -606,7 +606,7 @@
    "mult_sentiment": 1.014,
    "base": 16.312,
    "adj": 17.96,
-   "trending_adds": 122064,
+   "trending_adds": 121032,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -1327,7 +1327,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 15.49,
+   "proj": 15.5,
    "recent_avg": 15.63,
    "recent_games": 3,
    "usage_pts": null,
@@ -1484,13 +1484,13 @@
    "mult_matchup": 0.814,
    "mult_weather": 1.0,
    "mult_sentiment": 1.001,
-   "base": 15.532,
+   "base": 15.539,
    "adj": 12.66,
-   "trending_adds": 105176,
+   "trending_adds": 97200,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
-   "ros_value": 15.56,
+   "ros_value": 15.57,
    "group": "candidate"
   },
   "12494": {
@@ -1845,6 +1845,182 @@
    "ros_value": 8.54,
    "group": "candidate"
   },
+  "12469": {
+   "player_id": "12469",
+   "name": "Dylan Sampson",
+   "position": "RB",
+   "team": "CLE",
+   "opp": "LV",
+   "is_home": true,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 9.13,
+   "recent_avg": 7.75,
+   "recent_games": 2,
+   "usage_pts": 13.4,
+   "targets_avg": 6.0,
+   "carries_avg": 6.0,
+   "recent_form": 11.99,
+   "def_rank": 28,
+   "def_teams": 32,
+   "def_ratio": 1.19,
+   "implied": 21.75,
+   "weather": "47F, wind 13mph, rain 90%",
+   "sentiment": 0.068,
+   "n_articles": 15,
+   "headlines": [
+    [
+     "Dylan Sampson takes on bigger role, including in critical situations \u2026 \u2018I don\u2019t take that lightly\u2019 - BrownsZone with Scott Petrak -",
+     0.5,
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRml0NW12RXZONHF3Um5ZSHhOY0dPbVgwdUw5MVBLS3ljMlZPbEs1cGltZmZrYk9HTUo4R19XZHhYREFtbXRVMjZxb0QySktzSDU2c2MtZjl1WURocDMtVV9YUS1GVXdsZjNXVEJnQ3lvZUNfQzQ1ZGItekRSd0h5NkM1MlVkRHR0RUE5VXhpNF9UQ1ZWZmxhNVg4TFhsWVZvR3QxTkl1OU5Vc1o5TVVqTEFXOUpGcmlaNjBjdVRLcWFfZTl4VUhPcUU0UQ?oc=5"
+    ],
+    [
+     "NFL Week 12 fantasy sleepers: Fernando Mendoza, Dylan Sampson could produce on Sunday night - NFL.com",
+     0.4,
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTlscGU5UzlncmU5aVpyQXVxSEExbFl2Y29WUWdSM08tWlBHYmliUmpIX1lqYkI1dDJjYWJEQnpySnZoNTNFcFI0dFhkSklKM0dSbGRvMFViVjN2bTBxaExzb0ctdFNCcEFZRUY2Y29XdDZ4SElTdURkNTc4Y2pzZER1Y2ZCZ0FrS1AwS0FDaXViclppZ05TT1cweFA3OXJFMHJuUXJvVHpaaDFudldndzROYXc?oc=5"
+    ],
+    [
+     "Week 12 Fantasy Football Running Back Streamers: Chris Rodriguez, Justice Hill, Dylan Sampson, And More - Sports Illustrated",
+     0.3,
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVk2dE5SYTNaUVYtR0pwUGFaTFoyTDNkQll4bHkwWU14dGVyai1DODJOcGVtUldKREczSDBmMDdLaDN4ZHI5U2JhWHdYQ0o4SmIyc0QxX1BjNmxjc3Z1MHBIQi1raGF2d2NCa0RyYjVXTVJmYUJFYW92OVNLYnJTb1FuV210M3Z4RHAyWHNUWXpCR2VVczVnQ0MyWnVnWDI0bndrbFBQNDA4Y2NicDdhX1FTbTVtSFVSWUdvbTh6ZjFvN0xoSFhuUGN6MHN0WW1q?oc=5"
+    ]
+   ],
+   "articles": [
+    {
+     "title": "Who Should I Start for Week 12? Denzel Boston, Ashton Jeanty, KC Concepcion Jr., Quinshon Judkins, Tre Tucker, Dylan Sampson, Mike Washington Jr., Isaiah Bond, Brock Bowers - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUUtBUU16Rmd6V3MzNUIyVmF0UjBzQlhJOC1QaGFPS0pKUUc0SWZ6bFFIZF9scVdZY0tOY08yLU1zak1FOGpWcmVNb2Q0MEZSRjJfZ29LU2p3aFB2dUVtdU51bm85b19jTW1vSkRHMXVwSVVweWJheVhMYUc4WTFfZHhJeDBKZmozS1JGWXM1aWFIQTcwSHNORDJGaEkzYkUtcUh1dGRPOUpqWG1Wc1BVUEJ2Z2V3MUkyRzFsREZSSXVjVTVhM01QSWZjQ0NzWFNRY29SZXdnU2VQX19TWnVydFFlTDNVQW9xdFFVZ0hhV29QMzVfcEJadjVTeWZobktxaXhxQXUtT3JmM184WGRHOHRZWTdfTjd5WXU4NDNWRm5ydw?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-29T00:45:28+00:00"
+    },
+    {
+     "title": "Brian Thomas Jr. or Dylan Sampson: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUWhaNFlDME8zZFBmN2U0bEt3N0xBLW1VbWZ2dEJyWkd0cUNNUnlxVGdlOU1LdDhKQk9DQlktcWZhYUlHaU9rbGhMNVFFNnBJWkxqYnNHSTY5Q21wRDM4LW1iRFpCclZfNVNGd0JXa3RlVFhYTXV1akJ2a1IyblFxVExFTXNScmhTa21rTG51c1puWWE1OVhKOGlBS0RBWi00U09kTVliLXRGeGVGNTFocXFkWC1sREhQYnVz?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-28T23:11:47+00:00"
+    },
+    {
+     "title": "Corey Kiner or Dylan Sampson: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHNyemxJVFVvTVlTRFNZdUY2ZXZmYXV1QllqZG5JbkhkUk9vUzZyTFoxNTVhYnhFSy1LRE5STmttTkVwZHBRMlRSYldLRXZKLXRMMXdXVXVhektMNDFySnEwOVFKMHBRUmhSVEEwOEtyNlktd1NXVUxUaXFIZ1lsckJPNGVYbEQtNTN1dDU0bUd5LUVXRGVubzA5RGpSVTZyWUkzZWRwaWY0Nk93UnNqLUV3?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-28T07:25:17+00:00"
+    },
+    {
+     "title": "NFL Week 12 fantasy sleepers: Fernando Mendoza, Dylan Sampson could produce on Sunday night - NFL.com",
+     "score": 0.4,
+     "source": "NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTlscGU5UzlncmU5aVpyQXVxSEExbFl2Y29WUWdSM08tWlBHYmliUmpIX1lqYkI1dDJjYWJEQnpySnZoNTNFcFI0dFhkSklKM0dSbGRvMFViVjN2bTBxaExzb0ctdFNCcEFZRUY2Y29XdDZ4SElTdURkNTc4Y2pzZER1Y2ZCZ0FrS1AwS0FDaXViclppZ05TT1cweFA3OXJFMHJuUXJvVHpaaDFudldndzROYXc?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-27T18:41:14+00:00"
+    },
+    {
+     "title": "Week 12 Dylan Sampson Fantasy Start or Sit 2026 - Yahoo Sports",
+     "score": 0.0,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbml6SnRnN1MyMDVhcXRrTGRYeUN0eTVrcURBUF8ycXltSmZjREFxUVVFMThsY01EM1ZrZlhoZEdENy1UR3piZkI2MUJQTmx0Qm9QN3E2QkFPX3JZOG1hdDN1Y2h6c3J6SzVxcHdPVFZhMENMTU0xdVd5TTIzRDI0OHFKb2ZSYVdNMmZsZQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-27T18:38:49+00:00"
+    },
+    {
+     "title": "Week 12 Dylan Sampson Fantasy Start or Sit 2026 - NewsBreak: Local News & Alerts",
+     "score": 0.0,
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3BpSXNqUzJ5b2VOb2dYOTR1d1NHS1lPZnJnYWhhRG01aUozOU1qRkJObVVOZWZCTlVfQlFCRFRoOE5VUWJnb19uRnJJTXFMM3RCVXVHQXViWm1IeXc5bDktcWpSejFUX19UWlpHMGRqN2pqa1ByUkNjb0F3WTdvUG85UWFZb3VqQXgxX3VudU1xbzRlMjdLd3R2VjZWWTVnWmpsZ0xvQmlYWFVYbzNfT3U1REZ6akdxQ09nV2pKQS16MUU?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-27T18:38:49+00:00"
+    },
+    {
+     "title": "Dylan Sampson takes on bigger role, including in critical situations \u2026 \u2018I don\u2019t take that lightly\u2019 - BrownsZone with Scott Petrak -",
+     "score": 0.5,
+     "source": "BrownsZone with Scott Petrak -",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRml0NW12RXZONHF3Um5ZSHhOY0dPbVgwdUw5MVBLS3ljMlZPbEs1cGltZmZrYk9HTUo4R19XZHhYREFtbXRVMjZxb0QySktzSDU2c2MtZjl1WURocDMtVV9YUS1GVXdsZjNXVEJnQ3lvZUNfQzQ1ZGItekRSd0h5NkM1MlVkRHR0RUE5VXhpNF9UQ1ZWZmxhNVg4TFhsWVZvR3QxTkl1OU5Vc1o5TVVqTEFXOUpGcmlaNjBjdVRLcWFfZTl4VUhPcUU0UQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-27T14:45:08+00:00"
+    },
+    {
+     "title": "Dylan Sampson Week 12 Outlook - Raiders at Browns - FantasyPros",
+     "score": 0.0,
+     "source": "FantasyPros",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjlMNm54M0hQTm1HNE9vODR2Ym91VW9DcU1sdzYyRm1ERC1TcmtIeUxYcnE1UHpYS2RvNjEyeXpORENKU0ZjMXdfM2tTT3ViWndGYTkyb1V5NUJaX2JvSTVHdHVTTFBaWFVGZkJRcVF4UFRSNnlQalJWdm54YkxhVHFJRmF6Yi1tcmU00gGQAUFVX3lxTE9fZ2ZFOEJjRUxabTNiczEwa180UlNvOE5TWkVMa2t5eEtOMVpLRTZRaWFlNmdxSGY3cDU3b0cwWGNqZjBsOS1rMGhJd3dkTGU2UGpUQ1lURHJXdXZyaDRRSXlqOTdfTHVHaThCLWp6UlJXbWRNMVc3bGJLSDRFdk94ZGVZa24yLWRzbU5ueTJvVg?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-26T18:35:00+00:00"
+    },
+    {
+     "title": "Dylan Sampson Fantasy Football News, Rankings, Projections | Cleveland Browns - FantasyPros",
+     "score": 0.0,
+     "source": "FantasyPros",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zeVZ5d0JaVF84VUszeEtnSXROVVp4MThqQVdyM2pMeUthckliejRXdk85MGtGZ1VjTzJFbzdSd09yT0RQQlhHekRJUC1yUkNJaC1YalNMNjZkSWk2c1BIOVZ4TEhaakRIZmdaNmpWRExUUDB4a1dMWQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-26T08:00:00+00:00"
+    },
+    {
+     "title": "Dylan Sampson or Rhamondre Stevenson: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2NZUUlaMHhWU3JyZkowODdpZVhVZ3Q4UkgtdW02eE1sdmFlQ2JsaWRDbGs3bU9TbkhWaGZoQlljdzBFUzRod2h1blMzbHV2S3UycWx1X3lTU1dkaVJiQndDTVF0azRyUzQtSm1LYU5teExEaWI0WTAwdDByclNMUFpFZERUUXlxRDFCcEZLR2k4U09MQ3ozbER1ODZXME9xREJtUnhDMjBTZEF1RmFpbU0tZ3VKRzhnd0dyaQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-26T02:09:40+00:00"
+    },
+    {
+     "title": "CJ Daniels or Dylan Sampson: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVVZbWtsck12Y1daVTVfRUpGeFk1RERGTFJqSlVNYzdWdnpNV0FMUVJZYlpHTUo5ajk2OFlBY0VDU1ItVzlMOGpDZ0hGcUJ0bDhMLWFNSDhZMDEzTDdlbkZGNFJta25JbkczMDQtTjJQYkN1UEZuVFpIXy0tNk4xcGxla0NrcE5UQlRPVVgyNllwTUtyeFRjZlI2ZFVtYVc0bzF3a3VWU0IydGl1eS1HSw?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-26T00:19:53+00:00"
+    },
+    {
+     "title": "Dylan Sampson or Robert henry Jr.: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTFaREk2RHRSbl9FNG5WeEZQTnpaR1pIWkwxMkJ5WVNYSUFBVmN0RWU3YUdnQnNwZ285TTU5Y3ZBZTllNHd1bTc3eklVZjZvU3poNWtDaXQ0NU41UGFQSWFLQ2ZuRFEzU2Z1aDRNbjJjSHM3cm02ekp3aGNyQjV4dm4yVEs4ekhGcGF4aUROWjNNendpYzRVMjd1R0lwRmJ0UVNLaENVVlZMOTFMeThQamR5TUp3dw?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-25T20:39:48+00:00"
+    },
+    {
+     "title": "Week 12 Fantasy Football Running Back Streamers: Chris Rodriguez, Justice Hill, Dylan Sampson, And More - Sports Illustrated",
+     "score": 0.3,
+     "source": "Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVk2dE5SYTNaUVYtR0pwUGFaTFoyTDNkQll4bHkwWU14dGVyai1DODJOcGVtUldKREczSDBmMDdLaDN4ZHI5U2JhWHdYQ0o4SmIyc0QxX1BjNmxjc3Z1MHBIQi1raGF2d2NCa0RyYjVXTVJmYUJFYW92OVNLYnJTb1FuV210M3Z4RHAyWHNUWXpCR2VVczVnQ0MyWnVnWDI0bndrbFBQNDA4Y2NicDdhX1FTbTVtSFVSWUdvbTh6ZjFvN0xoSFhuUGN6MHN0WW1q?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-25T19:50:48+00:00"
+    },
+    {
+     "title": "Who Should I Start for Week 12? Quinshon Judkins, Dylan Sampson, Bucky Irving, Bam Knight, Alvin Kamara, Chris Rodriguez Jr., Kenny Gainwell, Tony Pollard, Rico Dowdle - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSDBQQVg5dlhKaGNEQUtEbDFjVzRKbnpUSWZFaW5jTGpVRHJELTlEamZVakxtMGxRWi1fMjdvTEhyWWtHNE44cEJGZ3F6Q0NFYVl1TmJQcksxMG5UMVNDdDdCRHY5NG9oa3hPbGZ3anJ1R19GMjhPQmdVYUE4cHdMaEg5bFl5UjJ1YU5tTlpQbGNlRFpMOGtQSkVEWmtHM21oM0ZSallxM1RlaDhyTWhiSE9fRnY1Y3liS3JsaDhMSjBaQXZaTzM0UFV4MWQ4RXFvZTZOa0Jfd3g3VHkxSUN5bmo5SWdORC1EemltSDdPU1Y3ZHdMYkdSV2xxUlVPX1BTT0xUVmJFZ3d1ZlJfN3pQUXFIWVMzX0IzQUwtajdRbw?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-25T19:44:55+00:00"
+    },
+    {
+     "title": "Dylan Sampson or Jashaun Corbin: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEUtRXZJMV9jcGtrZU5HT2xrM2otUlBqMVBSZjRVQV9EMGtEcHdMQnA2X2gxaEk4ZTA4N2JrZ3BOQVhKaWs3Rlo2TF9wZ0hFWC1QbEZjcWZFMnFDa0VQcjhRN3pWY0pLNnpGT2NZTGJPQ25idVY4akt6Nk9HWW1oVUdRd09HZjVLWTJFWXhlRURKbzNTOVhiNE5aWTNaQ29rZXp2TjZUeU4zeXVxRV9SSWZYOVFZQQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-11-25T15:55:19+00:00"
+    }
+   ],
+   "mult_injury": 1.0,
+   "mult_matchup": 1.093,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.005,
+   "base": 9.988,
+   "adj": 10.97,
+   "trending_adds": 61250,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "A",
+   "ros_value": 8.44,
+   "group": "candidate"
+  },
   "12773": {
    "player_id": "12773",
    "name": "DJ Uiagalelei",
@@ -2014,187 +2190,11 @@
    "mult_sentiment": 1.026,
    "base": 11.934,
    "adj": 11.2,
-   "trending_adds": 533232,
+   "trending_adds": 487323,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
    "ros_value": 9.21,
-   "group": "candidate"
-  },
-  "12469": {
-   "player_id": "12469",
-   "name": "Dylan Sampson",
-   "position": "RB",
-   "team": "CLE",
-   "opp": "LV",
-   "is_home": true,
-   "on_bye": false,
-   "injury_status": null,
-   "injury_detail": null,
-   "proj": 9.1,
-   "recent_avg": 7.75,
-   "recent_games": 2,
-   "usage_pts": 13.4,
-   "targets_avg": 6.0,
-   "carries_avg": 6.0,
-   "recent_form": 11.99,
-   "def_rank": 28,
-   "def_teams": 32,
-   "def_ratio": 1.19,
-   "implied": 21.75,
-   "weather": "47F, wind 13mph, rain 90%",
-   "sentiment": 0.068,
-   "n_articles": 15,
-   "headlines": [
-    [
-     "Dylan Sampson takes on bigger role, including in critical situations \u2026 \u2018I don\u2019t take that lightly\u2019 - BrownsZone with Scott Petrak -",
-     0.5,
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRml0NW12RXZONHF3Um5ZSHhOY0dPbVgwdUw5MVBLS3ljMlZPbEs1cGltZmZrYk9HTUo4R19XZHhYREFtbXRVMjZxb0QySktzSDU2c2MtZjl1WURocDMtVV9YUS1GVXdsZjNXVEJnQ3lvZUNfQzQ1ZGItekRSd0h5NkM1MlVkRHR0RUE5VXhpNF9UQ1ZWZmxhNVg4TFhsWVZvR3QxTkl1OU5Vc1o5TVVqTEFXOUpGcmlaNjBjdVRLcWFfZTl4VUhPcUU0UQ?oc=5"
-    ],
-    [
-     "NFL Week 12 fantasy sleepers: Fernando Mendoza, Dylan Sampson could produce on Sunday night - NFL.com",
-     0.4,
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTlscGU5UzlncmU5aVpyQXVxSEExbFl2Y29WUWdSM08tWlBHYmliUmpIX1lqYkI1dDJjYWJEQnpySnZoNTNFcFI0dFhkSklKM0dSbGRvMFViVjN2bTBxaExzb0ctdFNCcEFZRUY2Y29XdDZ4SElTdURkNTc4Y2pzZER1Y2ZCZ0FrS1AwS0FDaXViclppZ05TT1cweFA3OXJFMHJuUXJvVHpaaDFudldndzROYXc?oc=5"
-    ],
-    [
-     "Week 12 Fantasy Football Running Back Streamers: Chris Rodriguez, Justice Hill, Dylan Sampson, And More - Sports Illustrated",
-     0.3,
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVk2dE5SYTNaUVYtR0pwUGFaTFoyTDNkQll4bHkwWU14dGVyai1DODJOcGVtUldKREczSDBmMDdLaDN4ZHI5U2JhWHdYQ0o4SmIyc0QxX1BjNmxjc3Z1MHBIQi1raGF2d2NCa0RyYjVXTVJmYUJFYW92OVNLYnJTb1FuV210M3Z4RHAyWHNUWXpCR2VVczVnQ0MyWnVnWDI0bndrbFBQNDA4Y2NicDdhX1FTbTVtSFVSWUdvbTh6ZjFvN0xoSFhuUGN6MHN0WW1q?oc=5"
-    ]
-   ],
-   "articles": [
-    {
-     "title": "Who Should I Start for Week 12? Denzel Boston, Ashton Jeanty, KC Concepcion Jr., Quinshon Judkins, Tre Tucker, Dylan Sampson, Mike Washington Jr., Isaiah Bond, Brock Bowers - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUUtBUU16Rmd6V3MzNUIyVmF0UjBzQlhJOC1QaGFPS0pKUUc0SWZ6bFFIZF9scVdZY0tOY08yLU1zak1FOGpWcmVNb2Q0MEZSRjJfZ29LU2p3aFB2dUVtdU51bm85b19jTW1vSkRHMXVwSVVweWJheVhMYUc4WTFfZHhJeDBKZmozS1JGWXM1aWFIQTcwSHNORDJGaEkzYkUtcUh1dGRPOUpqWG1Wc1BVUEJ2Z2V3MUkyRzFsREZSSXVjVTVhM01QSWZjQ0NzWFNRY29SZXdnU2VQX19TWnVydFFlTDNVQW9xdFFVZ0hhV29QMzVfcEJadjVTeWZobktxaXhxQXUtT3JmM184WGRHOHRZWTdfTjd5WXU4NDNWRm5ydw?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-29T00:45:28+00:00"
-    },
-    {
-     "title": "Brian Thomas Jr. or Dylan Sampson: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUWhaNFlDME8zZFBmN2U0bEt3N0xBLW1VbWZ2dEJyWkd0cUNNUnlxVGdlOU1LdDhKQk9DQlktcWZhYUlHaU9rbGhMNVFFNnBJWkxqYnNHSTY5Q21wRDM4LW1iRFpCclZfNVNGd0JXa3RlVFhYTXV1akJ2a1IyblFxVExFTXNScmhTa21rTG51c1puWWE1OVhKOGlBS0RBWi00U09kTVliLXRGeGVGNTFocXFkWC1sREhQYnVz?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-28T23:11:47+00:00"
-    },
-    {
-     "title": "Corey Kiner or Dylan Sampson: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHNyemxJVFVvTVlTRFNZdUY2ZXZmYXV1QllqZG5JbkhkUk9vUzZyTFoxNTVhYnhFSy1LRE5STmttTkVwZHBRMlRSYldLRXZKLXRMMXdXVXVhektMNDFySnEwOVFKMHBRUmhSVEEwOEtyNlktd1NXVUxUaXFIZ1lsckJPNGVYbEQtNTN1dDU0bUd5LUVXRGVubzA5RGpSVTZyWUkzZWRwaWY0Nk93UnNqLUV3?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-28T07:25:17+00:00"
-    },
-    {
-     "title": "NFL Week 12 fantasy sleepers: Fernando Mendoza, Dylan Sampson could produce on Sunday night - NFL.com",
-     "score": 0.4,
-     "source": "NFL.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTlscGU5UzlncmU5aVpyQXVxSEExbFl2Y29WUWdSM08tWlBHYmliUmpIX1lqYkI1dDJjYWJEQnpySnZoNTNFcFI0dFhkSklKM0dSbGRvMFViVjN2bTBxaExzb0ctdFNCcEFZRUY2Y29XdDZ4SElTdURkNTc4Y2pzZER1Y2ZCZ0FrS1AwS0FDaXViclppZ05TT1cweFA3OXJFMHJuUXJvVHpaaDFudldndzROYXc?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-27T18:41:14+00:00"
-    },
-    {
-     "title": "Week 12 Dylan Sampson Fantasy Start or Sit 2026 - Yahoo Sports",
-     "score": 0.0,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbml6SnRnN1MyMDVhcXRrTGRYeUN0eTVrcURBUF8ycXltSmZjREFxUVVFMThsY01EM1ZrZlhoZEdENy1UR3piZkI2MUJQTmx0Qm9QN3E2QkFPX3JZOG1hdDN1Y2h6c3J6SzVxcHdPVFZhMENMTU0xdVd5TTIzRDI0OHFKb2ZSYVdNMmZsZQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-27T18:38:49+00:00"
-    },
-    {
-     "title": "Week 12 Dylan Sampson Fantasy Start or Sit 2026 - NewsBreak: Local News & Alerts",
-     "score": 0.0,
-     "source": "NewsBreak: Local News & Alerts",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3BpSXNqUzJ5b2VOb2dYOTR1d1NHS1lPZnJnYWhhRG01aUozOU1qRkJObVVOZWZCTlVfQlFCRFRoOE5VUWJnb19uRnJJTXFMM3RCVXVHQXViWm1IeXc5bDktcWpSejFUX19UWlpHMGRqN2pqa1ByUkNjb0F3WTdvUG85UWFZb3VqQXgxX3VudU1xbzRlMjdLd3R2VjZWWTVnWmpsZ0xvQmlYWFVYbzNfT3U1REZ6akdxQ09nV2pKQS16MUU?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-27T18:38:49+00:00"
-    },
-    {
-     "title": "Dylan Sampson takes on bigger role, including in critical situations \u2026 \u2018I don\u2019t take that lightly\u2019 - BrownsZone with Scott Petrak -",
-     "score": 0.5,
-     "source": "BrownsZone with Scott Petrak -",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRml0NW12RXZONHF3Um5ZSHhOY0dPbVgwdUw5MVBLS3ljMlZPbEs1cGltZmZrYk9HTUo4R19XZHhYREFtbXRVMjZxb0QySktzSDU2c2MtZjl1WURocDMtVV9YUS1GVXdsZjNXVEJnQ3lvZUNfQzQ1ZGItekRSd0h5NkM1MlVkRHR0RUE5VXhpNF9UQ1ZWZmxhNVg4TFhsWVZvR3QxTkl1OU5Vc1o5TVVqTEFXOUpGcmlaNjBjdVRLcWFfZTl4VUhPcUU0UQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-27T14:45:08+00:00"
-    },
-    {
-     "title": "Dylan Sampson Week 12 Outlook - Raiders at Browns - FantasyPros",
-     "score": 0.0,
-     "source": "FantasyPros",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjlMNm54M0hQTm1HNE9vODR2Ym91VW9DcU1sdzYyRm1ERC1TcmtIeUxYcnE1UHpYS2RvNjEyeXpORENKU0ZjMXdfM2tTT3ViWndGYTkyb1V5NUJaX2JvSTVHdHVTTFBaWFVGZkJRcVF4UFRSNnlQalJWdm54YkxhVHFJRmF6Yi1tcmU00gGQAUFVX3lxTE9fZ2ZFOEJjRUxabTNiczEwa180UlNvOE5TWkVMa2t5eEtOMVpLRTZRaWFlNmdxSGY3cDU3b0cwWGNqZjBsOS1rMGhJd3dkTGU2UGpUQ1lURHJXdXZyaDRRSXlqOTdfTHVHaThCLWp6UlJXbWRNMVc3bGJLSDRFdk94ZGVZa24yLWRzbU5ueTJvVg?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-26T18:35:00+00:00"
-    },
-    {
-     "title": "Dylan Sampson Fantasy Football News, Rankings, Projections | Cleveland Browns - FantasyPros",
-     "score": 0.0,
-     "source": "FantasyPros",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zeVZ5d0JaVF84VUszeEtnSXROVVp4MThqQVdyM2pMeUthckliejRXdk85MGtGZ1VjTzJFbzdSd09yT0RQQlhHekRJUC1yUkNJaC1YalNMNjZkSWk2c1BIOVZ4TEhaakRIZmdaNmpWRExUUDB4a1dMWQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-26T08:00:00+00:00"
-    },
-    {
-     "title": "Dylan Sampson or Rhamondre Stevenson: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2NZUUlaMHhWU3JyZkowODdpZVhVZ3Q4UkgtdW02eE1sdmFlQ2JsaWRDbGs3bU9TbkhWaGZoQlljdzBFUzRod2h1blMzbHV2S3UycWx1X3lTU1dkaVJiQndDTVF0azRyUzQtSm1LYU5teExEaWI0WTAwdDByclNMUFpFZERUUXlxRDFCcEZLR2k4U09MQ3ozbER1ODZXME9xREJtUnhDMjBTZEF1RmFpbU0tZ3VKRzhnd0dyaQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-26T02:09:40+00:00"
-    },
-    {
-     "title": "CJ Daniels or Dylan Sampson: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVVZbWtsck12Y1daVTVfRUpGeFk1RERGTFJqSlVNYzdWdnpNV0FMUVJZYlpHTUo5ajk2OFlBY0VDU1ItVzlMOGpDZ0hGcUJ0bDhMLWFNSDhZMDEzTDdlbkZGNFJta25JbkczMDQtTjJQYkN1UEZuVFpIXy0tNk4xcGxla0NrcE5UQlRPVVgyNllwTUtyeFRjZlI2ZFVtYVc0bzF3a3VWU0IydGl1eS1HSw?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-26T00:19:53+00:00"
-    },
-    {
-     "title": "Dylan Sampson or Robert henry Jr.: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTFaREk2RHRSbl9FNG5WeEZQTnpaR1pIWkwxMkJ5WVNYSUFBVmN0RWU3YUdnQnNwZ285TTU5Y3ZBZTllNHd1bTc3eklVZjZvU3poNWtDaXQ0NU41UGFQSWFLQ2ZuRFEzU2Z1aDRNbjJjSHM3cm02ekp3aGNyQjV4dm4yVEs4ekhGcGF4aUROWjNNendpYzRVMjd1R0lwRmJ0UVNLaENVVlZMOTFMeThQamR5TUp3dw?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-25T20:39:48+00:00"
-    },
-    {
-     "title": "Week 12 Fantasy Football Running Back Streamers: Chris Rodriguez, Justice Hill, Dylan Sampson, And More - Sports Illustrated",
-     "score": 0.3,
-     "source": "Sports Illustrated",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVk2dE5SYTNaUVYtR0pwUGFaTFoyTDNkQll4bHkwWU14dGVyai1DODJOcGVtUldKREczSDBmMDdLaDN4ZHI5U2JhWHdYQ0o4SmIyc0QxX1BjNmxjc3Z1MHBIQi1raGF2d2NCa0RyYjVXTVJmYUJFYW92OVNLYnJTb1FuV210M3Z4RHAyWHNUWXpCR2VVczVnQ0MyWnVnWDI0bndrbFBQNDA4Y2NicDdhX1FTbTVtSFVSWUdvbTh6ZjFvN0xoSFhuUGN6MHN0WW1q?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-25T19:50:48+00:00"
-    },
-    {
-     "title": "Who Should I Start for Week 12? Quinshon Judkins, Dylan Sampson, Bucky Irving, Bam Knight, Alvin Kamara, Chris Rodriguez Jr., Kenny Gainwell, Tony Pollard, Rico Dowdle - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSDBQQVg5dlhKaGNEQUtEbDFjVzRKbnpUSWZFaW5jTGpVRHJELTlEamZVakxtMGxRWi1fMjdvTEhyWWtHNE44cEJGZ3F6Q0NFYVl1TmJQcksxMG5UMVNDdDdCRHY5NG9oa3hPbGZ3anJ1R19GMjhPQmdVYUE4cHdMaEg5bFl5UjJ1YU5tTlpQbGNlRFpMOGtQSkVEWmtHM21oM0ZSallxM1RlaDhyTWhiSE9fRnY1Y3liS3JsaDhMSjBaQXZaTzM0UFV4MWQ4RXFvZTZOa0Jfd3g3VHkxSUN5bmo5SWdORC1EemltSDdPU1Y3ZHdMYkdSV2xxUlVPX1BTT0xUVmJFZ3d1ZlJfN3pQUXFIWVMzX0IzQUwtajdRbw?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-25T19:44:55+00:00"
-    },
-    {
-     "title": "Dylan Sampson or Jashaun Corbin: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEUtRXZJMV9jcGtrZU5HT2xrM2otUlBqMVBSZjRVQV9EMGtEcHdMQnA2X2gxaEk4ZTA4N2JrZ3BOQVhKaWs3Rlo2TF9wZ0hFWC1QbEZjcWZFMnFDa0VQcjhRN3pWY0pLNnpGT2NZTGJPQ25idVY4akt6Nk9HWW1oVUdRd09HZjVLWTJFWXhlRURKbzNTOVhiNE5aWTNaQ29rZXp2TjZUeU4zeXVxRV9SSWZYOVFZQQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-25T15:55:19+00:00"
-    }
-   ],
-   "mult_injury": 1.0,
-   "mult_matchup": 1.093,
-   "mult_weather": 1.0,
-   "mult_sentiment": 1.005,
-   "base": 9.966999999999999,
-   "adj": 10.95,
-   "trending_adds": 62095,
-   "slot": null,
-   "notes": [],
-   "matchup_grade": "A",
-   "ros_value": 8.43,
    "group": "candidate"
   },
   "12474": {
@@ -2307,7 +2307,7 @@
    "mult_sentiment": 1.0,
    "base": 8.567,
    "adj": 10.28,
-   "trending_adds": 314102,
+   "trending_adds": 293594,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2346,7 +2346,7 @@
    "mult_sentiment": 1.0,
    "base": 8.206999999999999,
    "adj": 9.85,
-   "trending_adds": 54528,
+   "trending_adds": 53348,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2385,7 +2385,7 @@
    "mult_sentiment": 1.0,
    "base": 8.687999999999999,
    "adj": 9.77,
-   "trending_adds": 55188,
+   "trending_adds": 53585,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -2502,7 +2502,7 @@
    "mult_sentiment": 1.0,
    "base": 7.680999999999999,
    "adj": 8.51,
-   "trending_adds": 108912,
+   "trending_adds": 105504,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2580,7 +2580,7 @@
    "mult_sentiment": 1.0,
    "base": 8.94,
    "adj": 8.46,
-   "trending_adds": 60669,
+   "trending_adds": 59562,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -2658,7 +2658,7 @@
    "mult_sentiment": 1.0,
    "base": 7.564,
    "adj": 8.28,
-   "trending_adds": 43101,
+   "trending_adds": 43434,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2736,7 +2736,7 @@
    "mult_sentiment": 1.0,
    "base": 8.145,
    "adj": 8.24,
-   "trending_adds": 30976,
+   "trending_adds": 31320,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -2814,7 +2814,7 @@
    "mult_sentiment": 1.0,
    "base": 10.197999999999999,
    "adj": 8.16,
-   "trending_adds": 63795,
+   "trending_adds": 53505,
    "slot": null,
    "notes": [],
    "matchup_grade": "F",
@@ -2892,7 +2892,7 @@
    "mult_sentiment": 1.0,
    "base": 7.774999999999999,
    "adj": 7.83,
-   "trending_adds": 53040,
+   "trending_adds": 61445,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -2931,7 +2931,7 @@
    "mult_sentiment": 1.0,
    "base": 6.393,
    "adj": 7.67,
-   "trending_adds": 324260,
+   "trending_adds": 284055,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -3243,7 +3243,7 @@
    "mult_sentiment": 1.0,
    "base": 7.590999999999999,
    "adj": 7.3,
-   "trending_adds": 75612,
+   "trending_adds": 74490,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -3282,7 +3282,7 @@
    "mult_sentiment": 1.0,
    "base": 7.193,
    "adj": 7.09,
-   "trending_adds": 29766,
+   "trending_adds": 0,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -3299,7 +3299,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 6.96,
+   "proj": 6.98,
    "recent_avg": 7.55,
    "recent_games": 2,
    "usage_pts": 6.71,
@@ -3319,13 +3319,13 @@
    "mult_matchup": 1.019,
    "mult_weather": 1.0,
    "mult_sentiment": 1.0,
-   "base": 6.948,
-   "adj": 7.08,
-   "trending_adds": 45279,
+   "base": 6.962,
+   "adj": 7.09,
+   "trending_adds": 52191,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
-   "ros_value": 7.25,
+   "ros_value": 7.27,
    "group": "candidate"
   },
   "12498": {
@@ -3399,7 +3399,7 @@
    "mult_sentiment": 1.0,
    "base": 7.941,
    "adj": 7.02,
-   "trending_adds": 50230,
+   "trending_adds": 50240,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -3611,7 +3611,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 7.88,
+   "proj": 7.9,
    "recent_avg": 3.3,
    "recent_games": 3,
    "usage_pts": 6.02,
@@ -3631,13 +3631,13 @@
    "mult_matchup": 0.883,
    "mult_weather": 1.0,
    "mult_sentiment": 1.0,
-   "base": 7.118,
-   "adj": 6.29,
-   "trending_adds": 227664,
+   "base": 7.132,
+   "adj": 6.3,
+   "trending_adds": 243450,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
-   "ros_value": 5.59,
+   "ros_value": 5.6,
    "group": "candidate"
   },
   "12713": {
@@ -3828,7 +3828,7 @@
    "mult_sentiment": 1.0,
    "base": 5.451,
    "adj": 5.94,
-   "trending_adds": 69120,
+   "trending_adds": 67590,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -4023,7 +4023,7 @@
    "mult_sentiment": 1.0,
    "base": 4.444999999999999,
    "adj": 5.33,
-   "trending_adds": 37412,
+   "trending_adds": 33748,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -4142,7 +4142,7 @@
    "mult_sentiment": 1.0,
    "base": 4.648,
    "adj": 4.31,
-   "trending_adds": 69201,
+   "trending_adds": 69795,
    "slot": null,
    "notes": [
     "Questionable (Thumb)"
@@ -4222,7 +4222,7 @@
    "mult_sentiment": 1.0,
    "base": 2.9749999999999996,
    "adj": 3.57,
-   "trending_adds": 277508,
+   "trending_adds": 266448,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -4536,7 +4536,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 11.18,
+   "proj": 11.19,
    "recent_avg": 5.2,
    "recent_games": 3,
    "usage_pts": 9.76,
@@ -4693,13 +4693,13 @@
    "mult_matchup": 0.945,
    "mult_weather": 1.0,
    "mult_sentiment": 0.997,
-   "base": 10.411999999999999,
-   "adj": 9.81,
+   "base": 10.418999999999999,
+   "adj": 9.82,
    "trending_adds": 0,
    "slot": "WR",
    "notes": [],
    "matchup_grade": "C",
-   "ros_value": 8.19,
+   "ros_value": 8.2,
    "group": "roster"
   },
   "11834": {
@@ -5064,7 +5064,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 13.41,
+   "proj": 13.4,
    "recent_avg": 15.1,
    "recent_games": 3,
    "usage_pts": 15.66,
@@ -5221,8 +5221,8 @@
    "mult_matchup": 0.827,
    "mult_weather": 1.0,
    "mult_sentiment": 1.009,
-   "base": 14.043,
-   "adj": 11.72,
+   "base": 14.035999999999998,
+   "adj": 11.71,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -5753,7 +5753,7 @@
    "mult_sentiment": 0.998,
    "base": 8.835999999999999,
    "adj": 9.01,
-   "trending_adds": 303129,
+   "trending_adds": 325053,
    "slot": "TE",
    "notes": [],
    "matchup_grade": "B",
@@ -6550,32 +6550,32 @@
    "ros_gain": 14.87,
    "drop_id": "13346",
    "bid": "$9 of $40",
-   "score": 11.7,
+   "score": 11.66,
    "bid_detail": {
     "value": 29.7,
     "horizon": 2,
     "rivals": 1,
     "teams": 11,
     "rival_max_budget": 35,
-    "trending_adds": 70512,
-    "pct": 0.215
+    "trending_adds": 67392,
+    "pct": 0.213
    }
   },
   {
    "player_id": "13269",
    "weekly_gain": 0.0,
-   "ros_gain": 10.96,
+   "ros_gain": 10.97,
    "drop_id": "13346",
    "bid": "$7 of $40",
-   "score": 10.15,
+   "score": 10.07,
    "bid_detail": {
     "value": 21.9,
     "horizon": 2,
     "rivals": 0,
     "teams": 11,
     "rival_max_budget": null,
-    "trending_adds": 105176,
-    "pct": 0.177
+    "trending_adds": 97200,
+    "pct": 0.176
    }
   },
   {
@@ -6584,14 +6584,14 @@
    "ros_gain": 10.28,
    "drop_id": "13346",
    "bid": "$7 of $40",
-   "score": 9.95,
+   "score": 9.94,
    "bid_detail": {
     "value": 20.6,
     "horizon": 2,
     "rivals": 0,
     "teams": 11,
     "rival_max_budget": null,
-    "trending_adds": 122064,
+    "trending_adds": 121032,
     "pct": 0.174
    }
   },
@@ -6601,15 +6601,15 @@
    "ros_gain": 4.61,
    "drop_id": "13346",
    "bid": "$5 of $40",
-   "score": 8.59,
+   "score": 8.5,
    "bid_detail": {
     "value": 9.2,
     "horizon": 2,
     "rivals": 0,
     "teams": 11,
     "rival_max_budget": null,
-    "trending_adds": 533232,
-    "pct": 0.119
+    "trending_adds": 487323,
+    "pct": 0.118
    }
   },
   {
@@ -6631,19 +6631,19 @@
   },
   {
    "player_id": "13394",
-   "weekly_gain": 0.47,
+   "weekly_gain": 0.46,
    "ros_gain": 4.21,
    "drop_id": "13346",
-   "bid": "$6 of $40",
-   "score": 8.33,
+   "bid": "$5 of $40",
+   "score": 8.25,
    "bid_detail": {
     "value": 8.9,
     "horizon": 2,
     "rivals": 4,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 314102,
-    "pct": 0.138
+    "trending_adds": 293594,
+    "pct": 0.137
    }
   },
   {
@@ -6652,14 +6652,14 @@
    "ros_gain": 6.53,
    "drop_id": "13346",
    "bid": "$6 of $40",
-   "score": 7.39,
+   "score": 7.37,
    "bid_detail": {
     "value": 13.1,
     "horizon": 2,
     "rivals": 4,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 60669,
+    "trending_adds": 59562,
     "pct": 0.157
    }
   },
@@ -6669,15 +6669,15 @@
    "ros_gain": 7.67,
    "drop_id": null,
    "bid": "$7 of $40",
-   "score": 7.3,
+   "score": 7.31,
    "bid_detail": {
     "value": 15.3,
     "horizon": 2,
     "rivals": 6,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 30976,
-    "pct": 0.185
+    "trending_adds": 31320,
+    "pct": 0.186
    }
   },
   {
@@ -6698,20 +6698,20 @@
    }
   },
   {
-   "player_id": "10218",
-   "weekly_gain": 0.0,
-   "ros_gain": 4.69,
+   "player_id": "4993",
+   "weekly_gain": 0.84,
+   "ros_gain": 3.0,
    "drop_id": "13346",
-   "bid": "$4 of $40",
-   "score": 6.37,
+   "bid": "$5 of $40",
+   "score": 6.34,
    "bid_detail": {
-    "value": 9.4,
+    "value": 6.8,
     "horizon": 2,
-    "rivals": 2,
+    "rivals": 9,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 55188,
-    "pct": 0.107
+    "trending_adds": 53348,
+    "pct": 0.125
    }
   }
  ],
@@ -6730,6 +6730,6 @@
  "alerts": [
   "13346"
  ],
- "total": 140.2,
+ "total": 140.21,
  "warnings": []
 }
