@@ -37,6 +37,7 @@ class PlayerEval:
     targets_avg: float | None = None
     carries_avg: float | None = None
     recent_form: float | None = None   # what the base blends with the projection: recent_avg mixed with usage_pts
+    context_break: list = field(default_factory=list)   # absent teammates who shaped recent_form; base leans on proj
     def_rank: int | None = None
     def_teams: int | None = None
     def_ratio: float | None = None
@@ -72,6 +73,39 @@ class PlayerEval:
 class Evaluator:
     def __init__(self, ctx):
         self.c = ctx
+        self._absent: dict[str, list[tuple[str, str, str]]] | None = None
+
+    def absences(self) -> dict[str, list[tuple[str, str, str]]]:
+        """team -> [(player_id, name, position)] for players who carried real volume in the recent games and are
+        now Out/Doubtful/IR etc. Their absence means a teammate's recent games don't describe this week."""
+        if self._absent is not None:
+            return self._absent
+        cb, c = self.c.cfg.get("context_break") or {}, self.c
+        statuses = set(cb.get("statuses", []))
+        out: dict[str, list] = {}
+        for pid, p in c.players.items():
+            if p.get("injury_status") not in statuses or not (team := sleeper.norm_team(p.get("team"))):
+                continue
+            pos = p.get("position")
+            lines = [line for wk in c.recent.values() if (line := wk.get(pid)) and (line.get("gp", 1) or 0) > 0]
+            if not lines:
+                continue    # already missing in the window, so recent games were played without him
+            if pos == "QB":
+                hit = sum(float(l.get("pass_att") or 0) for l in lines) / len(lines) >= cb.get("min_pass_att", 15)
+            else:
+                hit = sum(sum(usage._opps(l)) for l in lines) / len(lines) >= cb.get("min_opps", 4)
+            if hit:
+                out.setdefault(team, []).append((pid, player_name(p, pid), pos))
+        self._absent = out
+        return out
+
+    def context_break(self, pid: str, pos: str, team: str | None) -> list[str]:
+        cb = self.c.cfg.get("context_break") or {}
+        pool = set((cb.get("pools") or {}).get(pos, []))
+        if not cb.get("enabled") or not pool or not team:
+            return []
+        return [name for apid, name, apos in self.absences().get(team, [])
+                if apid != pid and (apos in pool or apos == "QB")]
 
     def evaluate(self, pid: str, with_weather: bool = True) -> PlayerEval:
         c, cfg = self.c, self.c.cfg
@@ -104,8 +138,14 @@ class Evaluator:
 
         # base points: blend projection with recent form
         w = cfg["weights"]
+        wp, wr = w["projection"], w["recent_form"]
+        e.context_break = self.context_break(pid, pos, team) if e.proj is not None and e.recent_form is not None else []
+        if e.context_break:
+            wr = (cfg.get("context_break") or {}).get("recent_weight", 0.0)
+            wp = 1 - wr
+            e.notes.append("context: " + ", ".join(e.context_break) + " out")
         if e.proj is not None and e.recent_form is not None:
-            e.base = w["projection"] * e.proj + w["recent_form"] * e.recent_form
+            e.base = wp * e.proj + wr * e.recent_form
         else:
             e.base = e.proj if e.proj is not None else (e.recent_form or 0.0)
 

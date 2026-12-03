@@ -174,3 +174,47 @@ def test_recent_form_follows_usage_not_points(fake_world, monkeypatch):
     cfg["usage"]["enabled"] = False
     off = {e.player_id: e for e in pipeline.run("brendan", "Brendobendo", None, None, None, cfg, news=False, wx=False).roster}
     assert off["5"].usage_pts is None and off["5"].base == pytest.approx(0.7 * off["5"].proj + 0.3 * 8)
+
+
+def test_context_break_leans_on_projection_when_a_volume_teammate_is_out(fake_world, monkeypatch):
+    """Golf WR (DET) is Out after drawing targets in the window: Juliet WR's recent games no longer describe the week."""
+    def stats(season, week):
+        out = {k: {**proj_line(v), "rec_tgt": 6} for k, v in PROJ.items()}
+        out["10"] = {**proj_line(2), "rec_tgt": 2}       # Juliet WR: quiet while Golf played
+        return out
+    monkeypatch.setattr(sleeper, "stats", stats)
+    cfg = pipeline.load_config()
+    res = pipeline.run("brendan", "Brendobendo", None, None, None, cfg, news=False, wx=False)
+    by = {e.player_id: e for e in res.roster}
+    j = by["10"]
+    assert j.context_break == ["Golf WR"] and j.base == pytest.approx(j.proj)
+    assert any(n.startswith("context:") for n in j.notes)
+    assert by["5"].context_break == []                                                    # KC: nobody out
+    assert by["7"].context_break == []                                                    # the absent player himself
+
+    cfg["context_break"]["enabled"] = False
+    off = {e.player_id: e for e in pipeline.run("brendan", "Brendobendo", None, None, None, cfg, news=False, wx=False).roster}
+    assert off["10"].context_break == [] and off["10"].base < j.base
+
+
+def test_context_break_ignores_absences_outside_the_window_and_other_pools(fake_world, monkeypatch):
+    def stats(season, week):
+        out = {k: {**proj_line(v), "rec_tgt": 6} for k, v in PROJ.items()}
+        out.pop("7")                                    # Golf WR missed every recent game: no break for Juliet
+        return out
+    monkeypatch.setattr(sleeper, "stats", stats)
+    res = pipeline.run("brendan", "Brendobendo", None, None, None, pipeline.load_config(), news=False, wx=False)
+    by = {e.player_id: e for e in res.roster}
+    assert by["10"].context_break == []
+    assert by["2"].context_break == []                  # BUF RB: nobody out
+
+
+def test_context_break_qb_change_hits_pass_catchers(fake_world, monkeypatch):
+    from conftest import PLAYERS
+    players = {**PLAYERS, "1": {**PLAYERS["1"], "injury_status": "Out"}}
+    monkeypatch.setattr(sleeper, "all_players", lambda: players)
+    monkeypatch.setattr(sleeper, "stats", lambda s, w: {k: {**proj_line(v), "pass_att": 35 if k == "1" else 0,
+                                                            "rec_tgt": 5} for k, v in PROJ.items()})
+    res = pipeline.run("brendan", "Brendobendo", None, None, None, pipeline.load_config(), news=False, wx=False)
+    by = {e.player_id: e for e in res.roster}
+    assert by["5"].context_break == ["Alpha QB"]      # Echo WR, KC

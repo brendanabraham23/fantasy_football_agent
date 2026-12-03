@@ -64,6 +64,9 @@ class Row:
     sentiment: float           # headline sentiment the run used
     articles: list[dict] = field(default_factory=list)
     actual: float | None = None
+    proj: float | None = None             # Sleeper's projection in that run
+    injury_status: str | None = None      # Sleeper's status in that run
+    played: bool | None = None
 
 
 def _ts(s) -> datetime | None:
@@ -108,7 +111,8 @@ def collect_rows(archive: Path, season: int, weeks: list[int], kick: dict, skip:
                 and not (skip_re and skip_re.search(a.get("title", "")))]
         ms = p.get("mult_sentiment") or 1.0
         rows.append(Row(w, pid, p["name"], p["position"], p["team"], p.get("group"), run, gen, ko,
-                        round(p["adj"] / ms, 3), p.get("sentiment") or 0.0, arts))
+                        round(p["adj"] / ms, 3), p.get("sentiment") or 0.0, arts,
+                        proj=p.get("proj"), injury_status=p.get("injury_status")))
     return rows
 
 
@@ -273,6 +277,7 @@ def actuals(rows: list[Row], season: int, scoring: dict, rec: float, league_id: 
                 print(f"[warn] matchups for week {wk} unavailable ({exc}); using stat lines only")
         for r in (r for r in rows if r.week == wk):
             line = st.get(r.player_id)
+            r.played = bool(line and (line.get("gp", 1) or 0) > 0)
             if r.player_id in pp:
                 r.actual = round(pp[r.player_id], 2)
             elif line and (line.get("gp", 1) or 0) > 0:

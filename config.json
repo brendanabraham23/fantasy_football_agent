@@ -6,6 +6,9 @@
   "weights": {"projection": 0.7, "recent_form": 0.3},
   "recent_weeks": 3,
   "usage": {"enabled": true, "weight": 0.75, "positions": ["RB", "WR", "TE"], "min_games": 40},
+  "context_break": {"enabled": true, "recent_weight": 0.0, "statuses": ["Out", "Doubtful", "IR", "PUP", "Sus"],
+                    "min_opps": 4.0, "min_pass_att": 15.0,
+                    "pools": {"RB": ["RB"], "WR": ["WR", "TE"], "TE": ["WR", "TE"]}},
   "defense_lookback_weeks": null,
 
   "matchup_weight": 0.5,
@@ -54,6 +57,14 @@
   },
 
   "eval": {"max_adds": 3},
+
+  "events": {"weeks": "6-12", "window_days": 6, "text_chars": 3000, "batch": 6, "min_proj": 1.0,
+             "vacated_scale": 12.0, "snap_limit_pct": 60,
+             "p_play": {"ruled_out": 0.0, "placed_on_ir": 0.0, "suspended": 0.0, "unlikely": 0.15, "doubtful": 0.25,
+                        "game_time_decision": 0.6, "questionable": 0.8, "practice_dnp": 0.6, "practice_limited": 0.85,
+                        "practice_full": 0.97, "expected_to_play": 0.95, "activated": 0.95},
+             "weights": [0, 0.1, 0.25, 0.5, 1.0],
+             "llm": {"model": "sonnet", "command": "claude", "workers": 5, "timeout": 300, "retries": 2}},
 
   "narratives": {
     "weeks": "6-10",

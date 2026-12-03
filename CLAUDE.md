@@ -18,6 +18,7 @@ python -m ffa calibrate [--username USER] [--seasons 2025,2026] [--weeks 1-4]  #
 python -m ffa scout-data               # -> reports/scout/data.json for the Scout artifact (nflverse + latest run)
 python -m ffa export --username USER   # -> reports/league.json: every UI endpoint's JSON, for Scout
 python -m ffa narratives --username USER [--weeks 6-10] [--archive DIR]  # -> reports/narratives/ (docs/narratives.md)
+python -m ffa events --username USER [--weeks 6-12] [--archive DIR]      # -> reports/events/ (docs/events.md)
 ```
 
 `username` is blank in `config.json`, so live runs need `--username` (ask the user for it).
@@ -39,12 +40,13 @@ plus a per-run copy of snapshot/report/CSV in `reports/archive/<timestamp>_weekN
 | `llm.py` | Headline scoring via the Claude Code CLI (`claude -p`, rubric + JSON schema, one call per player), cached per headline in `~/.cache/ffa/llm_scores.json`. Returns None on any failure. |
 | `usage.py` | Usage-based recent form for RB/WR/TE: points per target and per carry fit on the recent weeks, then expected points from a player's volume. Backtest in `docs/usage-signal.md`. |
 | `weather.py` | Open-Meteo forecast at stadium; domes and neutral sites skipped. |
-| `ranker.py` | `adj = base x injury x matchup x weather x sentiment`, where base blends the projection with `recent_form` (recent points mixed with usage at `usage.weight`); lineup optimizer for the weekly report. |
+| `ranker.py` | `adj = base x injury x matchup x weather x sentiment`, where base blends the projection with `recent_form` (recent points mixed with usage at `usage.weight`), dropping recent form when a volume teammate is now out (`context_break`, docs/usage-signal.md); lineup optimizer for the weekly report. |
 | `waivers.py` | What-if add of each free agent; weekly gain + ROS gain vs. weakest bench; FAAB bid. |
 | `lineup.py` | Hindsight best-lineup solver used by `ledger.py` (separate from `ranker.optimal_lineup`). |
 | `ledger.py` | Values each transaction as (best lineup with move) - (best lineup with move undone), per week held. |
 | `calibration.py` | Sleeper projection vs. recent/season-average/blend predictors against actual points: bias, MAE, RMSE, Spearman, slope, buckets, best blend weight. |
 | `narratives.py` | Backtest of expert calls in article bodies: archived pre-kickoff articles -> Google News link decode -> trafilatura text -> per-player excerpt -> Claude reads each call's lean -> fit vs actual points. Workflow `narratives.yml` (manual). Details in `docs/narratives.md`. |
+| `events.py` | Backtest of facts in articles: every archived article -> Claude extracts status/role events about any named player -> features (`p_play`, `teammate_out`, `beneficiary`, `role`, `qb_change`) tested against actual minus Sleeper's projection. Workflow `events.yml` (manual). Details in `docs/events.md`. |
 | `scout.py` | Data file for the Scout artifact: per-player weekly log, usage, next matchup, injuries, baseline projection, merged pipeline view. nflverse only. |
 | `export.py` | Calls the UI app in-process (TestClient) and dumps summary, matchup, roster, week results (actual points for every player, free agents included), runs, news, waiver pool + top what-ifs and player pages to `league.json`, plus a Sleeper id -> Scout id map. |
 | `snapshot.py` | `Result` -> JSON snapshot for the UI; `capture()` tees stdout to collect run logs and `[warn]` lines. |

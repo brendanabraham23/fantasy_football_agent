@@ -254,7 +254,7 @@ python -m ffa backtest   ...
 
 | Workflow | Cron (UTC) | Purpose |
 |---|---|---|
-| `predict.yml` | Thu 22:30; Sun 15:45 and 16:45; Sun 19:30; Mon 22:00 | Live runs before each kickoff window. Two Sunday-morning entries cover the switch from EDT to EST and GitHub's cron delays. The "last run before kickoff" rule handles overlap. |
+| `predict.yml` | Wed 21:30; Thu 15:00 and 22:30; Sun 15:45 and 16:45; Sun 19:30; Mon 22:00 | Live runs before each kickoff window. Wed 21:30 and Thu 15:00 cover holiday and international weeks (Week 12 of 2026 had a Wednesday game and three Thanksgiving games with no run before them). Two Sunday-morning entries cover the switch from EDT to EST and GitHub's cron delays. The "last run before kickoff" rule handles overlap. |
 | `evaluate.yml` | Tue 12:00 | `evaluate`, then `tune`, then `advise`, then open a PR |
 | `evaluate-retry.yml` | Wed 12:00 | Fill in pending attribution |
 | `corrections.yml` | Fri 12:00 | Re-score after stat corrections |

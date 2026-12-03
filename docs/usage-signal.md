@@ -56,3 +56,19 @@ The numbers move the right way for Boston and Jeanty, but the recommended lineup
 `python -m ffa calibrate --username USER --weeks 4-9` now reports `usage` next to `recent`, and `base` (with
 usage) next to `base_points` (without), on the same rows. That run covers every projected player, not just the
 33 above, and also reports the best projection weight for the blend.
+
+## Context break: when the recent games no longer describe this week
+
+Recent form is built from the last `recent_weeks` games, which don't record who else was on the field. When a
+teammate who carried real volume in those games is now Out, Doubtful, IR, PUP or suspended (`context_break.statuses`;
+at least `min_opps` targets + carries per game, or `min_pass_att` attempts for a QB), the ranker drops recent form to
+`context_break.recent_weight` (0 by default) and leans on Sleeper's projection, which already reacts to the injury.
+Only absences in the player's pool count (`context_break.pools`: RB <- RB; WR/TE <- WR/TE), plus a starting QB for
+everyone. A teammate who missed the whole window doesn't count: the recent games were already played without him.
+The player's `context_break` lists the absences and a `context:` note is added.
+
+Week 12, 2026 (Michael Mayer, Brock Bowers out): Sleeper raised Mayer to 7.88 once Bowers was reported unlikely, but
+the 70/30 blend with his 5.34 recent form gave 6.36, below Darren Waller's 8.99. On the projection alone Mayer is 7.04
+(still behind Waller's 8.47), so this narrows the gap without flipping it. It also wouldn't have fired at 12:47 p.m.,
+because Bowers was still Questionable in Sleeper; that gap is what the event backtest (docs/events.md) is for.
+This switch is not backtested yet; the 136-row blend backtest above is too small to isolate it.
