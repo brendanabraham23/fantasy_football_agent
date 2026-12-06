@@ -1,5 +1,5 @@
 # Brendobendo - Week 13, 2026
-_Refounders Football League   - generated Sun Dec 06 08:46 PM_
+_Refounders Football League   - generated Sun Dec 06 10:29 PM_
 
 ## Recommended lineup
 
@@ -7,7 +7,7 @@ _Refounders Football League   - generated Sun Dec 06 08:46 PM_
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | QB | Jared Goff | QB | DET | @ ATL | 26.4 | 25.9 | B (25/32) | 30.5 | 69F, wind 11mph | +0.01 (15) | - | **31.5** |
 | RB | Bucky Irving | RB | TB | vs LAC | 21.1 | 24.4 | A (27/32) | 23.8 | 81F, wind 7mph | +0.15 (15) | - | **23.1** |
-| RB | James Cook III | RB | BUF | @ NE | 18.5 | 19.5 | C (17/32) | 26.5 | 39F, wind 5mph | +0.19 (15) | - | **21.4** |
+| RB | James Cook III | RB | BUF | @ NE | 18.6 | 19.5 | C (17/32) | 26.5 | 39F, wind 5mph | +0.19 (15) | - | **21.4** |
 | WR | Matthew Golden | WR | GB | @ NO | 17.2 | 8.4 | D (7/32) | 25.5 | Indoors | +0.17 (15) | Questionable | **13.4** |
 | WR | Jalen Coker | WR | CAR | @ MIN | 11.6 | 12.4 | F (5/32) | 19.0 | Indoors | +0.03 (15) | - | **9.9** |
 | TE | Tucker Kraft | TE | GB | @ NO | 11.7 | 3.1 | A (27/32) | 25.5 | Indoors | -0.01 (15) | - | **12.0** |
@@ -15,7 +15,7 @@ _Refounders Football League   - generated Sun Dec 06 08:46 PM_
 | K | Drew Stevens | K | WAS | @ TEN | 8.2 | 12.3 | A (32/32) | 22.5 | 67F, wind 6mph, rain 64% | +0.05 (15) | - | **11.2** |
 | DEF | Denver Broncos | DEF | DEN | vs MIA | 12.5 | 10.5 | - (-) | 26.5 | 33F, wind 3mph | +0.00 (0) | - | **14.3** |
 
-Projected lineup total (adjusted): **145.6**
+Projected lineup total (adjusted): **145.7**
 
 Your current Sleeper lineup already matches the recommendation.
 
@@ -40,9 +40,9 @@ Your current Sleeper lineup already matches the recommendation.
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Bucky Irving | RB | TB | vs LAC | 21.1 | 24.4 | A (27/32) | 23.8 | 81F, wind 7mph | +0.15 (15) | - | **23.1** |
-| 2 | James Cook III | RB | BUF | @ NE | 18.5 | 19.5 | C (17/32) | 26.5 | 39F, wind 5mph | +0.19 (15) | - | **21.4** |
+| 2 | James Cook III | RB | BUF | @ NE | 18.6 | 19.5 | C (17/32) | 26.5 | 39F, wind 5mph | +0.19 (15) | - | **21.4** |
 | 3 | Ashton Jeanty | RB | LV | BYE | 0.0 | 17.4 | - (-) | - | - | +0.05 (15) | - | **0.0** |
-| 4 | Breece Hall | RB | NYJ | BYE | 0.0 | 12.0 | - (-) | - | - | +0.00 (0) | - | **0.0** |
+| 4 | Breece Hall | RB | NYJ | BYE | 0.0 | 12.0 | - (-) | - | - | -0.17 (15) | - | **0.0** |
 
 ### WR
 
@@ -78,16 +78,16 @@ _On IR/taxi: Malik Willis (IR)_
 
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Jake Elliott | K | PHI | @ ARI | 10.2 | 15.0 | +0.0 | +11.3 | 71540 | - | $5 of $40 |
-| Cooper Kupp | WR | SEA | vs DAL | 9.3 | 12.1 | +0.6 | +4.5 | 316602 | Denzel Boston | $4 of $40 |
+| Jake Elliott | K | PHI | @ ARI | 10.2 | 15.0 | +0.0 | +11.3 | 80101 | - | $5 of $40 |
+| Cooper Kupp | WR | SEA | vs DAL | 9.2 | 12.1 | +0.5 | +4.5 | 364554 | Denzel Boston | $4 of $40 |
+| Jason Myers | K | SEA | vs DAL | 8.3 | 4.0 | +0.0 | +6.1 | 122035 | - | $4 of $40 |
+| Keenan Allen | WR | SF | @ NYG | 9.8 | 7.1 | +1.1 | +2.6 | 218084 | Denzel Boston | $3 of $40 |
 | Baker Mayfield | QB | TB | vs LAC | 21.3 | 22.6 | +0.0 | +15.5 | - | Denzel Boston | $3 of $40 |
-| Jason Myers | K | SEA | vs DAL | 8.3 | 4.0 | +0.0 | +6.1 | 110950 | - | $4 of $40 |
-| Chase McLaughlin | K | TB | vs LAC | 7.3 | 1.5 | +0.0 | +5.2 | 175568 | - | $4 of $40 |
-| Keenan Allen | WR | SF | @ NYG | 9.8 | 7.1 | +1.1 | +2.6 | 203960 | Denzel Boston | $3 of $40 |
-| Jerry Jeudy | WR | CLE | vs CIN | 6.6 | 13.7 | +0.0 | +4.3 | 202239 | Denzel Boston | $3 of $40 |
+| Chase McLaughlin | K | TB | vs LAC | 7.3 | 1.5 | +0.0 | +5.2 | 168408 | - | $4 of $40 |
+| Jerry Jeudy | WR | CLE | vs CIN | 6.6 | 13.7 | +0.0 | +4.3 | 200160 | Denzel Boston | $3 of $40 |
 | Justin Herbert | QB | LAC | @ TB | 12.9 | 22.6 | +0.0 | +13.8 | - | Denzel Boston | $2 of $40 |
-| Elic Ayomanor | WR | TEN | vs WAS | 7.5 | 9.8 | +0.0 | +3.0 | 165956 | Denzel Boston | $2 of $40 |
-| Jordan Addison | WR | MIN | vs CAR | 7.9 | - | +0.0 | +2.7 | 154881 | Denzel Boston | $2 of $40 |
+| Jordan Addison | WR | MIN | vs CAR | 7.9 | - | +0.0 | +2.7 | 162216 | Denzel Boston | $2 of $40 |
+| Elic Ayomanor | WR | TEN | vs WAS | 7.5 | 9.8 | +0.0 | +3.0 | 141040 | Denzel Boston | $2 of $40 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
@@ -102,6 +102,11 @@ _Lineup gain = change in this week's optimal lineup total. Value vs drop compare
 - [James Cook is one short of record streak of games with 75 yards and a TD](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-is-one-short-of-record-streak-of-games-with-75-yards-and-a-td) (+0.50)
 - [Bills vs Patriots Anytime Touchdown Picks: James Cook Has Scored in 10 Straight Games - TheSpread.com](https://news.google.com/rss/articles/CBMingFBVV95cUxONnZmZXNDMkVUWThxaGRkdEw2NkNDSVdBQmw4dUtYRFZnT3BrRmxoNEd5bnU3V3FSLVpnVDR0OW5XQkExVk5mZGVaeEVISlJIUDdGek9QUzF6Q2NHanY0TVdaSDFfTHBBbVFPTi1pcGNKZDl6YlRJRUttSkpFQTh0WG5wOG5pNGtjVnVzSE81T0ZlZEZNU0I4RlhiSDdnUQ?oc=5) (+0.40)
 - [NFL DFS Tournament (GPP) Plays For Week 13: Ride James Cook - FantasyLife](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnVGcDk1ZURTQ3h2X3hIRWtXdUV3WFBtVzNpMUhuYjVsU1dGWUdMR3l1SkhORHJPbmJBbmUxTWFRaEtoRU1Pcjg4SzkteUpfOG5ibE9RWmhubDFtNGdheWJnVmFyTjV3Sl8yRjV2WXhyeVZGMUJHbXZIbXRuNHFadTE5bFRxdnVp?oc=5) (+0.40)
+
+**Breece Hall** (-0.17)
+- [Jets' Breece Hall inactive against Raiders; Braelon Allen to start - Digg](https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wMzRGcVFvckZBVThfWDlQSDRwYWZjYmJ4bl9oNEJidDY0RTZ3VkMyVFBjSXQwSUU0UFJKZWxCR1VoajQ1eXBR?oc=5) (-0.70)
+- [Braelon Allen’s Inside Power Challenges Breece Hall’s Lead Role - Athlon Sports](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnRaR1RKT2tqOTZONnhVZ0lRQW1mazVuOFhKMVJ1bG8wMEdibU5FYkNES1F1TFdpcjVDUUcxOXg1ZDhuRHp3U3VFOGlyRzBkb0RmS1FkdWNveS1MSVZYbjV4X0xXQ2toS3FtN2VJekFnZEdkU2pyNDQxTExOMmgtUzRCb19seXBKOHV0WWNtTFlBUEx2Nml4Z1BfTlE?oc=5) (-0.45)
+- [The gap between Breece Hall and Braelon Allen is becoming hard to ignore - The Jet Press](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTElHOXM0bDdUYzltWHk1cTBaYW1HWXhEd0M0aXlzekwzaC1wRVEyeEQ0czdSZUZsc0t3T2I4TzY2TFZyMHl6eTI3ZW5lWVYwUy1GZ3R3MXIzZGtNc1ZTb0l0RjZaNVpxNEFSNXg1NGliMmI4YmV6cy1zTFZ3VXdNdDJoaTNPZnNyNlc4ZGc4clU2TFRDVXJaZkIyUW01VFJH?oc=5) (-0.45)
 
 **Matthew Golden** (+0.17)
 - [Can't-Miss Play: Jordan Love's 53-yard moonball has a Golden ending to it in New Orleans - NFL.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmVwYlFRY2h6T3A4TkViQW40SGl5OVJUUWtMM21zSWpqeFdiUEROdXE3dmRMQ0FDVnJFQlgwU08wNUpnQjRjSWx6cnZ2aENsVjdTWUxtd3o3aGVrOHpLbERwM2dvU3ZiZTBBc0pabGN2NlViUEFHQ2xVUWY1WThJS2p3ekRfX3JwMkpHQWtpSm9Ta2JoRzVHdUVISkJ3SnMtelc5bE5nLTJYNjJHMy11WDRyWlo?oc=5) (+0.50)

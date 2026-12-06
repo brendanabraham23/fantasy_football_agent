@@ -5,7 +5,7 @@
   "league_id": "1389327094277767168",
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-12-06T20:46:31+00:00",
+  "generated_at": "2026-12-06T22:29:24+00:00",
   "options": {
    "news": true,
    "weather": true
@@ -449,7 +449,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 16.6,
+   "proj": 16.66,
    "recent_avg": 9.8,
    "recent_games": 1,
    "usage_pts": null,
@@ -461,21 +461,158 @@
    "def_ratio": 1.16,
    "implied": 17.5,
    "weather": "63F, wind 3mph",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
+   "sentiment": 0.21,
+   "n_articles": 15,
+   "headlines": [
+    [
+     "Kedon Slovis to make first NFL start - USA Today",
+     0.6,
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnBPc3RlRW9Qc182TXpKekUzSUtaYzhoU25pbVZkcEVMYXlrRU9WbjZmQ3lkSW1rSWRjcHFFRkJpQzdpU1lOSDdqOFIzTE1aa2FlYkhOQzBXdlNwZmFJNHA2NXNXWTNQaG9OYjZJVUhTb28xdDlpSEtpdjVtM0c5bTRNUk9DN3BsVkZjU1lGVXcyOXk4YndFZ0pzSm1ueUotWTgzNlhHX0lMOWxDb3VJYTgxSzZxZTBzV096eGMtVDYtSTFTS2VEWVJCU3hIUQ?oc=5"
+    ],
+    [
+     "Arizona set to tie NFL record when Kedon Slovis makes first NFL start vs. Eagles - ClutchPoints",
+     0.4,
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0g1U0YwdlgtTlY0TzNtZkxQOE1pczhWT0NNb1FpZkFmQXhCdXlXcUd5ZXBpZGxLNkxGR3dnX1ExcGRSREc1THhEd3BwWlV1QU1YbUNwVGZrQ0FRMFRBdFF6SXp5NHZ2cDIzWG52dEFEekxlNUdKUGV5cjM5MUpJVExKUjRIek1rUFUxRmJiZ1ZrQ3cyUTE0?oc=5"
+    ],
+    [
+     "Slovis Throws Second NFL Touchdown Against Eagles in Week 13 - cwibc.co.id",
+     0.3,
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mak8yN3ZKR3o5aGNrOFhoY3dMbnNDbzExNzBVZExOY2lSZXV5bHJvY2pCRUh0M19wUWtEdGlOMG1MYU44a1dIeThSaWdscndxaW9YZFByYTlrMlhFMTZEa0hKRkxVbTZW?oc=5"
+    ]
+   ],
+   "articles": [
+    {
+     "title": "Slovis Throws Second NFL Touchdown Against Eagles in Week 13 - cwibc.co.id",
+     "score": 0.3,
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mak8yN3ZKR3o5aGNrOFhoY3dMbnNDbzExNzBVZExOY2lSZXV5bHJvY2pCRUh0M19wUWtEdGlOMG1MYU44a1dIeThSaWdscndxaW9YZFByYTlrMlhFMTZEa0hKRkxVbTZW?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T22:15:00+00:00"
+    },
+    {
+     "title": "Kedon Slovis Throws Touchdown to Trey McBride Against Eagles - bsinews.id",
+     "score": 0.3,
+     "source": "bsinews.id",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FRU9nT3Q1bDg5OXNiWkNiNzc4YXVocnBJa1dqRmRzNWlONEdIVHdxZFI4bmlMbEJqbDFQamZlQ0hpZ1N0WGdyMUNLTGdHYl9wMUgyOVcySlRfdGhMNTdHN1NYMUZ5V1BxbGM2ekdzVXc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T22:10:00+00:00"
+    },
+    {
+     "title": "Kedon Slovis Throws Second NFL Touchdown for Cardinals - Limapagi",
+     "score": 0.3,
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsWlhTSDVpX1RlUFRsd0Y3X055a2prOHZkb3F3eWZHc2pucXk3dVRieDNCRThLTENWeVNTbkhjNG9vZUExVElFSXZac0xWWHRKNlRzOTR1bkNPX25HZEdtb2o3M25MX3lfOU1Z?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T22:10:00+00:00"
+    },
+    {
+     "title": "Jihaad Campbell swings Slovis to the ground for a 12-yard sack - NFL.com",
+     "score": -0.15,
+     "source": "NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkxTck1acUZTeFVHRDhXZzVoUUp0c0ZYRmc2MjRxTk9KLUVyblBGS25CVEk1Y3ViUzllNnl0YWplYWNuZzZSNTk5THJ3TmRseE9NdEx1cTJhTmsyNlN4NWdQRnk5UFlxaHZMbWpwYW5FeEhIT3JGUXRWamppT0ItU1FmcFNMWnBxZ05CU0FBZFJ5U2M?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T22:09:04+00:00"
+    },
+    {
+     "title": "Kedon Slovis finds Trey McBride for 29-yard TD, giving Cardinals lead over Eagles | NFL Highlights - FOX Sports",
+     "score": 0.3,
+     "source": "FOX Sports",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NUk83NEg0MUxONlF6N1BvRHJKMFA4UHcwcnFkNjNrb2M5eXRBU1YyQUE3RkU5bG5nSEJxWTR2UFF2ZzRjU0ZXX0N4NUZ6UXAtanpvVHAybTJtMmlULTduUjBn?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T21:57:39+00:00"
+    },
+    {
+     "title": "Kedon Slovis' 29-yard TD strike to Trey McBride restores Cardinals' lead against Eagles - NFL.com",
+     "score": 0.3,
+     "source": "NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXhJQy1UMUhsbVJNeld0aVZpZmhHbEN4TnhrS1NsSFNkUWpuRVpvdklyem13WllXSEFudnl0NnY1TWNQX2JmY1M0MDM2emV6SGhFbC1xc21oTEhLWUo0amk5ejV4Y3Q2bksyNkZ1bGFhWXVCMnJYVFBCU2tNM245NjRvUWFhUVBWVmdnMndnT3JsS3lTRlIxcnlpNDhfNUZQeFE3eVFGU1RSSE4xa0ppX1Fn?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T21:53:46+00:00"
+    },
+    {
+     "title": "Cardinals Turn to Kedon Slovis for Historic NFL Quarterback Record - bsinews.id",
+     "score": 0.1,
+     "source": "bsinews.id",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EOUM3SzkwNVA0UVFaWUZqc1hFN2Ryc3dPbjNoeDdZWGNucnRUZW5SMkRhTjFpTXlLQWtjRzdySmc0SDl2REZGS0VFTXJJOWNMenRLazgxUDVLMWdfUDJnZ1hjTTlobjJnc05YOG5PdmNXbzhl?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T21:18:00+00:00"
+    },
+    {
+     "title": "Arizona set to tie NFL record when Kedon Slovis makes first NFL start vs. Eagles - ClutchPoints",
+     "score": 0.4,
+     "source": "ClutchPoints",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0g1U0YwdlgtTlY0TzNtZkxQOE1pczhWT0NNb1FpZkFmQXhCdXlXcUd5ZXBpZGxLNkxGR3dnX1ExcGRSREc1THhEd3BwWlV1QU1YbUNwVGZrQ0FRMFRBdFF6SXp5NHZ2cDIzWG52dEFEekxlNUdKUGV5cjM5MUpJVExKUjRIek1rUFUxRmJiZ1ZrQ3cyUTE0?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T17:35:22+00:00"
+    },
+    {
+     "title": "Kedon Slovis becomes Cardinals\u2019 fifth starting QB in 6 games vs. Eagles - Yahoo Sports",
+     "score": 0.3,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTEJBb1p5RmpqaFBIdG5Kd1lyc0JZbnI1QnhvRzNfbFI1R0k5Ny1Cak43VWtlMExlTkstYVJfSWt0UmxOSzhxVkRDSnV5RW0xeEpKXzV4TnNFRFBsZDR1cFVGZ3ZpVk96TFJFOGZnRXkxREFwMXZvZi0xN2dJOHBpTnd4VkFJMndiUzNTRW41bWtra0E?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T16:42:22+00:00"
+    },
+    {
+     "title": "Kedon Slovis becomes Cardinals\u2019 fifth starting QB in 6 games vs. Eagles - Eagles Wire",
+     "score": 0.3,
+     "source": "Eagles Wire",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVpHNW9uT09pX0ZlX2FLRmhZMTJyWmF1MDZVdUhkd3NZSHQ4cGN3NzZWMmJxdTJDNGg5bXk2amJxaHc5alZreG9vUE8wa1Y2dThZN0NpRERnS2ZBeVBSM28zeG5ZS0FrUm1xWnRTUVg2MWYyN3hvcXk2S1k4dnJud18tM1N6cFpZUi1Ka2M4ZW1mSl9MdkV6Skg1VWNIMmt5QlNHclhLT0JpU1U2TEF6bVUwWkdTdE4zeEdCbTd3cThJUV9nWDdQd3NzQTVDSGgtUk9YeFZ2U0ZaZXhHMDJyS1BlUQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T16:42:00+00:00"
+    },
+    {
+     "title": "Kedon Slovis vs. Eagles Week 13: Four Expectations for Cardinals QB - Yahoo Sports",
+     "score": 0.1,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYUlLRVdldGF4OUlNTktaRWxFREt5bVZtdmYxY3h3c1RKNjZRdW82d1lseWZqZzB5ZlVJRTRaQmhvRFhzempJaW5IN0c1ZjBjTl9OYzJ1Z05zTFZPQkNNODdMZFR1T0dqR0lIc3c4NlBzZDEwQXNNOGEwbWQtVzBTdTREM05OcVE?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T15:00:00+00:00"
+    },
+    {
+     "title": "Kedon Slovis' First NFL Start Shapes Our Cardinals vs. Eagles Score Prediction for Week 13 - Yahoo Sports",
+     "score": 0.1,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnRRSEhnOF9oM09RLV9jcFZ2YlNZN0NUZFl2TUgxNTRjR3pQWlhCS2xGTkRqcE5TWEY5NE1DMGhBU185dGcxUFhGcnZIaV9wU3JPb1VNOWRCSUtCLUY1ODRJSm5kZGtJMnBSSk9PUVFwUGM2ZmVvWWpDUzV3YmpsLXNXQm81dmJW?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T14:15:00+00:00"
+    },
+    {
+     "title": "NFL predictions: Can Kedon Slovis have a big day against a struggling Eagles defense - Revenge of the Birds",
+     "score": 0.3,
+     "source": "Revenge of the Birds",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTl9RR3RwWmh3Z1BiQktON2lhSThrTlRzSlN2bU1YRDEzZE5Xb0xfMllpcHZvMXh0UUdWNm1PSDBIX25CejR5V1gwYjNCYVRYWWhoak4xOV9mdE1Ea3h5VUl4OUlZR1ozcG82VkV4cWNMdTZYNjlzVUFCdmdYWTJnNWM1b1I3RTVodnVza2JDdVZnTUpTdnF0N09Cd185NzJrMHNQMEo5THMtQjRR?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T14:00:00+00:00"
+    },
+    {
+     "title": "How to watch Arizona Cardinals vs Philadelphia Eagles NFL game LIVE: Kedon Slovis set to be Cardinals 5th starting QB in six games, online streams, TV channels, and kick-off time - Goal.com",
+     "score": 0.3,
+     "source": "Goal.com",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXVCY1ZNeGNsaFRfaGpHcXNHempFeDB2eW1CakdGR3pRLXNFNU5HQ2xNVFREMFNjNHlEcXZCV3NGQy1CRktlRDVlekd2a01weDN1UTRCS3BFS2dXQWkxd3BLOU4wVmp1T3NueVZmX1BFWVRUanlZdjdHZkJWdDQ1S3dBWDc3MXpHSjFhX2RmSlNtdzQwSm4tR1ItVzlhci1kbl81Ti1vM0RLTnJvMlAxZmppbkpLWGxkSGc3ZWp1azNid2pmQXhj?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T13:48:56+00:00"
+    },
+    {
+     "title": "Kedon Slovis to make first NFL start - USA Today",
+     "score": 0.6,
+     "source": "USA Today",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnBPc3RlRW9Qc182TXpKekUzSUtaYzhoU25pbVZkcEVMYXlrRU9WbjZmQ3lkSW1rSWRjcHFFRkJpQzdpU1lOSDdqOFIzTE1aa2FlYkhOQzBXdlNwZmFJNHA2NXNXWTNQaG9OYjZJVUhTb28xdDlpSEtpdjVtM0c5bTRNUk9DN3BsVkZjU1lGVXcyOXk4YndFZ0pzSm1ueUotWTgzNlhHX0lMOWxDb3VJYTgxSzZxZTBzV096eGMtVDYtSTFTS2VEWVJCU3hIUQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T00:33:00+00:00"
+    }
+   ],
    "mult_injury": 1.0,
    "mult_matchup": 0.976,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
-   "base": 14.56,
-   "adj": 14.21,
+   "mult_sentiment": 1.017,
+   "base": 14.601999999999999,
+   "adj": 14.49,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
-   "ros_value": 13.2,
+   "ros_value": 13.23,
    "group": "candidate"
   },
   "11292": {
@@ -500,13 +637,13 @@
    "def_ratio": 0.84,
    "implied": 18.0,
    "weather": "39F, wind 5mph",
-   "sentiment": 0.062,
+   "sentiment": 0.038,
    "n_articles": 15,
    "headlines": [
     [
-     "Patriots QB Tommy DeVito held secret bye-week workouts \u2014 then lit up the Chargers - MassLive.com",
-     0.5,
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaURFRWlnbGNEdlY4WTZBaVo0VW5KOXpXQWgxeEhreUFLZElZNTBnX0d0X2JsZXR2dnYxWmg5cDlaZkp2V3Z0a2hIc1BMejVkcGFhcElxSUZDbVdrTXlBeWZqNkN3NkgxcWJncHlNZ200eXdCRjEzNFRxWVZnOWNzWU00Nzl3MjVKVVlQMGpESWVKSFVTbkRXeDNZVWYyYWR1cnBoWjJpX0c4cHRodVF5UkxaRmdBVWJGLU11ME1rTFNaNGV0?oc=5"
+     "Tommy DeVito's TD pass to Eli Raridon opens scoring in Bills-Patriots game - NFL.com",
+     0.3,
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqc3dxZkQ0MmpyMTJfUUJHcXB1WGljUEdzS2swNEtWZkFwSkVRQmZBWTdRVTg3eUJDY3JkRkMzS3kzQ3N3bUFwQmVVbnY2LXpYTThDVVdEV0tGUEtrd1RUS25SLTRwZ2hPWV8zanBGWU8wRUtuMUgyaDRlai0zWFZFZzVWTUNia2ZHemh6TFIwbk5oRXFuTUdZZUxaNTZMcW5R?oc=5"
     ],
     [
      "Tommy DeVito Gets Romeo Doubs Back As Patriots Face Bills Without Injured Drake Maye - NDTV Sports",
@@ -521,12 +658,44 @@
    ],
    "articles": [
     {
+     "title": "Ed Oliver and Greg Rousseau combine forces to dump DeVito for 9-yard sack - NFL.com",
+     "score": -0.15,
+     "source": "NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmo2UU9aTXBsU0ZtMGRtN3BJUFREU2QyeDNZdjlDV1hha2t2TmZJSWFzdVBnaS1iT0JXci1YZm5yT0dEMHJpX0FneXdRSm5oc3YxSUlMMWNjYzBGTmtPemdhYWxaeWFsRll3WnJfekwzenZ1Y05BT1ZpMkcwcVhkcmt3eTJQWlpMZXpZZnRQQlZ0czAwS0t4LU9nY0Z1clEya0E?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T21:58:41+00:00"
+    },
+    {
+     "title": "Tommy DeVito's TD pass to Eli Raridon opens scoring in Bills-Patriots game - NFL.com",
+     "score": 0.3,
+     "source": "NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZqc3dxZkQ0MmpyMTJfUUJHcXB1WGljUEdzS2swNEtWZkFwSkVRQmZBWTdRVTg3eUJDY3JkRkMzS3kzQ3N3bUFwQmVVbnY2LXpYTThDVVdEV0tGUEtrd1RUS25SLTRwZ2hPWV8zanBGWU8wRUtuMUgyaDRlai0zWFZFZzVWTUNia2ZHemh6TFIwbk5oRXFuTUdZZUxaNTZMcW5R?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T21:50:50+00:00"
+    },
+    {
+     "title": "Why Tommy DeVito Is Playing QB, Not Drake Maye - Heavy.com",
+     "score": 0.1,
+     "source": "Heavy.com",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdF9MSUFZejVKNmdrd1FwS0xNNnlfMXhocTFFOW91V1diMHQ5MkRGaGR5Wk1aNFJqV2lWTTBzTXp2eFpSZEZjYWRIRXJrMWI1YlVmSVcyT2NMT2U4RnNOLVZSblVYZHBxelBrTkI5OHFJNXMzVWd3cEY4cUIwbXlUbGJ0QThLa0hnUUlodE1OOA?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T19:05:11+00:00"
+    },
+    {
      "title": "NFL Prediction Panel Loves Bills' Chances vs. Patriots, Tommy DeVito - Sports Illustrated",
      "score": -0.15,
      "source": "Sports Illustrated",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0VJYVVJVktsbldEeENBTDYzV0c0b2tGd2lVNFB5RXZTand3eXdySTVrX0ViaUVoT0piOHZfM2VINWJGUS1udURvUlJDMWNCTkVQbHZzME5OLTZJQVRPaTY3Z2h5S3JMc1lndG15bjJwdUZvV1NzM09kc1Qwa2pBZkFhaWxvQmRISXY3TnZGNTlweURkUEd4NGVsaTBEZVBObmJmcE5jdzdJUVhUUElEbEJ0QQ?oc=5",
      "scorer": "llm",
      "published": "2026-12-06T17:15:00+00:00"
+    },
+    {
+     "title": "Patriots Week in Review: Tommy DeVito faces 10-1 Bills in first Gillette start - Audacy",
+     "score": 0.1,
+     "source": "Audacy",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMjBJS2p4OXFHWko5NDE5dExJOWFWQzBseHc5M1FOWmQ1ZnhsTTcta3NtMUNNempkZHdSOTE2VkI4eXI5azVpVHpLLTlTbGlYV0ZxcElVNFM3MUhkS1F5aG0tbGUwc0x5SnJuWVhVcGJJM21CanhzZG5HaEQzOVNpTFF5U00xZVljNmxLRXdzOUtnUUttSTluOXFXTzhhVmx1N0dhTV9WVE9zdnlLWmtUaUR0V2xaaHE1STZ6a0x3?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T15:15:00+00:00"
     },
     {
      "title": "Tommy DeVito Gets Romeo Doubs Back As Patriots Face Bills Without Injured Drake Maye - NDTV Sports",
@@ -566,7 +735,7 @@
      "source": "Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdnNvN05vS3dXM2dRSWlNcEF3T2FVR3FYN3c5SklfQmFTMTFKTThBbkFtelJHQUloRFhzU2NSekloZ1p6MnBPZkx2QmF3R2pCWVUxeG9PejEwaEh6cU9DTkg2QlJxOXp0T1Bod2p3ZFhsNTBXZllpOTB5R25jUXE5WGJhN1JxX1VjeURR?oc=5",
      "scorer": "llm",
-     "published": "2026-12-04T23:28:09+00:00"
+     "published": "2026-12-04T23:11:59+00:00"
     },
     {
      "title": "AFC Notes: Jared Verse, Tommy DeVito, Browns, Jets, Patriots - NFLTradeRumors.co",
@@ -607,46 +776,14 @@
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMl9wRzZJNVdySEhTaUtzeXpxeXRaU0ZYMVhPdjdNR2lYbVNNcVJDN040TndpYUNYT3EzYTlwMEl3ZE96QzM0dDVXOUZ5SVJ2dmcySGJUdWZtSFFSbl9XR1hfcWtGcUJXSGFuZkM3Q1NrLUNaRENuLTJqYW43ZVBjZFJlanlUc21aM0FiRU5QWENCbDk0eUNXNjEtRThxWXp0T2FXRlhfSkhwaGtidmh2NnpNNVdtdWs4clNqV2lJMkw3Z3E1a25Tcw?oc=5",
      "scorer": "llm",
      "published": "2026-12-04T10:31:10+00:00"
-    },
-    {
-     "title": "Patriots QB Tommy DeVito held secret bye-week workouts \u2014 then lit up the Chargers - MassLive.com",
-     "score": 0.5,
-     "source": "MassLive.com",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaURFRWlnbGNEdlY4WTZBaVo0VW5KOXpXQWgxeEhreUFLZElZNTBnX0d0X2JsZXR2dnYxWmg5cDlaZkp2V3Z0a2hIc1BMejVkcGFhcElxSUZDbVdrTXlBeWZqNkN3NkgxcWJncHlNZ200eXdCRjEzNFRxWVZnOWNzWU00Nzl3MjVKVVlQMGpESWVKSFVTbkRXeDNZVWYyYWR1cnBoWjJpX0c4cHRodVF5UkxaRmdBVWJGLU11ME1rTFNaNGV0?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-04T10:00:00+00:00"
-    },
-    {
-     "title": "Tommy DeVito has always been himself. The Patriots are loving it. - The Boston Globe",
-     "score": 0.05,
-     "source": "The Boston Globe",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHpPV294R0o3dm5oYTdZQ0lwNE9aTDVWbXBnVzlhU0lVRDFUVy1hSkpuS19hS2MxaEFtdk8xR3NrYXJ1ZTMwVWRlcC1jTFhMSlZlNmp3eFEyc1MyVGN0NTc4VkxTVzh3R0xKTVVmUW1IQkN0NHp4R09kYjRiQmx4a0U0QXoxU25SbXBFbU04bXdsNVd2LVZYNkc1V1N0UnB0TkJIRWp5ZWJqd3FsX3JiNg?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-04T09:00:00+00:00"
-    },
-    {
-     "title": "Patriots Castoff Joe Milton Wins Big Award as New England Turns to Tommy DeVito - Heavy.com",
-     "score": 0.3,
-     "source": "Heavy.com",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjVJZ0NyZ1JZMW1jVmpPM0NBREhycGpQa3FlaTBiblpTSVVrY0pHWE8yaGhHdDJaeVVFWjBWVzBLZndKTFhBUGpSVml6T09GVDdCMEdQT3dLTnVfWm51LUZGUEJFVk1JTkNkWGFfcUdxX1JlU0pNXzFtVU1oVWdEZ1FYN2NUWnZqS0pqOFdPaWVVMUk?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-04T00:37:00+00:00"
-    },
-    {
-     "title": "Tommy DeVito has \u2018a lot to build on\u2019 from Patriots starting debut - Boston Herald",
-     "score": 0.15,
-     "source": "Boston Herald",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUG1Ua3hUSk1zdTBfSDFDTUVNOXdjMWY3TkZxVWlaSmNVbGdRaXM3S3g4U1ZsZzJpN2JIOVZ0a1NuckJTQmJFY2xyWGE3bFJvZTZub2c5bmZMVmNpR3dYUE5MQTNDRDBYM1B2U1kyQzFid01sSUhxeUNSRlh2THgzQjVCTGJySGE2UHpnQ2p6TGFtR29Ib3MxTW4tTkpjN2N6MTI0LUFXaw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-03T20:45:04+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 0.842,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.005,
+   "mult_sentiment": 1.003,
    "base": 15.581,
-   "adj": 13.18,
+   "adj": 13.16,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -1020,7 +1157,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 14.76,
+   "proj": 14.75,
    "recent_avg": 4.7,
    "recent_games": 3,
    "usage_pts": null,
@@ -1032,21 +1169,158 @@
    "def_ratio": 1.02,
    "implied": 17.0,
    "weather": "58F, wind 15mph, rain 65%",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
+   "sentiment": -0.004,
+   "n_articles": 15,
+   "headlines": [
+    [
+     "Steelers Encouraged Not to Be Shy About Potential Mason Rudolph Benching - Yahoo Sports",
+     -0.3,
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQlBHZTNQWl85ZDh3bFROT3phRjBBQTZJQ082ZTZkSW1iT0Z6TUUwU3FOSWNFcm9RemVTeENLUWJRUl9UajFYRXlhdDlSMFM2a3BrVWo3Y3UxTkRmQXFnRzFjaUxJT3NPQ3kyZzk2OGsxUk5RdUFiVHh3RlRyaW1MMTJwR0kwOWExMXlLcXFQZ2JPNXE5?oc=5"
+    ],
+    [
+     "Steelers Bold Predictions vs. Texans: Rudolph's Deep Ball Powers a Sunday Night Statement Win? - Yahoo Sports",
+     0.2,
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRU1kc1EyTjhuQW5QZjRMcEFZa3dIZW1Gck4zUkJORmV3U2lFZHJHeFdjaDZWX0xQV0V3Q3RDVE13M0dQUUpudlVuLXVhQTg1NjFOa0FzaTV5SXVTMDc1V0NMVF9yQy1Gckprb01XUF9vdHRET1lsU21MZmtFcVJxX0laSTF4U29heGZ5cGtnbEZxUQ?oc=5"
+    ],
+    [
+     "Texans vs. Steelers prediction, best bet: Houston\u2019s rolling offense will outpace Mason Rudolph on \u2018SNF\u2019 - New York Post",
+     -0.15,
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXZyb2dmSGpkLVl3Yy04cXFOb083QkQ5eVZpblFaZG9qWklzQVFPYlZmM1dEZW9zVVdyUDBIZk9ncTdfN0U1R2IyVUFvWVc2eFIxRWRRVFRObFRfaTVGWWQ0aWRjZEtXRFdib3pfQXJLSU5CSHdOemxtVlNwN19oYS1tS0lzNUpleTJpT3pvd0dnOUd1eWxNR1N3enlmWHJQaEpORDROU0pwTE8ySUxMN3dOUlhXeDRIaUJCbWZiNA?oc=5"
+    ]
+   ],
+   "articles": [
+    {
+     "title": "Former Steelers Quarterback: Mason Rudolph Has More to Prove - Steelers Now",
+     "score": 0.0,
+     "source": "Steelers Now",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WLTl3cnNzbldDNzNnSmZHeGlpc1BGMlNnT2k0TEc3aEp0QW03V0g3OHhWalp6a1JvSnBqRjZ0UFR3aVoxMjZGdHNLaUpGd2V3Q29BeHRRUHNyaGhrSlNrbG5lS3ZsVDVSZDVpdG11aERVQXAtYk9zeDFaQQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T20:56:44+00:00"
+    },
+    {
+     "title": "Texans vs. Steelers prediction, best bet: Houston\u2019s rolling offense will outpace Mason Rudolph on \u2018SNF\u2019 - New York Post",
+     "score": -0.15,
+     "source": "New York Post",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXZyb2dmSGpkLVl3Yy04cXFOb083QkQ5eVZpblFaZG9qWklzQVFPYlZmM1dEZW9zVVdyUDBIZk9ncTdfN0U1R2IyVUFvWVc2eFIxRWRRVFRObFRfaTVGWWQ0aWRjZEtXRFdib3pfQXJLSU5CSHdOemxtVlNwN19oYS1tS0lzNUpleTJpT3pvd0dnOUd1eWxNR1N3enlmWHJQaEpORDROU0pwTE8ySUxMN3dOUlhXeDRIaUJCbWZiNA?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T20:00:00+00:00"
+    },
+    {
+     "title": "'I'll go run my routes and block': Mason Rudolph is the new Steelers QB, but DK Metcalf doesn't have much to say about the change - Operation Sports",
+     "score": 0.1,
+     "source": "Operation Sports",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNC0wQTJKaVNUeDFOQ2JURDBUWjA3MllSLUgyV1NSWklTbmxMeFBYSTNrN3JidXpVNkVMNTdSVnJ5WGdvSUlLenZlM3h6SXVCUU1FdTZ0djhMbWoxNm14SW5NQmpKclA3ZEJxSjBKWnUzNnZJNS1TRGxWbjByM0Q3b2U2a09oeHgyUVVqRHBzakpsMVk3ajdZTURwcDYxa2RhTHYwck1uRmpYRVlGZHo5U3k1VHlfOTJpUVFLd3VHRjRrc2w4X0ZhRmk0VFFiY1Q4QzdpX0RmVW0zSHRjclJsZUlTT3o3ejlFZ0ZBYQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T19:30:00+00:00"
+    },
+    {
+     "title": "Steelers Continue Mason Rudolph Adjustment Against Texans - Yahoo Sports",
+     "score": 0.0,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT3pPYnRLWmhzR1dBd05tZDNSb2xPYlRBNkZmWmRZR1VhdDJLd2pBU2RKRW5RTFNEbFczLVo0S1VOY29DdTg2dzQwckpBZGhjcVB1aUpyTC1tZEpua2VaSGdydTVybGYwUExRbzFpM0h5WG9KQ29yc3lkbzh1Q2lNbjFCelRHT0NNRV9rdnlOc2RnRWhoN04ydGVCRQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T18:18:27+00:00"
+    },
+    {
+     "title": "Will Mason Rudolph play against the Houston Texans tonight? Latest injury update on the Pittsburgh Steele - The Times of India",
+     "score": -0.1,
+     "source": "The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNc0ZBQUtGWFBNZXVVbTdNazJJRWEtMWtNUUYxb0lkUzFzMnBkaWFWcnhOcjZwMXN6WDQ1SUJVVnpQaTBQQXVqdUJVOGpLeGdaaUswMEVKeHV4WGxnRkt2ZWZCM1Z3OFBGTjZQQ201LUd0RWZRNS1VQzlsYWFpaFVZQWtsWW9TZEU3MEt1NzRicWlOOExaS0J0cE9VMWlpNkhlcVZDa01jMmE3TlBlSXIxaWdqeHJVcDJaSm41RmJIcThYTDBDbmJGMllxNkdtb3A2R0E0TTRpQ01KVFQ4OGNYUEU4dHVXLVdJQkowMUhOX2phZFBudjdwVWY1bXQ2MUsyM2hHVWZ2NDVyM3dpbk0waE1YeExKTzZla1RRbDhlZm5xUdIBpwJBVV95cUxNX0RGM3BsWXZzajk0WWRzTE80Sng5dDRTMExzaVJQMjBjVEhVbGpGQ3RmeXVRV0RhOU0xdlFhSWhROEpkWVd1akR2QlZwaGxubjZGdVJiTkxmQndrMjZsd1hvR0VlNXdKbzU4SnZlOHJRbktVYVVxOVJwdEVlMHI3d0hON1J6cEV5Z2lXN09zVmd4RGZ0WC1qZmNZcnJocmtIMGkzdTRsdGh1aFozOXRIUWtRNzVCNEVnVkxhQWhmVzlfZldFazl5QTI0SUtFd2tEQlRxaUdURkZmVzJNR2hLNVNyemw3OFU4SnFGdkJLSG5MWVNUT1lXMEFoRjFfWVlFWEVTbzdvek9aNFc1OFJKY05EZlRtYnRGOXl0UXZVRWR5OFcwY2s4?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T18:01:00+00:00"
+    },
+    {
+     "title": "Steelers Bold Predictions vs. Texans: Rudolph's Deep Ball Powers a Sunday Night Statement Win? - Yahoo Sports",
+     "score": 0.2,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRU1kc1EyTjhuQW5QZjRMcEFZa3dIZW1Gck4zUkJORmV3U2lFZHJHeFdjaDZWX0xQV0V3Q3RDVE13M0dQUUpudlVuLXVhQTg1NjFOa0FzaTV5SXVTMDc1V0NMVF9yQy1Gckprb01XUF9vdHRET1lsU21MZmtFcVJxX0laSTF4U29heGZ5cGtnbEZxUQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T18:00:00+00:00"
+    },
+    {
+     "title": "Insider Details Play-Calling Adjustment Steelers Made With Mason Rudolph - Steelers Depot",
+     "score": 0.05,
+     "source": "Steelers Depot",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWXNVY3J4NnRZWnVDempKa3Fvay0tTTRfNFJwTDUwOHVmSlhINlNuN2JiVzNrOVl1a09vaTlsRHVNOHJ6MzBUMWppalZaeWx4bHduMVBSZjRId3NNTmJNNG5ZOUh6QjIwbWhjckVncmpKUmI0VUtHdXNLX1o4bHhhQUVzelZaM1N3d1FHcEx1Q2FJcllhQW96MldFR2ZxMzFqdV9PUlh1ckZlZkk?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T17:50:21+00:00"
+    },
+    {
+     "title": "DK Metcalf's strange comments about Mason Rudolph put focus on their connection - Yahoo",
+     "score": -0.1,
+     "source": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEF0V2ppUjByWE5vZUltNnBnY2l3bi11OFNsdDFNdzlJQ0MzenpBMHAwNUE1bzlwbkthZ3pNT0FJVUpCWHVqUDBaVVpNeV9aTHZQOFBmZk1oY05RUExLZnVMNTFKNDE5dE9tSzdUTnlSVmp4NFF6bllxX3dnZ0dIMmxlQ1NHeTI1V0E?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T11:04:51+00:00"
+    },
+    {
+     "title": "Denver Broncos DT Malcolm Roach Fined for Hit on Steelers QB Mason Rudolph - Yahoo Sports",
+     "score": 0.0,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSkRqV2Q3QVF5U0dONzBDTXJKWGVreTNUd1pubFdjeWRnY3BFZGUteHkxTnF2b1JBek93QjhvWVlkdDY3WklqdzA1YkdneWlPeld3TnBKWUhGLVNuNHh3RF81VWFYdVBUM2NncThndzF6Z0pBRlpGQzVySGRobmpndEJDMEo3bmJQTkVIRg?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T01:02:00+00:00"
+    },
+    {
+     "title": "NFL makes decision on Steelers-Broncos incident involving Mason Rudolph - Sporting News",
+     "score": 0.0,
+     "source": "Sporting News",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR2ZoM1lORWZwMnBULU1lVjExWjBTbzZuMnlXTk1DemVlUC1Tem9lcm9MTGhYdjRRMkRGbG96STZJQmdOaUIxMWRqX2ptSGY1aVEzV25pc1l2QTN1U2QydW9JM2JUc3I4alg1VXF2Ym4zZTZyRmFYQlJNVG0zd3h3eWh1OUlidTNYck9SZlk2N2F6V1ZzZjdvQzBpWDIycEhiamwxXy11SnNoYm0ycVZ1SjJmSnhLRFg4M0xwOWliR2ZvMVJGNkZnWGNvNzhSVTVhMWpVbw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T22:39:22+00:00"
+    },
+    {
+     "title": "NFL Announces Punishment Decision After Mason Rudolph Incident - Yahoo Sports",
+     "score": 0.0,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUQ0eTlvNHlJdmZFRXhKbFBTMmg4WkwzeWtqTFZzZmlTZUIyTWp5bzhUVk5oYWpIUUNMSjIzWlBPM3g4YlZldjFCRnZMVW9zUXo5U3BkZm9GTVM1QjIxX1J2cFdRY1J4WW45RlRXZ2hXOWVWTWJpbUNKUzJMazlILXU1aUhnQVNnUFQ1Rk8wcVE5eHJSbHpF?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T22:08:04+00:00"
+    },
+    {
+     "title": "Steelers WR Michael Pittman Jr. Says Mason Rudolph Runs Meetings Very Similar to Aaron Rodgers After QB Switch - Pro Football Network",
+     "score": 0.1,
+     "source": "Pro Football Network",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMklLYmkwaWxxUkloaDhvVFdvVmpFLUZ1bFlwWlNSazlkOU1rcUhIQ2Q2UHE1SVIzazRuendnc3pWQUVYbXVTYU04eUlxblJnc0d2Y1U1TndjT2RmMXFVUzl6WmR2STIxeWNFUk4tYVBDVFpBR2pORnF1V1QtclhaaVlvbXdITWxzc2VaQlBYbUtRQ0Z6ak5pSC1xdXl1dzdt?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T19:04:07+00:00"
+    },
+    {
+     "title": "\u201cHe Needs Media Training,\u201d \u201cEntire Locker Room Is Falling Apart\u201d: NFL Fans React to DK Metcalf\u2019s Comments About Mason Rudolph As New Steelers QB1 - AOL.com",
+     "score": 0.0,
+     "source": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1daMDNiSEJ2SUI0Q2p3MGFmdERUbWZhVExQQWFqWW5kMzVSSDRvSWc5bU5IbFNNakwxTjFnVy1aei1PLWtwZFN1bzdKU3N3RGVuZFROZjZKT1E5QUROcm1ZWEFUR2V0c2k2QjlNSGNHaDFXVDdnbWFLbVJqcGZXUnlXcGk?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T17:39:49+00:00"
+    },
+    {
+     "title": "Mason Rudolph Week 13 Outlook for Fantasy Football (2026) - RotoBaller",
+     "score": 0.1,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNVdlSm83TmZYZzZaZDB4T3NvTXlScXZqLUlPRkw5ME9BWFRBa3Utamc0S2ZlNGotWFlYWVFtUkgwRkhSV0VHb1BERUJlRDduX0JBakQ2Mm9fTXk4VHZwTE1fUFlWY1pFNnlCVnh2Zkp5Z3FfaVBCcmdpQnFPWDRRenlXUi1VUFRPclN6UWRVRVFORTA?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T16:28:14+00:00"
+    },
+    {
+     "title": "Steelers Encouraged Not to Be Shy About Potential Mason Rudolph Benching - Yahoo Sports",
+     "score": -0.3,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQlBHZTNQWl85ZDh3bFROT3phRjBBQTZJQ082ZTZkSW1iT0Z6TUUwU3FOSWNFcm9RemVTeENLUWJRUl9UajFYRXlhdDlSMFM2a3BrVWo3Y3UxTkRmQXFnRzFjaUxJT3NPQ3kyZzk2OGsxUk5RdUFiVHh3RlRyaW1MMTJwR0kwOWExMXlLcXFQZ2JPNXE5?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T15:59:09+00:00"
+    }
+   ],
    "mult_injury": 1.0,
    "mult_matchup": 0.901,
    "mult_weather": 1.0,
    "mult_sentiment": 1.0,
-   "base": 11.741999999999999,
-   "adj": 10.58,
+   "base": 11.735,
+   "adj": 10.57,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
-   "ros_value": 9.73,
+   "ros_value": 9.72,
    "group": "candidate"
   },
   "8210": {
@@ -1346,7 +1620,7 @@
    "mult_sentiment": 1.003,
    "base": 9.82,
    "adj": 10.18,
-   "trending_adds": 71540,
+   "trending_adds": 80101,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -1522,7 +1796,7 @@
    "mult_sentiment": 0.995,
    "base": 8.835999999999999,
    "adj": 9.78,
-   "trending_adds": 203960,
+   "trending_adds": 218084,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -1703,17 +1977,154 @@
    "def_ratio": 1.26,
    "implied": 29.25,
    "weather": "48F, wind 12mph",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
+   "sentiment": -0.117,
+   "n_articles": 15,
+   "headlines": [
+    [
+     "Seahawks\u2019 Jadarian Price, Cooper Kupp injury updates are concerning vs. Cowboys - Yahoo Sports",
+     -0.4,
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSEk0VXQ0TjJFV1RUVFRZTTR0VHRCekZHb005dF9FWkFfVDBMd1d0ZTVBbHNVOENELUtrWVZVNTRKblBZUlhpWFdnWHlQOWJ6cnBZOExiVkJNbW8wd2FGNHdoOVQ3YTJvUzZJMnVSZ2RIZzhmQ0xtTEtUOGVFYTNTTzhBb01MQkptYzlUOFdScUZSdw?oc=5"
+    ],
+    [
+     "Seahawks Get Concerning Cooper Kupp Injury Update Before Cowboys Game - Heavy.com",
+     -0.4,
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LVWRRcEU3b2puQ2VBVDd0cGNzRlQwaVpVZFlhR29rbU1TRzlXZElUaHNGbXdDS2RhbDBQcVY4SXBSdEdIMl83Vm9EMG9wczkxQzlRU0FUS0pIdDFiQ3NLbHNBeEtacTJjMFlEOVdiOWJPczYwaWNOR2w0SUNZUQ?oc=5"
+    ],
+    [
+     "Jadarian Price, Cooper Kupp downgrade on Friday - NBC Sports",
+     -0.35,
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXQtWmd4LTdoZDRJWFFDZFNsY0hXSnF2OGhqLWtISDZuZ0pYSDVDT3pKNGQ5dW5qZ0VaclFVQWt5b2hBa2tDeWJLV3VOdkF0akdlYTRCb1JIZmtobjVaUWdfNDVMMWdvS2Y4YU9MTndWMEpiY1RTWmVwWFpNUEhYMmVvdHAtQzAzVXQwOFA4UWRDVmJHdWtiSDJUOWRvVjFpbUtwVll1d2RRRGJNaGswZVd3?oc=5"
+    ]
+   ],
+   "articles": [
+    {
+     "title": "Seahawks Plan for Cooper Kupp Against Cowboys - Wisevoter",
+     "score": 0.05,
+     "source": "Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3JZdHNfRnJObFBuQ1RTNF9RaDE2TGFWQ0Rjd2VwaUVXR2YwV0lLY3ZQY2htSGY4ek1pZGtkdmR5c3BSOEtWTVI1RWx4d1I4cUIwcklZVDJZSnNZRmYwTXRsMnl2NHVZQ3k2NDlrZWZIOUZfTHNnbWlrNDZMVXhrNA?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T06:13:00+00:00"
+    },
+    {
+     "title": "Seahawks Coach Mike Macdonald Clears Up Cooper Kupp\u2019s Status Before Cowboys Game - Heavy.com",
+     "score": 0.1,
+     "source": "Heavy.com",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRmVjLXlLYS1rVjlKQ29YR3kyczd0aC1HbnhrNkMtbXMyN3M4QW5ld1ZTR1VJR2VPeUkyNzNFRWFESTY5ZWJsTE5VZ1UtTWxtaUg3Z3d6OE1vZ3pMSm03dWFSY3NINkFxR1JWZmhpWE5QYmdEcFY3QWRCX19maGVpLVpzOExxQzNFcmpJeXZ3czg2MjFx?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T05:48:24+00:00"
+    },
+    {
+     "title": "Cooper Kupp Week 13 Preview vs. the Cowboys - Fox Sports 990",
+     "score": 0.0,
+     "source": "Fox Sports 990",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdl9wcVpOYmdKNUEyRmJmZm85OGIwa0djYkVaT1BkMUVMRkdCTGtRUVRXOEtVSkhfQ0hXd21lZEhRc1B2dDhWcHhNLTU0U1RPbEx2WjMwb3pyd0VFOGl1dll4MVIyNU1EWnJ5V2VUQlExQkwyQjZUeDhzcEpwN0pjVXdzdmVWRE9rWUdtOE1Jb0xCc2QyMlZaeE1B?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T04:37:07+00:00"
+    },
+    {
+     "title": "Cooper Kupp (hip) not on injury report for Week 13 - NBC Sports",
+     "score": 0.2,
+     "source": "NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUTY3WWc4YVdUQ0FqdFpTSTBoSWtJQlFnRFBXZ2tFc01nZ3lPR2dKM1A4YVBnb01iYkRyTVkwODcwNzdvOHBEVkxqLVozc2poRHludkhRSk5YMFVrdXZNaDFMYjd3WG5kTjVES2s0U3I4YXVjcmVDMGVyd1NEdjFjbVZPSFN3S0hBZDNUR1MwNDBRMHBWZGFndHhuZHBGeGVNLWFaRkFQTXRiS3ViT0ltdGkwV3M?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T03:35:24+00:00"
+    },
+    {
+     "title": "Cooper Kupp (hip) sits out Friday\u2019s practice - NBC Sports",
+     "score": -0.25,
+     "source": "NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazV2clA0c1NOcEY0cFRfTmJ3eWdWaDd5NUdoOUlOMFREV2hSa0VtU2RCWGRtWXdhUU4tQVU5bzBvLW01eHNya2hzMXg4dm05cks3WFRBaVFCNHNYRHJHTlpUQm52VWk2RGZfY3lGanRUdEt6M1VUakM2bUN1OFFpbXIyRTNNSmdqT2hDRGF2am1uQktqcFBZLUN6R0ctRV96cW5UbUlDQlBNTzg?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T03:09:11+00:00"
+    },
+    {
+     "title": "Jadarian Price, Cooper Kupp downgrade on Friday - NBC Sports",
+     "score": -0.35,
+     "source": "NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXQtWmd4LTdoZDRJWFFDZFNsY0hXSnF2OGhqLWtISDZuZ0pYSDVDT3pKNGQ5dW5qZ0VaclFVQWt5b2hBa2tDeWJLV3VOdkF0akdlYTRCb1JIZmtobjVaUWdfNDVMMWdvS2Y4YU9MTndWMEpiY1RTWmVwWFpNUEhYMmVvdHAtQzAzVXQwOFA4UWRDVmJHdWtiSDJUOWRvVjFpbUtwVll1d2RRRGJNaGswZVd3?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T03:09:11+00:00"
+    },
+    {
+     "title": "Cooper Kupp Cleared to play Monday - Fantasy Footballers Podcast",
+     "score": 0.2,
+     "source": "Fantasy Footballers Podcast",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUktSnVXdVRXNVlNUlBwOFMySGVRdjFmaFhJZnFDRFBoYTVMVEV6RzhhRHZYaHFMbjFrNHZ0blA0blpNdWE3c01zalJuVVFhcTFUYWNLNW1nWVdOU3BHczNyT1h1NjlYN1BqTkxsbm0yNUU5c19KUWotYW4xcGNkNnFUcmhKdE5CZTJ6cjFn?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T22:47:40+00:00"
+    },
+    {
+     "title": "Rico Dowdle or Cooper Kupp: Who Should I Start in Week 13? - RotoWire",
+     "score": 0.0,
+     "source": "RotoWire",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjZnd19PTHJsRlFDVFA2d1c5VnUxU0o5VEdpU3FRMjV5aXdEQzFqMmhUcXVBVWNVang4LW51bTFKYzFUbVVIZjVSdlNqVGN1NTV0cVhCdGt2a0RsVkI5UkxjNFVjWk45cmVUYWFWQkpUaGZBVGQtYkxTeklXQkVzTFM4cU5SQQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T13:21:49+00:00"
+    },
+    {
+     "title": "Seahawks\u2019 Jadarian Price, Cooper Kupp injury updates are concerning vs. Cowboys - Yahoo Sports",
+     "score": -0.4,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSEk0VXQ0TjJFV1RUVFRZTTR0VHRCekZHb005dF9FWkFfVDBMd1d0ZTVBbHNVOENELUtrWVZVNTRKblBZUlhpWFdnWHlQOWJ6cnBZOExiVkJNbW8wd2FGNHdoOVQ3YTJvUzZJMnVSZ2RIZzhmQ0xtTEtUOGVFYTNTTzhBb01MQkptYzlUOFdScUZSdw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T02:20:00+00:00"
+    },
+    {
+     "title": "Cooper Kupp unable to practice Friday - Yahoo Sports",
+     "score": -0.3,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRVZDMUI2dE4yc1NPMnEzRk1UWnI4N0hxMC1McURkSEJYUDE1ejFiUmxfOGQ1VTI2TEdVd0RNYldFb3dQSjRnMzJIYWFtdThaN2owQmwyRTl6OUlMSnp1dHlCZFh5dVowR1dPRHNrMXQtYk55ZDBDTkJ6SEVjUmd1aVBXdjhGSHkzZFlub2JZN1g?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T01:36:00+00:00"
+    },
+    {
+     "title": "Seahawks Get Concerning Cooper Kupp Injury Update Before Cowboys Game - Heavy.com",
+     "score": -0.4,
+     "source": "Heavy.com",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LVWRRcEU3b2puQ2VBVDd0cGNzRlQwaVpVZFlhR29rbU1TRzlXZElUaHNGbXdDS2RhbDBQcVY4SXBSdEdIMl83Vm9EMG9wczkxQzlRU0FUS0pIdDFiQ3NLbHNBeEtacTJjMFlEOVdiOWJPczYwaWNOR2w0SUNZUQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T01:25:00+00:00"
+    },
+    {
+     "title": "Cooper Kupp Downgrades to DNP on Friday - Fantasy Footballers Podcast",
+     "score": -0.3,
+     "source": "Fantasy Footballers Podcast",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObDFib3padHVKbXNoUnlSSURzTk9NOGxRR180RGNtUEZpY3BZUXY0QWdIRHF4c3FtMXo5cHBQaWZiUGx4WHYzTmU2UV8yVF9tN012ZUFIV215YllIc2VwbnVMRjlhT2d1dUI2cGlxcEJSc04yY2l4dVJTaWV6TmtuSkJBVm1IS25wTC1Bci1OaGFaNldt?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T01:07:37+00:00"
+    },
+    {
+     "title": "Seahawks WR Cooper Kupp and RB Jadarian Price did not practice Friday - Seahawks Wire",
+     "score": -0.3,
+     "source": "Seahawks Wire",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY05PTUhqUnV4clFjRlFIOVk2ejRHNkptTnNoOHhwbllYSmV0a2h4ZXVqT2pGZlhKUmJ4aThYekkzUWlUUV9aX3NfNkhsSDdKUHh1VXhKN3RrdDViUXFpUzJJZ0daN0N3TENfWm12d1pZZUJCVk5tcmd3OTJqbWU0b3pqWk11WWt4aFRqQkNXbHI2bVRzc2pEd2dLWWJQV0gwMXVCSUpoUE4wMThOYWViNTJxYkdsLW4tdm90b3hQb3lmekxrS1M4bDdOeFMyUHZPaXptYlZzUXhfdjZYM3RIQzJQN1VYZw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T00:41:00+00:00"
+    },
+    {
+     "title": "Seahawks-Cowboys injury report: Good news on Quenton Nelson, bad news on Cooper Kupp - Yahoo Sports",
+     "score": -0.35,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHhjRmhMX0puRHl1bGZxNGVqNHpPeUw2d1I4WmxEU2E4YUVyQmpmblBqVUszdFB5SmZHUWhmVnJqRmNVY3VTeHNGVDEyNUdyZHNpV3BTbTc3NGZ1bm1hYUY4VUx2Y3F5YmlBS3NFZUltSmpwb0lFNS1EQ2VDeHRnekdxVkJNUm9ZcTExVXdlUGpiZw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T00:35:00+00:00"
+    },
+    {
+     "title": "Cooper Kupp Dealing with hip issue - Fantasy Footballers Podcast",
+     "score": -0.3,
+     "source": "Fantasy Footballers Podcast",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSXd3QktDMXpQQjhycXFjcG52Tm9VR1N3U2ZfNnd0RU5wQ1dqZmR1RjRWLWg5ZTUyRUVzWk12dGJ2UWZxTElldnZGcVBleGppQjZvT082NlBCcjVLdVpWM3hGZ1R2RWJYcTZXc24taThBSlhWY3VRbGFEdlZydGpWVk5namdDR2pxTm5GaFp3?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T23:32:37+00:00"
+    }
+   ],
    "mult_injury": 1.0,
    "mult_matchup": 1.2,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
+   "mult_sentiment": 0.991,
    "base": 7.712999999999999,
-   "adj": 9.26,
-   "trending_adds": 316602,
+   "adj": 9.17,
+   "trending_adds": 364554,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -1752,7 +2163,7 @@
    "mult_sentiment": 1.0,
    "base": 11.081,
    "adj": 9.25,
-   "trending_adds": 90040,
+   "trending_adds": 85480,
    "slot": null,
    "notes": [],
    "matchup_grade": "F",
@@ -1791,7 +2202,7 @@
    "mult_sentiment": 1.0,
    "base": 10.373999999999999,
    "adj": 9.21,
-   "trending_adds": 115688,
+   "trending_adds": 155240,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -1830,7 +2241,7 @@
    "mult_sentiment": 1.0,
    "base": 8.299,
    "adj": 8.95,
-   "trending_adds": 63834,
+   "trending_adds": 0,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -1986,50 +2397,11 @@
    "mult_sentiment": 1.0,
    "base": 6.905,
    "adj": 8.29,
-   "trending_adds": 110950,
+   "trending_adds": 122035,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
    "ros_value": 6.08,
-   "group": "candidate"
-  },
-  "11637": {
-   "player_id": "11637",
-   "name": "Keon Coleman",
-   "position": "WR",
-   "team": "BUF",
-   "opp": "NE",
-   "is_home": false,
-   "on_bye": false,
-   "injury_status": null,
-   "injury_detail": null,
-   "proj": 8.06,
-   "recent_avg": 1.93,
-   "recent_games": 3,
-   "usage_pts": 4.49,
-   "targets_avg": 2.7,
-   "carries_avg": 0.0,
-   "recent_form": 3.85,
-   "def_rank": 29,
-   "def_teams": 32,
-   "def_ratio": 1.19,
-   "implied": 26.5,
-   "weather": "39F, wind 5mph",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
-   "mult_injury": 1.0,
-   "mult_matchup": 1.2,
-   "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
-   "base": 6.797000000000001,
-   "adj": 8.16,
-   "trending_adds": 80406,
-   "slot": null,
-   "notes": [],
-   "matchup_grade": "A",
-   "ros_value": 5.0,
    "group": "candidate"
   },
   "12474": {
@@ -2181,13 +2553,52 @@
    "mult_sentiment": 1.0,
    "base": 8.33,
    "adj": 7.86,
-   "trending_adds": 154881,
+   "trending_adds": 162216,
    "slot": null,
    "notes": [
     "Questionable (Thumb)"
    ],
    "matchup_grade": "C",
    "ros_value": 8.33,
+   "group": "candidate"
+  },
+  "12494": {
+   "player_id": "12494",
+   "name": "Kyle McCord",
+   "position": "QB",
+   "team": "MIA",
+   "opp": "DEN",
+   "is_home": false,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 9.18,
+   "recent_avg": 10.95,
+   "recent_games": 3,
+   "usage_pts": null,
+   "targets_avg": null,
+   "carries_avg": null,
+   "recent_form": 10.95,
+   "def_rank": 17,
+   "def_teams": 32,
+   "def_ratio": 1.03,
+   "implied": 10.0,
+   "weather": "33F, wind 3mph",
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 1.0,
+   "mult_matchup": 0.8,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 9.710999999999999,
+   "adj": 7.77,
+   "trending_adds": 0,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "C",
+   "ros_value": 10.06,
    "group": "candidate"
   },
   "12502": {
@@ -2222,7 +2633,7 @@
    "mult_sentiment": 1.0,
    "base": 6.519,
    "adj": 7.77,
-   "trending_adds": 120071,
+   "trending_adds": 108752,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2261,50 +2672,11 @@
    "mult_sentiment": 1.0,
    "base": 6.475,
    "adj": 7.77,
-   "trending_adds": 302386,
+   "trending_adds": 280287,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
    "ros_value": 5.77,
-   "group": "candidate"
-  },
-  "12494": {
-   "player_id": "12494",
-   "name": "Kyle McCord",
-   "position": "QB",
-   "team": "MIA",
-   "opp": "DEN",
-   "is_home": false,
-   "on_bye": false,
-   "injury_status": null,
-   "injury_detail": null,
-   "proj": 9.12,
-   "recent_avg": 10.95,
-   "recent_games": 3,
-   "usage_pts": null,
-   "targets_avg": null,
-   "carries_avg": null,
-   "recent_form": 10.95,
-   "def_rank": 17,
-   "def_teams": 32,
-   "def_ratio": 1.03,
-   "implied": 10.0,
-   "weather": "33F, wind 3mph",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
-   "mult_injury": 1.0,
-   "mult_matchup": 0.8,
-   "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
-   "base": 9.668999999999999,
-   "adj": 7.74,
-   "trending_adds": 0,
-   "slot": null,
-   "notes": [],
-   "matchup_grade": "C",
-   "ros_value": 10.04,
    "group": "candidate"
   },
   "5846": {
@@ -2417,50 +2789,11 @@
    "mult_sentiment": 1.0,
    "base": 8.042,
    "adj": 7.47,
-   "trending_adds": 165956,
+   "trending_adds": 141040,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
    "ros_value": 8.59,
-   "group": "candidate"
-  },
-  "7812": {
-   "player_id": "7812",
-   "name": "Simi Fehoko",
-   "position": "WR",
-   "team": "ARI",
-   "opp": "PHI",
-   "is_home": true,
-   "on_bye": false,
-   "injury_status": null,
-   "injury_detail": null,
-   "proj": 7.0,
-   "recent_avg": 6.63,
-   "recent_games": 3,
-   "usage_pts": 8.82,
-   "targets_avg": 4.7,
-   "carries_avg": 1.0,
-   "recent_form": 8.27,
-   "def_rank": 30,
-   "def_teams": 32,
-   "def_ratio": 1.21,
-   "implied": 17.5,
-   "weather": "63F, wind 3mph",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
-   "mult_injury": 1.0,
-   "mult_matchup": 0.999,
-   "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
-   "base": 7.380999999999999,
-   "adj": 7.37,
-   "trending_adds": 159160,
-   "slot": null,
-   "notes": [],
-   "matchup_grade": "A",
-   "ros_value": 6.81,
    "group": "candidate"
   },
   "6650": {
@@ -2495,11 +2828,50 @@
    "mult_sentiment": 1.0,
    "base": 6.645,
    "adj": 7.34,
-   "trending_adds": 175568,
+   "trending_adds": 168408,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
    "ros_value": 5.17,
+   "group": "candidate"
+  },
+  "7812": {
+   "player_id": "7812",
+   "name": "Simi Fehoko",
+   "position": "WR",
+   "team": "ARI",
+   "opp": "PHI",
+   "is_home": true,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 6.93,
+   "recent_avg": 6.63,
+   "recent_games": 3,
+   "usage_pts": 8.82,
+   "targets_avg": 4.7,
+   "carries_avg": 1.0,
+   "recent_form": 8.27,
+   "def_rank": 30,
+   "def_teams": 32,
+   "def_ratio": 1.21,
+   "implied": 17.5,
+   "weather": "63F, wind 3mph",
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 1.0,
+   "mult_matchup": 0.999,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 7.331999999999999,
+   "adj": 7.32,
+   "trending_adds": 164072,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "A",
+   "ros_value": 6.78,
    "group": "candidate"
   },
   "8259": {
@@ -2612,11 +2984,50 @@
    "mult_sentiment": 1.0,
    "base": 5.79,
    "adj": 6.95,
-   "trending_adds": 1276794,
+   "trending_adds": 1383372,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
    "ros_value": 5.79,
+   "group": "candidate"
+  },
+  "13274": {
+   "player_id": "13274",
+   "name": "Germie Bernard",
+   "position": "WR",
+   "team": "PIT",
+   "opp": "HOU",
+   "is_home": true,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 7.2,
+   "recent_avg": 5.93,
+   "recent_games": 3,
+   "usage_pts": 8.74,
+   "targets_avg": 5.0,
+   "carries_avg": 0.3,
+   "recent_form": 8.04,
+   "def_rank": 23,
+   "def_teams": 32,
+   "def_ratio": 1.06,
+   "implied": 17.0,
+   "weather": "58F, wind 15mph, rain 65%",
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 1.0,
+   "mult_matchup": 0.919,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 7.452,
+   "adj": 6.85,
+   "trending_adds": 0,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "B",
+   "ros_value": 6.56,
    "group": "candidate"
   },
   "11577": {
@@ -2690,7 +3101,7 @@
    "mult_sentiment": 1.0,
    "base": 7.587,
    "adj": 6.57,
-   "trending_adds": 202239,
+   "trending_adds": 200160,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -2729,7 +3140,7 @@
    "mult_sentiment": 1.0,
    "base": 6.942,
    "adj": 6.57,
-   "trending_adds": 144999,
+   "trending_adds": 139473,
    "slot": null,
    "notes": [],
    "matchup_grade": "-",
@@ -2785,7 +3196,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 7.74,
+   "proj": 7.73,
    "recent_avg": 7.27,
    "recent_games": 3,
    "usage_pts": 4.57,
@@ -2805,8 +3216,8 @@
    "mult_matchup": 0.888,
    "mult_weather": 1.0,
    "mult_sentiment": 1.0,
-   "base": 6.993,
-   "adj": 6.21,
+   "base": 6.986,
+   "adj": 6.2,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -3004,11 +3415,50 @@
    "mult_sentiment": 1.0,
    "base": 6.468999999999999,
    "adj": 5.9,
-   "trending_adds": 228410,
+   "trending_adds": 203756,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
    "ros_value": 6.25,
+   "group": "candidate"
+  },
+  "11729": {
+   "player_id": "11729",
+   "name": "Sione Vaki",
+   "position": "RB",
+   "team": "DET",
+   "opp": "ATL",
+   "is_home": false,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 4.53,
+   "recent_avg": 3.53,
+   "recent_games": 3,
+   "usage_pts": 5.79,
+   "targets_avg": 1.7,
+   "carries_avg": 4.3,
+   "recent_form": 5.23,
+   "def_rank": 31,
+   "def_teams": 32,
+   "def_ratio": 1.2,
+   "implied": 30.5,
+   "weather": "69F, wind 11mph",
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 1.0,
+   "mult_matchup": 1.2,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 4.74,
+   "adj": 5.69,
+   "trending_adds": 239372,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "A",
+   "ros_value": 4.03,
    "group": "candidate"
   },
   "10937": {
@@ -3082,7 +3532,7 @@
    "mult_sentiment": 1.0,
    "base": 6.885,
    "adj": 5.59,
-   "trending_adds": 80649,
+   "trending_adds": 85239,
    "slot": null,
    "notes": [],
    "matchup_grade": "F",
@@ -3160,7 +3610,7 @@
    "mult_sentiment": 1.0,
    "base": 5.351,
    "adj": 5.44,
-   "trending_adds": 77064,
+   "trending_adds": 85640,
    "slot": null,
    "notes": [],
    "matchup_grade": "-",
@@ -3199,7 +3649,7 @@
    "mult_sentiment": 1.0,
    "base": 5.352999999999999,
    "adj": 5.3,
-   "trending_adds": 81126,
+   "trending_adds": 81171,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -3277,7 +3727,7 @@
    "mult_sentiment": 1.0,
    "base": 5.116,
    "adj": 4.94,
-   "trending_adds": 165258,
+   "trending_adds": 157554,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -3433,7 +3883,7 @@
    "mult_sentiment": 1.0,
    "base": 4.064,
    "adj": 4.56,
-   "trending_adds": 454275,
+   "trending_adds": 381573,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -3472,7 +3922,7 @@
    "mult_sentiment": 1.0,
    "base": 5.112,
    "adj": 4.54,
-   "trending_adds": 120360,
+   "trending_adds": 117492,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -3489,7 +3939,7 @@
    "on_bye": false,
    "injury_status": "Questionable",
    "injury_detail": "Illness",
-   "proj": 7.07,
+   "proj": 7.06,
    "recent_avg": 7.2,
    "recent_games": 3,
    "usage_pts": 5.14,
@@ -3509,8 +3959,8 @@
    "mult_matchup": 0.8,
    "mult_weather": 1.0,
    "mult_sentiment": 1.0,
-   "base": 6.644,
-   "adj": 4.52,
+   "base": 6.637,
+   "adj": 4.51,
    "trending_adds": 0,
    "slot": null,
    "notes": [
@@ -3591,7 +4041,7 @@
    "mult_sentiment": 1.0,
    "base": 3.577,
    "adj": 3.96,
-   "trending_adds": 87795,
+   "trending_adds": 97272,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -3708,7 +4158,7 @@
    "mult_sentiment": 1.0,
    "base": 2.9889999999999994,
    "adj": 2.69,
-   "trending_adds": 69448,
+   "trending_adds": 68384,
    "slot": null,
    "notes": [],
    "matchup_grade": "F",
@@ -3754,6 +4204,86 @@
    "ros_value": 2.23,
    "group": "candidate"
   },
+  "11637": {
+   "player_id": "11637",
+   "name": "Keon Coleman",
+   "position": "WR",
+   "team": "BUF",
+   "opp": "NE",
+   "is_home": false,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 0,
+   "recent_avg": 1.93,
+   "recent_games": 3,
+   "usage_pts": 4.49,
+   "targets_avg": 2.7,
+   "carries_avg": 0.0,
+   "recent_form": 3.85,
+   "def_rank": 29,
+   "def_teams": 32,
+   "def_ratio": 1.19,
+   "implied": 26.5,
+   "weather": "39F, wind 5mph",
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 1.0,
+   "mult_matchup": 1.2,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 1.155,
+   "adj": 1.39,
+   "trending_adds": 76509,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "A",
+   "ros_value": 0.96,
+   "group": "candidate"
+  },
+  "8205": {
+   "player_id": "8205",
+   "name": "Isiah Pacheco",
+   "position": "RB",
+   "team": "DET",
+   "opp": "ATL",
+   "is_home": false,
+   "on_bye": false,
+   "injury_status": "IR",
+   "injury_detail": "Back",
+   "proj": 0,
+   "recent_avg": 0.0,
+   "recent_games": 3,
+   "usage_pts": 0.0,
+   "targets_avg": 0.0,
+   "carries_avg": 0.0,
+   "recent_form": 0.0,
+   "def_rank": 31,
+   "def_teams": 32,
+   "def_ratio": 1.2,
+   "implied": 30.5,
+   "weather": "69F, wind 11mph",
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 0.0,
+   "mult_matchup": 1.2,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 0.0,
+   "adj": 0.0,
+   "trending_adds": 78160,
+   "slot": null,
+   "notes": [
+    "IR (Back)"
+   ],
+   "matchup_grade": "A",
+   "ros_value": 0.0,
+   "group": "candidate"
+  },
   "9225": {
    "player_id": "9225",
    "name": "Tank Bigsby",
@@ -3786,7 +4316,7 @@
    "mult_sentiment": 1.0,
    "base": 0.0,
    "adj": 0.0,
-   "trending_adds": 82152,
+   "trending_adds": 71862,
    "slot": null,
    "notes": [
     "IR (Abdomen)"
@@ -4005,7 +4535,7 @@
    "mult_sentiment": 1.017,
    "base": 21.288999999999998,
    "adj": 23.77,
-   "trending_adds": 179140,
+   "trending_adds": 177904,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -4533,7 +5063,7 @@
    "mult_sentiment": 1.004,
    "base": 8.877,
    "adj": 8.7,
-   "trending_adds": 222845,
+   "trending_adds": 211519,
    "slot": "FLEX",
    "notes": [],
    "matchup_grade": "A",
@@ -5436,7 +5966,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 18.54,
+   "proj": 18.6,
    "recent_avg": 19.47,
    "recent_games": 3,
    "usage_pts": 19.62,
@@ -5593,13 +6123,13 @@
    "mult_matchup": 1.117,
    "mult_weather": 1.0,
    "mult_sentiment": 1.015,
-   "base": 18.851999999999997,
-   "adj": 21.37,
+   "base": 18.894,
+   "adj": 21.42,
    "trending_adds": 0,
    "slot": "RB",
    "notes": [],
    "matchup_grade": "C",
-   "ros_value": 19.0,
+   "ros_value": 19.04,
    "group": "roster"
   },
   "8155": {
@@ -5624,14 +6154,151 @@
    "def_ratio": null,
    "implied": null,
    "weather": null,
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
+   "sentiment": -0.171,
+   "n_articles": 15,
+   "headlines": [
+    [
+     "Jets' Breece Hall inactive against Raiders; Braelon Allen to start - Digg",
+     -0.7,
+     "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wMzRGcVFvckZBVThfWDlQSDRwYWZjYmJ4bl9oNEJidDY0RTZ3VkMyVFBjSXQwSUU0UFJKZWxCR1VoajQ1eXBR?oc=5"
+    ],
+    [
+     "Braelon Allen\u2019s Inside Power Challenges Breece Hall\u2019s Lead Role - Athlon Sports",
+     -0.45,
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnRaR1RKT2tqOTZONnhVZ0lRQW1mazVuOFhKMVJ1bG8wMEdibU5FYkNES1F1TFdpcjVDUUcxOXg1ZDhuRHp3U3VFOGlyRzBkb0RmS1FkdWNveS1MSVZYbjV4X0xXQ2toS3FtN2VJekFnZEdkU2pyNDQxTExOMmgtUzRCb19seXBKOHV0WWNtTFlBUEx2Nml4Z1BfTlE?oc=5"
+    ],
+    [
+     "The gap between Breece Hall and Braelon Allen is becoming hard to ignore - The Jet Press",
+     -0.45,
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTElHOXM0bDdUYzltWHk1cTBaYW1HWXhEd0M0aXlzekwzaC1wRVEyeEQ0czdSZUZsc0t3T2I4TzY2TFZyMHl6eTI3ZW5lWVYwUy1GZ3R3MXIzZGtNc1ZTb0l0RjZaNVpxNEFSNXg1NGliMmI4YmV6cy1zTFZ3VXdNdDJoaTNPZnNyNlc4ZGc4clU2TFRDVXJaZkIyUW01VFJH?oc=5"
+    ]
+   ],
+   "articles": [
+    {
+     "title": "Jets' Breece Hall inactive against Raiders; Braelon Allen to start - Digg",
+     "score": -0.7,
+     "source": "Digg",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wMzRGcVFvckZBVThfWDlQSDRwYWZjYmJ4bl9oNEJidDY0RTZ3VkMyVFBjSXQwSUU0UFJKZWxCR1VoajQ1eXBR?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T00:52:54+00:00"
+    },
+    {
+     "title": "3 Jets Firmly on Thin Ice During the Week 13 Bye: Breece Hall Is Trending In the Wrong Direction - Sports Illustrated",
+     "score": -0.4,
+     "source": "Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSVhfUUJXRklTdmVhUHRWMC1UNmdlMWo1eVV6UHVSZmZVZjdNNEU5ZGdlUzBMeEpaOG5HcFRBNS1LbjhsOUpfSE9tV0hwNjZuSUZLa1lMYnlTa1hYUFJ5YmtYbzlGRHJYYXItNWxUTkowdHZZVm9xdG9NZ0hsQ2JmVUQ5aURxckthb0s5MWRaNjY4RUdrUDE2WGVDSERJN3NYZ2FZbVUxa2UtUWo4UjA1SWIyVUxLdWJi?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T21:00:00+00:00"
+    },
+    {
+     "title": "Braelon Allen\u2019s Inside Power Challenges Breece Hall\u2019s Lead Role - Athlon Sports",
+     "score": -0.45,
+     "source": "Athlon Sports",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnRaR1RKT2tqOTZONnhVZ0lRQW1mazVuOFhKMVJ1bG8wMEdibU5FYkNES1F1TFdpcjVDUUcxOXg1ZDhuRHp3U3VFOGlyRzBkb0RmS1FkdWNveS1MSVZYbjV4X0xXQ2toS3FtN2VJekFnZEdkU2pyNDQxTExOMmgtUzRCb19seXBKOHV0WWNtTFlBUEx2Nml4Z1BfTlE?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T17:30:36+00:00"
+    },
+    {
+     "title": "Breece Hall or Jack Endries: Who Should I Start in Week 13? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFBsemhEVjFtRXo5U2I1VE55a01PZVVQZEtzOFVnVncwWTNxQ1R0Ty1jQ2Y0VkloS01pdktkblZsUW15dmpDcFh5bmtOWExFbjJGaGI1Zld2MTF5emE1RWlNTWxOSWdEYkJQVUd3a1FnUzdtTXNsN1JuUlVkcTVqNktGT3doR2VoczBiMlJibnc1Nm1KSEhmY2hONHFxZkF3NFN1YS02LUd4R0hTSXA4Sg?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T07:50:22+00:00"
+    },
+    {
+     "title": "Breece Hall or Isiah Pacheco or James Cook or Keaton Mitchell: Who Should I Start in Week 13? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGtqV2JsWTNjZXF2V0gzTjlZcERqWDcwcVllRkZkSXdGVzEyZ2ZhQzdZUDcxOThSU0xQRWhTdV9wZzRnMzdTRk1KX3YxQVhMVzIxQ2prTmo0NmdmYVNCb3U3aDhmMU53UWVSSXUzbjhEQ3IwOGs3b0M5N3lsemZjVFlWTU5OaktYbmp4Tloxejc5QlNERjR5eVU5eU9RbzF1MjdvbjhpSnd5T1pOWlM4V29yd1dWMEFkTzF6b084emFrRDlhdGtlYUR5Y1BOcHBHV1lab1h3?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T04:51:51+00:00"
+    },
+    {
+     "title": "The gap between Breece Hall and Braelon Allen is becoming hard to ignore - The Jet Press",
+     "score": -0.45,
+     "source": "The Jet Press",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTElHOXM0bDdUYzltWHk1cTBaYW1HWXhEd0M0aXlzekwzaC1wRVEyeEQ0czdSZUZsc0t3T2I4TzY2TFZyMHl6eTI3ZW5lWVYwUy1GZ3R3MXIzZGtNc1ZTb0l0RjZaNVpxNEFSNXg1NGliMmI4YmV6cy1zTFZ3VXdNdDJoaTNPZnNyNlc4ZGc4clU2TFRDVXJaZkIyUW01VFJH?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T19:00:01+00:00"
+    },
+    {
+     "title": "Does one stat explain Breece Hall\u2019s rushing struggles for NY Jets? - Jets X-Factor",
+     "score": -0.3,
+     "source": "Jets X-Factor",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0dqLTJFdmU0cWNmcER0RVFnMW5BdUg1eHNoODBtZFo2T2c3bUhtZFROcjgyVldXRE5DbENjMTA1aWJySDBkWEdpSlM1V2diTC1sOUZtUVktM0hGMlB1aUwteWJCazFmLU1IRHl2ZnR2c3NSSWVQRV9kV19yLXNhcDI3d3E5ckZ6SkhhODNoRQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T14:38:02+00:00"
+    },
+    {
+     "title": "Jets Could Save $10.5 Million by Trading Breece Hall - roundtable.io",
+     "score": -0.1,
+     "source": "roundtable.io",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNGp4RmtKSWdQdUdxMXNIS2N5Zlh2WnNwVGpHS09PdktvbndYdXJQS3lTNzd0bkg3NGE2T2JIY2t2Q3R4bk9xUnFINUx0dUFfZnhmUF9PVy1FV2YwY29DVC10YjRseDFuSW9VUlhGbDFFZTBnd3gxeDc5dkJHVUM5V3JJTVVLRERUUnRIU3BoS0RkUG9tY2xaSmdR?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T14:04:09+00:00"
+    },
+    {
+     "title": "Kaelon Black or Breece Hall: Who Should I Start in Week 13? - RotoWire",
+     "score": 0.0,
+     "source": "RotoWire",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT1ZicFlkejVheTBCaGpfYTZsM3BSUTZxTzNYZXhuQ2FJTnRZbDF4c2R0ZnB3eG5pX0o5VGhTREJwOHQyNXNUVDdjVDFiUXdwN0pyNTZud3RwSDJ3QWk0QWFRVXlta3phTnFwbnRBZmFEaHNzTE9sd0x4UFljc3FZRWhNdDdaQ1E?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T02:11:43+00:00"
+    },
+    {
+     "title": "Breece Hall or Germie Bernard: Who Should I Start in Week 13? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeU5xdFpnMk90OWQxNG5FR1ZQbVJYZ1l4TWxVMkE0dlNGbHVUV1FDNWY5RjI3QktWOE1zUDRXc0drSndvMkljbGxRbE1QVWh4Y3NGYWtrejU3VDBUQkE2VlN6SzNTSENteC0tLUl6bGVfVXV0WmNzZEYwMnBpWDFEbFFraWRpcDVoMG8yakdiOGhoZGlxNjJISUpzVWdBS3hfSFdOUzRJNHhrYnlleDlvZEw4WQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-03T09:57:49+00:00"
+    },
+    {
+     "title": "Breece Hall or Ty Johnson: Who Should I Start in Week 13? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0ltMGtJVld0eTNDMEpfYnBjUjRVWFFCWXpXZWJkdUJqZlM4RXgxYWVDVkh6ZS05TklhRkhLbGpEUlhZSVk2R0F5dlB2VnUycmU0RGJ6Uk8tMkpXTm12SkFQcVVwZFBCN3AtNWVYckJyWTFJbFFFV2lGLWF1Um5lcThGNW1fWnNaVFNKTTFDTXNXVkNkMExPbXVXMTEtV2RFR0N3MW9kenUwQTI2aUN6cWQ3Yw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-03T03:27:58+00:00"
+    },
+    {
+     "title": "Breece Hall or Kc concepcion Jr.: Who Should I Start in Week 13? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQVp5ekZwY2xJaE9TQjNLdHRRTGRLcVBpbUpJNUZOc3EzRGRjQUxGcVNXWHFoNjZjbjdXb0l0dkxBMlBnU1J4QmREbGVMTWRtWnZTal82SXVjTFd3SGpZa0U0TWpobmhzTHJUWXhjNUlOQVU5UVRrdGUtNkhuV0pYWXZaU1F3NjZmWnVMYkxlbzEtZ1RueklfNlQ1RXZFNEZEcXN4S3JDbjRiTGZLbFB3c0thU00?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-03T01:29:41+00:00"
+    },
+    {
+     "title": "Breece Hall or Keon Coleman: Who Should I Start in Week 13? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0EzU1E2ZjAxYXEwYzQzejlTQ2Njcmc0dWtBaFdTYmpRRDlXS3pPUnR6dEpjcXdVc3Y3OGx5dzBTQmhWSlJoNGI0M2NObEJkQ0RJVXh4MWlSdmdNck13T21VXzVlaktMdXlCRVN5TW1wMlF0bUh4clJvUUdHM2JjY19WS2ZsMHdSUEZjMDEzZmoyQ1dFUVJ1b0FvMWlwc3huMEc5cjl3VmVSMDBhbHljcWZNalA2Zw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-02T22:04:25+00:00"
+    },
+    {
+     "title": "Breece Hall or Kevin Coleman Jr.: Who Should I Start in Week 13? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0h2V2ZBaFVHWVd1WE1jdEVzRWo3anVvUlBfWHc2UmRwa3lnN2lkczZwOE5sdGNPOTJmcThqTzVSTjlqaXBoRkQ4eHZDV295WXpVZUxYczdTSWphdlltLWI2ejAzN2RtWi1DSnQ3dkpWZjE0cFVsSVRHVXFJM1dGVzc1cDdlTS1ZTjlzZEk2UTlXbzNiQThKWDRJRmhYTVExV0RkNnNpekFIRk10UXo0cE1NRDc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-02T16:28:15+00:00"
+    },
+    {
+     "title": "Breece Hall or Brevyn Spann-Ford: Who Should I Draft? Fantasy Football (2026) - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYUdZSkdNamlwZHNfd09EN3FHYWRsb1NIVFdHYk9OeklJc2NUcGRrbmhKT1dIUGVvYU81cGNpYXl0a2dWMnVvTzRiWjZBeDlYVk9LLTZTaG1PWVhpTC1RRUtFU3JuX19rM0tTdk5LdXlmNllvY2xoVWZJYzJNbTd2dV8zRjhwVVB1dVFOUVhiUmtNX1JNWmdYODg4ODhxUVJB?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-02T15:23:47+00:00"
+    }
+   ],
    "mult_injury": 0.0,
    "mult_matchup": 1.0,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
+   "mult_sentiment": 0.986,
    "base": 4.266,
    "adj": 0.0,
    "trending_adds": 0,
@@ -5905,32 +6572,66 @@
    "ros_gain": 11.3,
    "drop_id": null,
    "bid": "$5 of $40",
-   "score": 9.93,
+   "score": 10.05,
    "bid_detail": {
     "value": 11.3,
     "horizon": 1,
     "rivals": 1,
     "teams": 11,
     "rival_max_budget": 71,
-    "trending_adds": 71540,
-    "pct": 0.118
+    "trending_adds": 80101,
+    "pct": 0.12
    }
   },
   {
    "player_id": "4039",
-   "weekly_gain": 0.56,
+   "weekly_gain": 0.47,
    "ros_gain": 4.49,
    "drop_id": "13346",
    "bid": "$4 of $40",
-   "score": 8.57,
+   "score": 8.62,
    "bid_detail": {
-    "value": 5.1,
+    "value": 5.0,
     "horizon": 1,
     "rivals": 5,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 316602,
-    "pct": 0.092
+    "trending_adds": 364554,
+    "pct": 0.091
+   }
+  },
+  {
+   "player_id": "2747",
+   "weekly_gain": 0.0,
+   "ros_gain": 6.08,
+   "drop_id": null,
+   "bid": "$4 of $40",
+   "score": 7.85,
+   "bid_detail": {
+    "value": 6.1,
+    "horizon": 1,
+    "rivals": 5,
+    "teams": 11,
+    "rival_max_budget": 71,
+    "trending_adds": 122035,
+    "pct": 0.099
+   }
+  },
+  {
+   "player_id": "1479",
+   "weekly_gain": 1.08,
+   "ros_gain": 2.6,
+   "drop_id": "13346",
+   "bid": "$3 of $40",
+   "score": 7.77,
+   "bid_detail": {
+    "value": 3.7,
+    "horizon": 1,
+    "rivals": 5,
+    "teams": 11,
+    "rival_max_budget": 100,
+    "trending_adds": 218084,
+    "pct": 0.067
    }
   },
   {
@@ -5951,54 +6652,20 @@
    }
   },
   {
-   "player_id": "2747",
-   "weekly_gain": 0.0,
-   "ros_gain": 6.08,
-   "drop_id": null,
-   "bid": "$4 of $40",
-   "score": 7.76,
-   "bid_detail": {
-    "value": 6.1,
-    "horizon": 1,
-    "rivals": 5,
-    "teams": 11,
-    "rival_max_budget": 71,
-    "trending_adds": 110950,
-    "pct": 0.098
-   }
-  },
-  {
    "player_id": "6650",
    "weekly_gain": 0.0,
    "ros_gain": 5.17,
    "drop_id": null,
    "bid": "$4 of $40",
-   "score": 7.76,
+   "score": 7.72,
    "bid_detail": {
     "value": 5.2,
     "horizon": 1,
     "rivals": 10,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 175568,
+    "trending_adds": 168408,
     "pct": 0.112
-   }
-  },
-  {
-   "player_id": "1479",
-   "weekly_gain": 1.08,
-   "ros_gain": 2.6,
-   "drop_id": "13346",
-   "bid": "$3 of $40",
-   "score": 7.7,
-   "bid_detail": {
-    "value": 3.7,
-    "horizon": 1,
-    "rivals": 5,
-    "teams": 11,
-    "rival_max_budget": 100,
-    "trending_adds": 203960,
-    "pct": 0.067
    }
   },
   {
@@ -6007,14 +6674,14 @@
    "ros_gain": 4.3,
    "drop_id": "13346",
    "bid": "$3 of $40",
-   "score": 7.46,
+   "score": 7.45,
    "bid_detail": {
     "value": 4.3,
     "horizon": 1,
     "rivals": 2,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 202239,
+    "trending_adds": 200160,
     "pct": 0.065
    }
   },
@@ -6036,37 +6703,37 @@
    }
   },
   {
-   "player_id": "12499",
-   "weekly_gain": 0.0,
-   "ros_gain": 2.98,
-   "drop_id": "13346",
-   "bid": "$2 of $40",
-   "score": 6.61,
-   "bid_detail": {
-    "value": 3.0,
-    "horizon": 1,
-    "rivals": 2,
-    "teams": 11,
-    "rival_max_budget": 100,
-    "trending_adds": 165956,
-    "pct": 0.046
-   }
-  },
-  {
    "player_id": "9756",
    "weekly_gain": 0.0,
    "ros_gain": 2.72,
    "drop_id": "13346",
    "bid": "$2 of $40",
-   "score": 6.41,
+   "score": 6.46,
    "bid_detail": {
     "value": 2.7,
     "horizon": 1,
     "rivals": 5,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 154881,
+    "trending_adds": 162216,
     "pct": 0.05
+   }
+  },
+  {
+   "player_id": "12499",
+   "weekly_gain": 0.0,
+   "ros_gain": 2.98,
+   "drop_id": "13346",
+   "bid": "$2 of $40",
+   "score": 6.45,
+   "bid_detail": {
+    "value": 3.0,
+    "horizon": 1,
+    "rivals": 2,
+    "teams": 11,
+    "rival_max_budget": 100,
+    "trending_adds": 141040,
+    "pct": 0.045
    }
   }
  ],
@@ -6080,11 +6747,6 @@
   "13346",
   "8155"
  ],
- "total": 145.62,
- "warnings": [
-  "[warn] news failed for Breece Hall: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Breece+Hall%22+NFL+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-  "[warn] news failed for Kedon Slovis: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Kedon+Slovis%22+NFL+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-  "[warn] news failed for Mason Rudolph: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Mason+Rudolph%22+NFL+when%3A7d&hl=en-US&gl=US&ceid=US:en",
-  "[warn] news failed for Cooper Kupp: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Cooper+Kupp%22+NFL+when%3A7d&hl=en-US&gl=US&ceid=US:en"
- ]
+ "total": 145.67,
+ "warnings": []
 }
