@@ -20,7 +20,9 @@ were declared inactive at 6:50 p.m.
    practice_dnp/limited/full, placed_on_ir, activated, suspended; role: named_starter, role_expanded, demoted,
    committee, snap_limit, qb_change), `player`, `team`, `beneficiary` (who the text says absorbs the work),
    `snap_pct` (only if stated), and a short quote. The prompt forbids opinions and inference. Cached per article in
-   `reports/events/llm_cache.json`, so later weeks only pay for new links.
+   `reports/events/llm_cache.json`, so later weeks only pay for new links. The cache is saved every
+   `events.llm.save_every` batches, and a usage-limit error (`events.llm.stop_on`) stops all reads, saves, and exits
+   with an error; rerunning continues from the saved cache, so large ranges can be read in chunks of weeks.
 5. **Match.** Names resolve to Sleeper ids (case, punctuation and Jr./III ignored; team breaks ties; ambiguous names
    are dropped).
 6. **Features**, from events whose effective time is within `events.window_days` before the player's kickoff:

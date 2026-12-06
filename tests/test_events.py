@@ -114,3 +114,22 @@ def test_run_end_to_end_offline(tmp_path, monkeypatch):
     assert len(calls) == 1
     events.run("me", "Brendobendo", None, 2026, [12], tmp_path / "archive", cfg, tmp_path)
     assert len(calls) == 1                                                   # second run reads the cache
+
+
+def test_reader_saves_progress_and_stops_on_usage_limit(tmp_path, monkeypatch):
+    items = [{"key": f"k{i}", "title": f"t{i}", "published": KO, "text": ""} for i in range(4)]
+    calls = []
+
+    def fake_call(cmd, model, prompt, timeout, system, schema):
+        calls.append(prompt)
+        if len(calls) > 2:
+            raise RuntimeError("You've hit your 5-hour limit · resets 4:40am (UTC)")
+        return {"articles": [{"id": 0, "events": []}]}
+    monkeypatch.setattr(llm, "_call", fake_call)
+    f = tmp_path / "cache.json"
+    r = events.Reader({"llm": {"save_every": 1, "retries": 2}}, {}, f)
+    for it in items:
+        r.read([it])
+    assert r.stopped and "5-hour limit" in r.stopped
+    assert len(calls) == 3                                   # no retries or further batches after the limit
+    assert set(json.loads(f.read_text())) == {"k0", "k1"}    # saved before the stop

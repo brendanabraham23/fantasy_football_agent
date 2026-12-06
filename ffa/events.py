@@ -21,6 +21,7 @@ import csv
 import hashlib
 import json
 import re
+import threading
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
@@ -106,24 +107,52 @@ def article_key(title: str, text: str) -> str:
     return hashlib.sha1(f"{title}\n{text}".encode()).hexdigest()
 
 
-def read_batch(items: list[dict], ecfg: dict, cache: dict) -> None:
-    """One LLM call over a batch of articles; results land in `cache` keyed per article."""
-    todo = [it for it in items if it["key"] not in cache]
-    if not todo:
-        return
-    blob = "\n\n".join(f"[{i}] {it['title']} ({it['published']:%Y-%m-%d %H:%M} UTC)\n{it['text']}" for i, it in enumerate(todo))
-    lcfg = ecfg.get("llm", {})
-    for _ in range(1 + lcfg.get("retries", 2)):
-        try:
-            out = llm._call(lcfg.get("command", "claude"), lcfg.get("model", "sonnet"),
-                            f"Return all {len(todo)} article ids.\n\n{blob}", lcfg.get("timeout", 300), SYSTEM, SCHEMA)
-            got = {int(a["id"]): a["events"] for a in out["articles"]}
-            if all(i in got for i in range(len(todo))):
-                for i, it in enumerate(todo):
-                    cache[it["key"]] = [{**e, "quote": str(e.get("quote", ""))[:160]} for e in got[i]]
+class Reader:
+    """Runs batches against a shared cache: saves it every `save_every` batches and stops all workers on a usage limit."""
+
+    def __init__(self, ecfg: dict, cache: dict, cache_f: Path):
+        self.lcfg, self.cache, self.cache_f = ecfg.get("llm", {}), cache, cache_f
+        self.stop_re = re.compile(self.lcfg.get("stop_on", r"hit your .*limit|usage limit|rate limit"), re.I)
+        self.lock, self.stopped, self.done = threading.Lock(), None, 0
+
+    def save(self) -> None:
+        with self.lock:
+            blob = json.dumps(self.cache)
+        self.cache_f.write_text(blob)
+
+    def read(self, items: list[dict]) -> None:
+        """One LLM call over a batch of articles; results land in the cache keyed per article."""
+        with self.lock:
+            todo = [it for it in items if it["key"] not in self.cache]
+        if not todo or self.stopped:
+            return
+        blob = "\n\n".join(f"[{i}] {it['title']} ({it['published']:%Y-%m-%d %H:%M} UTC)\n{it['text']}" for i, it in enumerate(todo))
+        lc = self.lcfg
+        for _ in range(1 + lc.get("retries", 2)):
+            if self.stopped:
                 return
-        except Exception as exc:
-            print(f"[warn] event read failed for {len(todo)} articles: {type(exc).__name__}: {exc}"[:200])
+            try:
+                out = llm._call(lc.get("command", "claude"), lc.get("model", "sonnet"),
+                                f"Return all {len(todo)} article ids.\n\n{blob}", lc.get("timeout", 300), SYSTEM, SCHEMA)
+                got = {int(a["id"]): a["events"] for a in out["articles"]}
+                if all(i in got for i in range(len(todo))):
+                    with self.lock:
+                        for i, it in enumerate(todo):
+                            self.cache[it["key"]] = [{**e, "quote": str(e.get("quote", ""))[:160]} for e in got[i]]
+                        self.done += 1
+                        due = self.done % lc.get("save_every", 20) == 0
+                    if due:
+                        self.save()
+                    return
+            except Exception as exc:
+                msg = f"{type(exc).__name__}: {exc}"[:200]
+                if self.stop_re.search(msg):
+                    with self.lock:
+                        first, self.stopped = self.stopped is None, self.stopped or msg
+                    if first:
+                        print(f"[warn] stopping LLM reads: {msg}", flush=True)
+                    return
+                print(f"[warn] event read failed for {len(todo)} articles: {msg}")
 
 
 def gather_articles(archive: Path, season: int, weeks: list[int], skip: list[str]) -> list[dict]:
@@ -319,9 +348,14 @@ def run(username: str, team_name: str, league_id: str | None, season: int | None
     bs = ecfg.get("batch", 6)
     batches = [items[i:i + bs] for i in range(0, len(items), bs)]
     print(f"  - reading {len(items)} articles in {len(batches)} LLM calls (cached ones skipped)", flush=True)
+    reader = Reader(ecfg, cache, cache_f)
     with ThreadPoolExecutor(ecfg.get("llm", {}).get("workers", 5)) as pool:
-        list(pool.map(lambda b: read_batch(b, ecfg, cache), batches))
-    cache_f.write_text(json.dumps(cache))
+        list(pool.map(reader.read, batches))
+    reader.save()
+    if reader.stopped:
+        left = sum(it["key"] not in cache for it in items)
+        raise RuntimeError(f"LLM reads stopped ({reader.stopped}); {len(items) - left}/{len(items)} articles read and "
+                           f"saved to {cache_f}. Rerun later to continue from there.")
     funnel["articles the LLM couldn't read"] = sum(it["key"] not in cache for it in items)
 
     players = sleeper.all_players()

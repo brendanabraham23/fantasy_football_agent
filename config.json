@@ -64,7 +64,8 @@
                         "game_time_decision": 0.6, "questionable": 0.8, "practice_dnp": 0.6, "practice_limited": 0.85,
                         "practice_full": 0.97, "expected_to_play": 0.95, "activated": 0.95},
              "weights": [0, 0.1, 0.25, 0.5, 1.0],
-             "llm": {"model": "sonnet", "command": "claude", "workers": 5, "timeout": 300, "retries": 2}},
+             "llm": {"model": "sonnet", "command": "claude", "workers": 5, "timeout": 300, "retries": 2,
+                     "save_every": 20, "stop_on": "hit your .*limit|usage limit|rate limit"}},
 
   "narratives": {
     "weeks": "6-10",
