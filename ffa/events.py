@@ -8,9 +8,12 @@ against actual minus Sleeper's projection:
 
 - `p_play`       latest status event -> chance he plays, scored against whether he played (vs Sleeper's status)
 - `teammate_out` recent targets+carries per game of same-pool teammates reported out/unlikely, scaled to 0..1
-- `beneficiary`  an article names him as the one who takes an absent player's work
-- `role`         +1 named starter / role expanded, -1 demoted / committee / snap limit
+- `beneficiary`  an article names him as the one who takes the work of a player reported out
+- `role`         +1 named starter / role expanded, -1 demoted / committee / snap limit, 0 when the week's facts disagree
 - `qb_change`    his team's starting QB reported out, or a QB change reported
+
+Role and QB-change facts count only when the LLM marks them as a change reported for this week (`basis` "new"),
+not a restated status quo, a guess or a recap. Usage features are scored for `events.positions` only.
 
 Article reads are cached per article, so later weeks only pay for new links. Writes reports/events/.
 Article text is never stored, only short quotes. Details in docs/events.md.
@@ -37,6 +40,8 @@ STATUS = ["ruled_out", "unlikely", "doubtful", "game_time_decision", "questionab
           "practice_dnp", "practice_limited", "practice_full", "placed_on_ir", "activated", "suspended"]
 ROLE = ["named_starter", "role_expanded", "demoted", "committee", "snap_limit", "qb_change"]
 OUT_LIKE = {"ruled_out", "unlikely", "doubtful", "placed_on_ir", "suspended"}
+UP, DOWN = {"named_starter", "role_expanded"}, {"demoted", "committee", "snap_limit"}
+BASIS = ["new", "unchanged", "speculative", "recap"]
 
 SYSTEM = f"""You extract FACTS from NFL news for a fantasy model. Ignore opinions (start/sit, rankings, matchup
 takes, "smash spot", "fade"): the model already has those. For each article id, list every event the text reports,
@@ -45,12 +50,19 @@ about ANY player it names, as of the article's writing:
 event, one of:
   status: {", ".join(STATUS)}
   role:   {", ".join(ROLE)}
-    named_starter = will start / takes over a job; role_expanded = more snaps, routes or touches expected;
-    demoted = loses the job or snaps; committee = split backfield or rotation; snap_limit = on a snap or pitch count,
-    or expected to play a reduced share; qb_change = a different QB will start for this player's team
+    named_starter = takes over a job he did not hold last game; role_expanded = more snaps, routes or touches
+    than his recent games; demoted = loses the job or snaps; committee = a backfield or rotation newly split;
+    snap_limit = on a snap or pitch count, or a reduced share; qb_change = a different QB from last game will start
+    for this player's team
+basis: for role events, what the text does:
+    new = states, as fact, a change for this week's game (a coach names a new starter, a player is benched)
+    unchanged = restates the status quo ("remains the starter", "still the lead back", "will start again")
+    speculative = guesses or hedges ("could see more snaps", "should be in line for", "a chance to")
+    recap = describes past games ("has led the backfield in carries since Week 6", "played 89% of snaps")
+  Status events are always "new".
 player: full name as written; team: NFL abbreviation if stated or obvious, else ""
-beneficiary: if the text says who absorbs an absent player's work (e.g. "Mayer is the likely fill-in"), that
-             player's full name, else ""
+beneficiary: on an event saying a player is out or will miss time, if the text names who takes his work this
+             week (e.g. "Mayer is the likely fill-in"), that player's full name, else ""
 snap_pct: a number only if the text states an expected snap or route share for this week, else null
 quote: up to 15 words copied from the text that state the fact
 
@@ -59,8 +71,9 @@ reports the same player twice, keep the latest. Return every article id, with an
 SCHEMA = {"type": "object", "properties": {"articles": {"type": "array", "items": {"type": "object", "properties": {
     "id": {"type": "integer"}, "events": {"type": "array", "items": {"type": "object", "properties": {
         "event": {"type": "string", "enum": STATUS + ROLE}, "player": {"type": "string"}, "team": {"type": "string"},
-        "beneficiary": {"type": "string"}, "snap_pct": {"type": ["number", "null"]}, "quote": {"type": "string"}},
-        "required": ["event", "player", "team", "beneficiary", "snap_pct", "quote"]}}},
+        "beneficiary": {"type": "string"}, "snap_pct": {"type": ["number", "null"]}, "quote": {"type": "string"},
+        "basis": {"type": "string", "enum": BASIS}},
+        "required": ["event", "player", "team", "beneficiary", "snap_pct", "quote", "basis"]}}},
     "required": ["id", "events"]}}}, "required": ["articles"]}
 
 
@@ -76,6 +89,7 @@ class Event:
     title: str
     url: str
     quote: str
+    basis: str = "new"
 
 
 # -- names ------------------------------------------------------------------------
@@ -103,8 +117,12 @@ def resolve(name: str, team: str, idx: dict) -> str | None:
 
 # -- reading ----------------------------------------------------------------------
 
+PROMPT_ID = hashlib.sha1((SYSTEM + json.dumps(SCHEMA)).encode()).hexdigest()[:8]
+
+
 def article_key(title: str, text: str) -> str:
-    return hashlib.sha1(f"{title}\n{text}".encode()).hexdigest()
+    """Cache key: the article plus the prompt, so a prompt change rereads everything."""
+    return hashlib.sha1(f"{PROMPT_ID}\n{title}\n{text}".encode()).hexdigest()
 
 
 class Reader:
@@ -179,7 +197,8 @@ def to_events(arts: list[dict], cache: dict, idx: dict) -> list[Event]:
         for e in cache.get(a.get("key"), []) or []:
             out.append(Event(e["event"], resolve(e["player"], e.get("team", ""), idx), e["player"], e.get("team", ""),
                              resolve(e["beneficiary"], e.get("team", ""), idx) if e.get("beneficiary") else None,
-                             e.get("snap_pct"), a.get("effective") or a["published"], a["title"], a.get("url") or a["link"], e.get("quote", "")))
+                             e.get("snap_pct"), a.get("effective") or a["published"], a["title"], a.get("url") or a["link"], e.get("quote", ""),
+                             e.get("basis", "new")))
     return out
 
 
@@ -201,6 +220,7 @@ def features(row, evs: list[Event], players: dict, recent_opps: dict[str, float]
     st = latest(evs, pid, set(STATUS))
     pmap = ecfg.get("p_play", {})
     pool = set((cbcfg.get("pools") or {}).get(row.position, []))
+    usage_pos = row.position in ecfg.get("positions", ["RB", "WR", "TE"])
     gone, qb_out = [], False
     for tid in {e.player_id for e in evs if e.player_id and e.player_id != pid}:
         tp = players.get(tid) or {}
@@ -213,22 +233,21 @@ def features(row, evs: list[Event], players: dict, recent_opps: dict[str, float]
             elif tp.get("position") in pool:
                 gone.append((tp.get("full_name") or tid, recent_opps.get(tid, 0.0)))
     vacated = sum(o for _, o in gone)
-    role_ev = latest(evs, pid, {"named_starter", "role_expanded", "demoted", "committee", "snap_limit"})
-    role = 0
-    if role_ev:
-        role = 1 if role_ev.event in ("named_starter", "role_expanded") else -1
+    mine = [e for e in evs if e.player_id == pid and e.basis == "new"]
+    signs = {1 for e in mine if e.event in UP} | {-1 for e in mine if e.event in DOWN}
     snap = next((e.snap_pct for e in sorted(evs, key=lambda e: e.published, reverse=True)
                  if e.player_id == pid and e.snap_pct is not None), None)
     if snap is not None and snap < ecfg.get("snap_limit_pct", 60):
-        role = -1
-    qb_change = qb_out or any(e.event == "qb_change" and (sleeper.norm_team(e.team.upper()) == team or e.player_id and
-                              sleeper.norm_team((players.get(e.player_id) or {}).get("team")) == team) for e in evs)
+        signs.add(-1)
+    role = signs.pop() if len(signs) == 1 and usage_pos else 0          # facts that disagree cancel out
+    qb_change = qb_out or any(e.event == "qb_change" and e.basis == "new" and (sleeper.norm_team(e.team.upper()) == team or
+                              e.player_id and sleeper.norm_team((players.get(e.player_id) or {}).get("team")) == team) for e in evs)
     return {"status_event": st.event if st else "", "status_published": st.published.isoformat() if st else "",
             "p_play": pmap.get(st.event, 1.0) if st else None,
             "teammates_out": "; ".join(n for n, _ in gone), "vacated_opps": round(vacated, 1),
-            "teammate_out": round(min(1.0, vacated / ecfg.get("vacated_scale", 12.0)), 3) if row.position in ("RB", "WR", "TE") else 0.0,
-            "beneficiary": int(any(e.beneficiary_id == pid for e in evs)),
-            "role": role, "qb_change": int(bool(qb_change) and row.position in ("WR", "TE", "RB"))}
+            "teammate_out": round(min(1.0, vacated / ecfg.get("vacated_scale", 12.0)), 3) if usage_pos else 0.0,
+            "beneficiary": int(usage_pos and any(e.beneficiary_id == pid and e.event in OUT_LIKE for e in evs)),
+            "role": role, "qb_change": int(bool(qb_change) and usage_pos)}
 
 
 def recent_opportunities(season: int, week: int, n: int) -> dict[str, float]:
@@ -282,7 +301,7 @@ def render(av: dict, ev: dict, funnel: dict, label: str, grid: list[float]) -> s
           f"Brier {f(av['brier_event_status'], 3, False)}.",
           f"Player-weeks where articles said out/unlikely but the run's Sleeper status wasn't Out/Doubtful: "
           f"{av['ahead_of_sleeper']} ({av['ahead_did_not_play']} didn't play).", "",
-          "## Usage features vs Sleeper's miss (players who played)", "",
+          "## Usage features vs Sleeper's miss (players at `events.positions` who played)", "",
           "| feature | rows | nonzero | Spearman (p) | best w (95% CI) | P(w>0) | MAE w=0 | CV MAE | beat proj: s>0 / s<0 / all |",
           "|---|---|---|---|---|---|---|---|---|"]
     for name, e in ev.items():
@@ -377,7 +396,8 @@ def run(username: str, team_name: str, league_id: str | None, season: int | None
     av = availability(recs, cfg.get("injury_multipliers", {}))
     grid = ecfg.get("weights", [0, 0.1, 0.25, 0.5, 1.0])
     nb = ncfg.get("bootstrap", 4000)
-    played = [x for x in recs if x["played"] and x["proj"]]
+    pos = set(ecfg.get("positions", ["RB", "WR", "TE"]))
+    played = [x for x in recs if x["played"] and x["proj"] and x["pos"] in pos]
     ev = {}
     for name in ("teammate_out", "beneficiary", "role", "qb_change"):
         cols = ([x["proj"] for x in played], [x["actual"] for x in played], [float(x[name]) for x in played],
@@ -393,8 +413,8 @@ def run(username: str, team_name: str, league_id: str | None, season: int | None
             w.writerows(recs)
     with open(out / "events.csv", "w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["published", "event", "player", "player_id", "team", "beneficiary_id", "snap_pct", "title", "url", "quote"])
+        w.writerow(["published", "event", "basis", "player", "player_id", "team", "beneficiary_id", "snap_pct", "title", "url", "quote"])
         for e in sorted(evs, key=lambda e: e.published):
-            w.writerow([e.published.isoformat(), e.event, e.player, e.player_id or "", e.team, e.beneficiary_id or "",
+            w.writerow([e.published.isoformat(), e.event, e.basis, e.player, e.player_id or "", e.team, e.beneficiary_id or "",
                         e.snap_pct if e.snap_pct is not None else "", e.title, e.url, e.quote])
     return md

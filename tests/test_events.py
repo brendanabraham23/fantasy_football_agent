@@ -23,9 +23,9 @@ def _row(pid, name, pos, team):
     return narratives.Row(12, pid, name, pos, team, "candidate", "r", KO - timedelta(hours=8), KO, 6.0, 0.0)
 
 
-def _ev(event, pid, hours_before, team="LV", beneficiary=None, snap=None):
+def _ev(event, pid, hours_before, team="LV", beneficiary=None, snap=None, basis="new"):
     return events.Event(event, pid, PLAYERS.get(pid, {}).get("full_name", "?"), team, beneficiary, snap,
-                        KO - timedelta(hours=hours_before), "t", "u", "q")
+                        KO - timedelta(hours=hours_before), "t", "u", "q", basis)
 
 
 def test_names_resolve_with_suffixes_and_team_tiebreak():
@@ -52,6 +52,19 @@ def test_features_teammate_out_beneficiary_and_window():
     assert q["qb_change"] == 1 and q["teammate_out"] == 0.0
     late = [_ev("unlikely", "8130", -1)]                                     # published after kickoff: ignored
     assert events.features(_row("9482", "Michael Mayer", "TE", "LV"), late, PLAYERS, {"8130": 9.0}, ECFG, CB)["vacated_opps"] == 0
+
+
+def test_role_needs_a_reported_change_that_the_week_agrees_on():
+    mayer = _row("9482", "Michael Mayer", "TE", "LV")
+    f = lambda evs, row=mayer: events.features(row, evs, PLAYERS, {}, ECFG, CB)
+    assert f([_ev("named_starter", "9482", 10, basis="unchanged")])["role"] == 0      # status quo
+    assert f([_ev("role_expanded", "9482", 10, basis="speculative")])["role"] == 0    # a guess
+    assert f([_ev("role_expanded", "9482", 10, basis="recap")])["role"] == 0          # past games
+    assert f([_ev("role_expanded", "9482", 30), _ev("committee", "9482", 10)])["role"] == 0   # facts disagree
+    assert f([_ev("role_expanded", "9482", 30), _ev("named_starter", "9482", 10)])["role"] == 1
+    assert f([_ev("named_starter", "100", 10)], _row("100", "Geno Smith", "QB", "LV"))["role"] == 0  # QBs not scored
+    assert f([_ev("questionable", "8130", 9, beneficiary="9482")])["beneficiary"] == 0  # absent player not out
+    assert f([_ev("qb_change", "100", 9, basis="unchanged")])["qb_change"] == 0
 
 
 def test_availability_credits_events_that_beat_sleeper():
@@ -95,10 +108,10 @@ def test_run_end_to_end_offline(tmp_path, monkeypatch):
             evs = []
             if "Bowers unlikely" in chunk:
                 evs = [{"event": "unlikely", "player": "Brock Bowers", "team": "LV", "beneficiary": "Michael Mayer",
-                        "snap_pct": None, "quote": "Bowers is unlikely"}]
+                        "snap_pct": None, "quote": "Bowers is unlikely", "basis": "new"}]
             elif "live updates" in chunk:
                 evs = [{"event": "ruled_out", "player": "Denzel Boston", "team": "CLE", "beneficiary": "",
-                        "snap_pct": None, "quote": "Boston won't play"}]
+                        "snap_pct": None, "quote": "Boston won't play", "basis": "new"}]
             out.append({"id": i, "events": evs})
         return {"articles": out}
     monkeypatch.setattr(llm, "_call", fake_call)

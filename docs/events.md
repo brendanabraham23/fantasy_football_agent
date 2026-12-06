@@ -19,7 +19,10 @@ were declared inactive at 6:50 p.m.
    player: `event` (status: ruled_out, unlikely, doubtful, game_time_decision, questionable, expected_to_play,
    practice_dnp/limited/full, placed_on_ir, activated, suspended; role: named_starter, role_expanded, demoted,
    committee, snap_limit, qb_change), `player`, `team`, `beneficiary` (who the text says absorbs the work),
-   `snap_pct` (only if stated), and a short quote. The prompt forbids opinions and inference. Cached per article in
+   `snap_pct` (only if stated), a short quote, and for role events a `basis`: `new` (a change for this week stated
+   as fact), `unchanged` ("remains the starter"), `speculative` ("could see more snaps") or `recap` (past games).
+   The prompt forbids opinions and inference. The cache key includes a hash of the prompt and schema, so changing
+   either rereads every article. Cached per article in
    `reports/events/llm_cache.json`, so later weeks only pay for new links. The cache is saved every
    `events.llm.save_every` batches, and a usage-limit error (`events.llm.stop_on`) stops all reads, saves, and exits
    with an error; rerunning continues from the saved cache, so large ranges can be read in chunks of weeks.
@@ -31,9 +34,12 @@ were declared inactive at 6:50 p.m.
 |---|---|
 | `p_play` | latest status event mapped through `events.p_play` |
 | `teammate_out` | recent targets + carries per game of same-pool teammates (`context_break.pools`) whose latest status is out-like, / `events.vacated_scale`, capped at 1 |
-| `beneficiary` | 1 if any article names him as the one taking an absent player's work |
-| `role` | +1 named starter / role expanded, -1 demoted / committee / snap limit / stated snap share under `events.snap_limit_pct` |
-| `qb_change` | 1 for RB/WR/TE when the team's QB is reported out or a QB change is reported |
+| `beneficiary` | 1 if an article reporting a player out/unlikely/doubtful/IR/suspended names him as the one taking that player's work |
+| `role` | +1 named starter / role expanded, -1 demoted / committee / snap limit / stated snap share under `events.snap_limit_pct`; only `basis: new` facts count, and 0 when the week's facts disagree |
+| `qb_change` | 1 when the team's QB is reported out or a QB change is reported (`basis: new`) |
+
+Usage features are scored and tested only for `events.positions` (RB/WR/TE): QB and kicker rows would otherwise
+dominate the fit, and a QB "named starter" mostly restates what Sleeper already projects.
 
 7. **Test.** Two parts:
    - **Availability:** for each latest status event, how often the player played and his points vs projection. Then
@@ -43,6 +49,13 @@ were declared inactive at 6:50 p.m.
      backtest's evaluator: w by least squares, player-bootstrap CI, leave-one-week-out CV MAE.
 
 The baseline is Sleeper's projection (`proj`), not the run's `adj`, because the projection is what has to be beaten.
+
+## Results
+
+Weeks 10-12 of 2026, first prompt (no `basis`, all positions): no usage feature came close, and the `role` flags
+were mostly noise. Of 43 flagged rows, 20 were QBs restated as the starter, 6 were hedges ("could see most of the
+snaps"), 6 were recaps of past games, and 13 had facts in both directions that week. That led to `basis`, the
+position filter and the agreement rule above.
 
 ## Reading the result
 
