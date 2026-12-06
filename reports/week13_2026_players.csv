@@ -1,25 +1,25 @@
 player_id,name,position,team,opp,is_home,on_bye,injury_status,injury_detail,proj,recent_avg,recent_games,usage_pts,targets_avg,carries_avg,recent_form,def_rank,def_teams,def_ratio,implied,weather,sentiment,n_articles,mult_injury,mult_matchup,mult_weather,mult_sentiment,base,adj,trending_adds,slot,notes,group,weekly_gain,ros_gain,bid
-11557,Joe Milton,QB,PHI,ARI,False,False,,,19.89,23.9,2,,,,23.9,29.0,32.0,1.23,21.5,"63F, wind 3mph",0.206,15,1.0,1.105,1.0,1.016,21.093,23.68,375880,,[],roster,,,
-11584,Bucky Irving,RB,TB,LAC,True,False,,,21.18,24.35,2,16.78,3.0,16.5,18.67,27.0,32.0,1.14,23.75,"85F, wind 10mph",0.143,15,1.0,1.115,1.0,1.011,20.427,23.03,0,RB,[],roster,,,
-11646,Jalen Coker,WR,CAR,MIN,False,False,,,11.57,12.4,3,10.43,6.0,0.3,10.92,5.0,32.0,0.85,18.75,Indoors,0.027,15,1.0,0.859,1.0,1.002,11.375,9.79,0,WR,[],roster,,,
-11834,Devaughn Vele,WR,NO,GB,True,False,,,8.11,9.9,3,9.55,5.7,0.0,9.64,26.0,32.0,1.08,19.0,Indoors,0.132,12,1.0,0.971,1.0,1.011,8.568999999999999,8.41,258062,FLEX,[],roster,,,
-12501,Matthew Golden,WR,GB,NO,False,False,Questionable,Ankle,16.88,8.45,2,11.79,7.0,0.0,10.95,7.0,32.0,0.87,24.5,Indoors,-0.082,15,0.85,0.991,1.0,0.993,15.100999999999999,12.63,0,WR,['Questionable (Ankle)'],roster,,,
-12527,Ashton Jeanty,RB,LV,,,True,,,0.0,17.37,3,16.41,5.0,11.7,16.65,,,,,,0.089,15,0.0,1.0,1.0,1.007,4.994999999999999,0.0,0,,['BYE'],roster,,,
-13346,Denzel Boston,WR,CLE,CIN,True,False,Questionable,Quadriceps,9.63,2.6,1,3.37,2.0,0.0,3.18,13.0,32.0,0.98,17.75,"58F, wind 18mph, rain 75%",-0.224,15,0.85,0.896,0.982,0.982,7.695,5.65,0,,['Questionable (Quadriceps)'],roster,,,
-13968,Drew Stevens,K,WAS,TEN,False,False,,,8.36,12.33,3,,,,12.33,32.0,32.0,1.32,23.5,"69F, wind 16mph, rain 97%",0.159,11,1.0,1.2,0.938,1.013,9.550999999999998,10.89,187172,K,[],roster,,,
-3163,Jared Goff,QB,DET,ATL,False,False,,,25.89,25.85,3,,,,25.85,25.0,32.0,1.11,30.0,"74F, wind 12mph, rain 64%",0.066,15,1.0,1.2,1.0,1.005,25.877999999999997,31.21,0,QB,[],roster,,,
-8138,James Cook III,RB,BUF,NE,False,False,Questionable,Illness,18.56,19.47,3,19.62,1.3,24.0,19.58,17.0,32.0,1.01,26.5,"38F, wind 5mph",-0.2,15,0.85,1.111,1.0,0.984,18.866,17.53,0,RB,['Questionable (Illness)'],roster,,,
-8155,Breece Hall,RB,NYJ,,,True,,,0.0,12.03,3,14.95,3.0,14.0,14.22,,,,,,-0.188,12,0.0,1.0,1.0,0.985,4.266,0.0,0,,['BYE'],roster,,,
-9484,Tucker Kraft,TE,GB,NO,False,False,,,11.5,3.15,2,7.71,4.5,0.0,6.57,27.0,32.0,1.17,24.5,Indoors,-0.115,15,1.0,1.15,1.0,0.991,10.020999999999999,11.42,0,TE,[],roster,,,
-BUF,Buffalo Bills,DEF,BUF,NE,False,False,,,8.76,8.67,3,,,,8.67,,,,26.5,"38F, wind 5mph",0.0,0,1.0,1.089,1.0,1.0,8.733,9.51,0,,[],roster,,,
-DEN,Denver Broncos,DEF,DEN,MIA,True,False,,,12.46,10.5,2,,,,10.5,,,,26.5,"35F, wind 6mph",0.0,0,1.0,1.2,1.0,1.0,11.872,14.25,0,DEF,[],roster,,,
-1433,Brandon McManus,K,LA,KC,True,False,,,7.32,14.0,2,,,,14.0,17.0,32.0,1.01,22.5,Indoors,0.032,8,1.0,1.019,1.0,1.003,9.324,9.53,783928,,[],waiver,0.0,10.66,$6 of $40
-11559,Michael Penix Jr.,QB,ATL,DET,True,False,,,22.25,11.82,2,,,,11.82,31.0,32.0,1.3,24.5,"74F, wind 12mph, rain 64%",-0.16,15,1.0,1.2,1.0,0.987,19.121,22.65,114564,,[],waiver,0.0,11.02,$6 of $40
-13545,Trey Smack,K,GB,NO,False,False,,,8.25,7.0,2,,,,7.0,26.0,32.0,1.17,24.5,Indoors,0.0,7,1.0,1.15,1.0,1.0,7.875,9.06,211264,,[],waiver,0.0,7.62,$5 of $40
-11648,Kedon Slovis,QB,ARI,PHI,True,False,,,16.42,9.8,1,,,,9.8,27.0,32.0,1.16,17.0,"63F, wind 3mph",0.334,15,1.0,0.959,1.0,1.027,14.434,14.22,142134,,[],waiver,0.0,7.1,$3 of $40
-6650,Chase McLaughlin,K,TB,LAC,True,False,,,8.85,1.5,2,,,,1.5,23.0,32.0,1.11,23.75,"85F, wind 10mph",0.0,0,1.0,1.1,1.0,1.0,6.645,7.31,238224,,[],waiver,0.0,5.17,$5 of $40
-6783,Jerry Jeudy,WR,CLE,CIN,True,False,Questionable,Hip,6.78,13.7,2,10.11,6.0,0.0,11.01,13.0,32.0,0.98,17.75,"58F, wind 18mph, rain 75%",0.0,0,0.85,0.896,0.982,1.0,8.049,6.02,346104,,['Questionable (Hip)'],waiver,0.0,4.23,$3 of $40
-2747,Jason Myers,K,SEA,DAL,True,False,,,8.12,4.0,2,,,,4.0,27.0,32.0,1.18,29.0,"48F, wind 6mph",0.0,0,1.0,1.2,1.0,1.0,6.8839999999999995,8.26,120020,,[],waiver,0.0,6.06,$4 of $40
-4039,Cooper Kupp,WR,SEA,DAL,True,False,,,7.2,12.1,2,5.05,3.0,0.0,6.81,31.0,32.0,1.26,29.0,"48F, wind 6mph",0.0,0,1.0,1.2,1.0,1.0,7.083,8.5,307626,,[],waiver,0.09,3.64,$2 of $40
-4892,Baker Mayfield,QB,TB,LAC,True,False,,,19.77,22.55,2,,,,22.55,12.0,32.0,0.98,23.75,"85F, wind 10mph",-0.041,15,1.0,1.032,1.0,0.997,20.604,21.2,0,,[],waiver,0.0,15.14,$4 of $40
-12524,Shedeur Sanders,QB,CLE,CIN,True,False,,,16.91,0.0,2,,,,0.0,19.0,32.0,1.03,17.75,"58F, wind 18mph, rain 75%",0.102,15,1.0,0.919,0.982,1.008,11.837,10.77,352008,,[],waiver,0.0,2.44,$1 of $40
+11557,Joe Milton,QB,PHI,ARI,False,False,,,19.99,23.9,2,,,,23.9,29.0,32.0,1.23,21.0,"63F, wind 5mph",0.197,15,1.0,1.098,1.0,1.016,21.162999999999997,23.61,148904,,[],roster,,,
+11584,Bucky Irving,RB,TB,LAC,True,False,,,21.12,24.35,2,16.78,3.0,16.5,18.67,27.0,32.0,1.14,23.75,"80F, wind 7mph",0.139,15,1.0,1.122,1.0,1.011,20.384999999999998,23.12,0,RB,[],roster,,,
+11646,Jalen Coker,WR,CAR,MIN,False,False,,,11.57,12.4,3,10.43,6.0,0.3,10.92,5.0,32.0,0.85,18.75,Indoors,0.031,15,1.0,0.863,1.0,1.002,11.375,9.84,0,WR,[],roster,,,
+11834,Devaughn Vele,WR,NO,GB,True,False,,,8.19,9.9,3,9.55,5.7,0.0,9.64,26.0,32.0,1.08,18.75,Indoors,0.017,15,1.0,0.97,1.0,1.001,8.625,8.37,189077,FLEX,[],roster,,,
+12501,Matthew Golden,WR,GB,NO,False,False,Questionable,Ankle,17.03,8.45,2,11.79,7.0,0.0,10.95,7.0,32.0,0.87,24.75,Indoors,-0.013,15,0.85,1.002,1.0,0.999,15.206,12.94,0,WR,['Questionable (Ankle)'],roster,,,
+12527,Ashton Jeanty,RB,LV,,,True,,,0.0,17.37,3,16.41,5.0,11.7,16.65,,,,,,0.069,15,0.0,1.0,1.0,1.006,4.994999999999999,0.0,0,,['BYE'],roster,,,
+13346,Denzel Boston,WR,CLE,CIN,True,False,Questionable,Quadriceps,8.75,2.6,1,3.37,2.0,0.0,3.18,13.0,32.0,0.98,16.25,"60F, wind 17mph, rain 77%",-0.044,15,0.85,0.867,0.988,0.996,7.079,5.13,0,,['Questionable (Quadriceps)'],roster,,,
+13968,Drew Stevens,K,WAS,TEN,False,False,,,8.25,12.33,3,,,,12.33,32.0,32.0,1.32,23.0,"70F, wind 8mph, rain 64%",0.044,15,1.0,1.196,1.0,1.004,9.474,11.38,0,K,[],roster,,,
+3163,Jared Goff,QB,DET,ATL,False,False,,,26.42,25.85,3,,,,25.85,25.0,32.0,1.11,30.0,"69F, wind 13mph",0.059,15,1.0,1.2,1.0,1.005,26.249,31.66,0,QB,[],roster,,,
+8138,James Cook III,RB,BUF,NE,False,False,,,18.54,19.47,3,19.62,1.3,24.0,19.58,17.0,32.0,1.01,26.5,"39F, wind 5mph",0.151,15,1.0,1.118,1.0,1.012,18.851999999999997,21.33,0,RB,[],roster,,,
+8155,Breece Hall,RB,NYJ,,,True,,,0.0,12.03,3,14.95,3.0,14.0,14.22,,,,,,-0.171,15,0.0,1.0,1.0,0.986,4.266,0.0,0,,['BYE'],roster,,,
+9484,Tucker Kraft,TE,GB,NO,False,False,,,11.58,3.15,2,7.71,4.5,0.0,6.57,27.0,32.0,1.17,24.75,Indoors,-0.007,15,1.0,1.163,1.0,0.999,10.077,11.71,0,TE,[],roster,,,
+BUF,Buffalo Bills,DEF,BUF,NE,False,False,,,8.79,8.67,3,,,,8.67,,,,26.5,"39F, wind 5mph",0.0,0,1.0,1.084,1.0,1.0,8.753999999999998,9.49,0,,[],roster,,,
+DEN,Denver Broncos,DEF,DEN,MIA,True,False,,,12.53,10.5,2,,,,10.5,,,,27.0,"34F, wind 2mph",0.0,0,1.0,1.2,1.0,1.0,11.921,14.31,0,DEF,[],roster,,,
+4039,Cooper Kupp,WR,SEA,DAL,True,False,,,8.1,12.1,2,5.05,3.0,0.0,6.81,31.0,32.0,1.26,29.25,"48F, wind 11mph",0.0,0,1.0,1.2,1.0,1.0,7.712999999999999,9.26,171534,,[],waiver,0.89,4.42,$4 of $40
+1479,Keenan Allen,WR,SF,NYG,False,False,,,9.34,7.07,3,7.86,4.7,0.0,7.66,12.0,32.0,0.97,27.25,"46F, wind 9mph",0.032,15,1.0,1.113,1.0,1.003,8.835999999999999,9.86,161908,,[],waiver,1.49,2.53,$3 of $40
+4892,Baker Mayfield,QB,TB,LAC,True,False,,,19.71,22.55,2,,,,22.55,12.0,32.0,0.98,23.75,"80F, wind 7mph",-0.078,15,1.0,1.038,1.0,0.994,20.562,21.22,0,,[],waiver,0.0,15.46,$3 of $40
+11648,Kedon Slovis,QB,ARI,PHI,True,False,,,16.51,9.8,1,,,,9.8,27.0,32.0,1.16,17.5,"63F, wind 5mph",0.361,15,1.0,0.977,1.0,1.029,14.497,14.57,51818,,[],waiver,0.0,7.48,$3 of $40
+6650,Chase McLaughlin,K,TB,LAC,True,False,,,8.85,1.5,2,,,,1.5,23.0,32.0,1.11,23.75,"80F, wind 7mph",0.0,0,1.0,1.106,1.0,1.0,6.645,7.35,136768,,[],waiver,0.0,5.17,$4 of $40
+2747,Jason Myers,K,SEA,DAL,True,False,,,8.15,4.0,2,,,,4.0,27.0,32.0,1.18,29.25,"48F, wind 11mph",0.0,0,1.0,1.2,1.0,1.0,6.905,8.29,75385,,[],waiver,0.0,6.08,$4 of $40
+6783,Jerry Jeudy,WR,CLE,CIN,True,False,,,6.19,13.7,2,10.11,6.0,0.0,11.01,13.0,32.0,0.98,16.25,"60F, wind 17mph, rain 77%",0.0,0,1.0,0.867,0.988,1.0,7.636,6.54,168660,,[],waiver,0.0,4.27,$3 of $40
+6797,Justin Herbert,QB,LAC,TB,False,False,Questionable,Concussion,16.1,22.65,2,,,,22.65,6.0,32.0,0.82,17.75,"80F, wind 7mph",0.241,15,0.85,0.828,1.0,1.019,18.064999999999998,12.96,0,,['Questionable (Concussion)'],waiver,0.0,13.7,$2 of $40
+12499,Elic Ayomanor,WR,TEN,WAS,True,False,,,7.37,9.8,3,9.55,5.7,0.0,9.61,14.0,32.0,0.98,19.5,"70F, wind 8mph, rain 64%",0.0,0,1.0,0.941,1.0,1.0,8.042,7.57,204360,,[],waiver,0.0,2.91,$2 of $40
+9756,Jordan Addison,WR,MIN,CAR,True,False,Questionable,Thumb,8.33,,0,,,,,19.0,32.0,1.04,25.75,Indoors,0.0,0,0.85,1.117,1.0,1.0,8.33,7.91,137340,,['Questionable (Thumb)'],waiver,0.0,2.66,$2 of $40
