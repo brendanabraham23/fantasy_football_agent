@@ -1,5 +1,5 @@
 # Brendobendo - Week 13, 2026
-_Refounders Football League   - generated Sun Dec 06 04:47 PM_
+_Refounders Football League   - generated Sun Dec 06 05:46 PM_
 
 ## Recommended lineup
 

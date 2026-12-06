@@ -5,7 +5,7 @@
   "league_id": "1389327094277767168",
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-12-06T16:47:00+00:00",
+  "generated_at": "2026-12-06T17:46:35+00:00",
   "options": {
    "news": true,
    "weather": true
@@ -637,16 +637,153 @@
    "def_ratio": 0.84,
    "implied": 18.0,
    "weather": "39F, wind 5mph",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
+   "sentiment": 0.062,
+   "n_articles": 15,
+   "headlines": [
+    [
+     "Patriots QB Tommy DeVito held secret bye-week workouts \u2014 then lit up the Chargers - MassLive.com",
+     0.5,
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaURFRWlnbGNEdlY4WTZBaVo0VW5KOXpXQWgxeEhreUFLZElZNTBnX0d0X2JsZXR2dnYxWmg5cDlaZkp2V3Z0a2hIc1BMejVkcGFhcElxSUZDbVdrTXlBeWZqNkN3NkgxcWJncHlNZ200eXdCRjEzNFRxWVZnOWNzWU00Nzl3MjVKVVlQMGpESWVKSFVTbkRXeDNZVWYyYWR1cnBoWjJpX0c4cHRodVF5UkxaRmdBVWJGLU11ME1rTFNaNGV0?oc=5"
+    ],
+    [
+     "Tommy DeVito Gets Romeo Doubs Back As Patriots Face Bills Without Injured Drake Maye - NDTV Sports",
+     0.3,
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlZhc3RGTDlIQ3Zkb1k1bG5TWGcyTUN0Zy13MlpjS2UyLTJZZnZwVFpZcXAtb3hvRHczMHZ1QkxCMm5qR25HamhuMzlUX0szUWVxUklIcG5JQXlxNHJXTC1sVkhHMDhSRVpWd1ozOENudUp0N2NrSmR3OUVwOUwwQ0ZWaHc3dDRjVUd2UDdRQVJ0VXNiMzI2cWVvVElta282bmJFYlhjemNNc2MxN1pXVkhPeEhNQmZwQkxVbWZmakNkUQ?oc=5"
+    ],
+    [
+     "Patriots QB Tommy DeVito Beat the Chargers. Now Things Get Tough. - Athlon Sports",
+     0.3,
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDhZV2F6d2todlFqT1VLZjFPblhzaFdDc1Q4WmVZQmJkUHlnRmtydHFnX3JneG55R1R6WWJieFFQT29lcmViZnRrQmhXOWZiZHhhbV8wUDA4X0ZpZndDRmZuVGFPb1lselJZbV9PeFFsQ3BjcWVsN0ZMNHBIQlo2c3Fjd2FBYWRvSDZKWDQwYzJDOWtlNkdkdl9aRTVEVUhNZ3MxallKam9rNThvdTBWbjNMN0NnZlhMN3NYVUZCbExjSXVBdV80Y0FGNDJaaWc?oc=5"
+    ]
+   ],
+   "articles": [
+    {
+     "title": "NFL Prediction Panel Loves Bills' Chances vs. Patriots, Tommy DeVito - Sports Illustrated",
+     "score": -0.15,
+     "source": "Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0VJYVVJVktsbldEeENBTDYzV0c0b2tGd2lVNFB5RXZTand3eXdySTVrX0ViaUVoT0piOHZfM2VINWJGUS1udURvUlJDMWNCTkVQbHZzME5OLTZJQVRPaTY3Z2h5S3JMc1lndG15bjJwdUZvV1NzM09kc1Qwa2pBZkFhaWxvQmRISXY3TnZGNTlweURkUEd4NGVsaTBEZVBObmJmcE5jdzdJUVhUUElEbEJ0QQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-06T17:15:00+00:00"
+    },
+    {
+     "title": "Tommy DeVito Gets Romeo Doubs Back As Patriots Face Bills Without Injured Drake Maye - NDTV Sports",
+     "score": 0.3,
+     "source": "NDTV Sports",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlZhc3RGTDlIQ3Zkb1k1bG5TWGcyTUN0Zy13MlpjS2UyLTJZZnZwVFpZcXAtb3hvRHczMHZ1QkxCMm5qR25HamhuMzlUX0szUWVxUklIcG5JQXlxNHJXTC1sVkhHMDhSRVpWd1ozOENudUp0N2NrSmR3OUVwOUwwQ0ZWaHc3dDRjVUd2UDdRQVJ0VXNiMzI2cWVvVElta282bmJFYlhjemNNc2MxN1pXVkhPeEhNQmZwQkxVbWZmakNkUQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T20:01:16+00:00"
+    },
+    {
+     "title": "Who Should I Start for Week 13? Trevor Lawrence, Tommy DeVito, Spencer Rattler, Mason Rudolph, Kedon Slovis, Kyle McCord, Michael Penix Jr., Brock Purdy, Justin Herbert - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZWpNbUtyQVRWeG9rMlNlSGY3T1M2OVUxdlB0ejJ0MXd6Z3V4YjFia21TeFpBa0VsUnNxS0FmSkFlWnVtRTd0SzJ2aDV1YjJYVmtFNnNrNFNGN3JMRUlZcWVoZENBTHVzTFZ0YXZ3eEUyS2ZNSm00S0hyVktWS1FKMGh6U1c4VVZMTVJiemF4QUlpUHE5Q0RqZ1pJR0gtd05NZFUyNVppbmVFMERqMFlrb0QxaG5ST2RjTFNDTno1UnhQdHVWTVMyYUlBdUdlNWcwQkZxX2tIZlVJSGt3VTJYb0lMZ1FPUkJfejIteUFsZHkzUkk4MW5DbHRQOTJDYWVHUUdwR202YnpTUlk2WmlENUg3QnJVeVlOQ1pjWmVlSXc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T18:05:32+00:00"
+    },
+    {
+     "title": "Tommy DeVito Week 13 Outlook for Fantasy Football (2026) - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHVYVkRHeVZBT1dUOGlRcThBMllocEhkSl9TZkk2WExZZXlmOHlJTVpYWExsUm5LZE81Z3QzdmVZTHRDUkNqcGY5V1JKR21KZVhnRXJTWWlIczU0N2RxWFFIR2VyMWxvS3ZiSmpneUg2bWlVMms2LS1vTi1TRDZpNkUwLTRrNE9SSVdEeEJYeXdfSkxGX3I3SXlnbw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T08:39:12+00:00"
+    },
+    {
+     "title": "Bills' Marquee Cornerback Likely to Return to Face Patriots' Backup Tommy DeVito - Yahoo Sports",
+     "score": -0.15,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmpyeDBFcWtWVFcyMnhMVG5BZ0d0NTlLbmV6YzFIcTNERHpMUVlRaE5aNmx3dnV0cEpWc3F0a2NJWUNvR0RBUDhWNDdDNGVGMDhRV3lqbjdNVDZnY193d2Roem1DdkxuTVlGcVY0NGZySW9ZTW5hZ2N5bGp5eHpvQ0dWM0pOQ3d0ODB4UWpIQXE4TEIyOHc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-05T01:48:00+00:00"
+    },
+    {
+     "title": "Patriots QB Tommy DeVito's rare approach to Week 12 start revealed - Yahoo Sports",
+     "score": 0.0,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdnNvN05vS3dXM2dRSWlNcEF3T2FVR3FYN3c5SklfQmFTMTFKTThBbkFtelJHQUloRFhzU2NSekloZ1p6MnBPZkx2QmF3R2pCWVUxeG9PejEwaEh6cU9DTkg2QlJxOXp0T1Bod2p3ZFhsNTBXZllpOTB5R25jUXE5WGJhN1JxX1VjeURR?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T23:28:09+00:00"
+    },
+    {
+     "title": "AFC Notes: Jared Verse, Tommy DeVito, Browns, Jets, Patriots - NFLTradeRumors.co",
+     "score": 0.0,
+     "source": "NFLTradeRumors.co",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOU5oWWd6NlhfamhhMW9sSnF6eWlUX3V2Mms5cEtIcG5RUVVvaXJDdE5oRXpETEt2MDFaQzBHSGtSamdqcTA3UFdhdmc0QVFIZkw4aXVJR3Z3RzZtMkc4YU1fLWlqWEhPazNCZklLWENiWnFBTjNUWXI2aXVIMlJ3cVpzOTJzejFieHc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T23:00:22+00:00"
+    },
+    {
+     "title": "Patriots QB Tommy DeVito Beat the Chargers. Now Things Get Tough. - Athlon Sports",
+     "score": 0.3,
+     "source": "Athlon Sports",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDhZV2F6d2todlFqT1VLZjFPblhzaFdDc1Q4WmVZQmJkUHlnRmtydHFnX3JneG55R1R6WWJieFFQT29lcmViZnRrQmhXOWZiZHhhbV8wUDA4X0ZpZndDRmZuVGFPb1lselJZbV9PeFFsQ3BjcWVsN0ZMNHBIQlo2c3Fjd2FBYWRvSDZKWDQwYzJDOWtlNkdkdl9aRTVEVUhNZ3MxallKam9rNThvdTBWbjNMN0NnZlhMN3NYVUZCbExjSXVBdV80Y0FGNDJaaWc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T22:10:04+00:00"
+    },
+    {
+     "title": "4 keys for Patriots to upset Bills with Tommy DeVito under center - Audacy",
+     "score": 0.05,
+     "source": "Audacy",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1BOZ2VzalNhbFliRVJSZHpNd3NKbzFEa0dsS3JKYW9sSVpWSjBwT3BpcmNJaWF1bFIzLTlwb0tySjQ1aUFvb2YxMUlKbzhWNnl2NTBTdHltMlF2MlB1Tk5hVjVmOHhrRllpdkpVUjFCSmFvQW9KcDk3TmJ0RU51WEtmTk5qZ3VLSWI2dlo0U3dMbVIzektqSmdsUG1xUjdiZ2hPU0tLNk9QVWdKWjFRRWRTN0NtcmNzUHFibnRLaUU1Tk0?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T15:29:00+00:00"
+    },
+    {
+     "title": "EXCLUSIVE: Patriots QB Tommy DeVito and Fianc\u00e9e Michayla Anja Share Holiday Plans Amid Whirlwind NFL Season - Sports Illustrated",
+     "score": 0.0,
+     "source": "Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLThORnQ2TVNTck1CbURHNlQwOHY1ZzZJR0RLaDIyaktDWU45TkFiV0d0X1Z3OVo5NGlxSTd1ZWZaWFk0OElvUGxjRWNpNHVqV0lSN3BzaDBrTEVPSWRCd25yNXNlUXhYZVplREhTZTlvUjJwRGNiamNnZWpoVWdlTUo0T1FNU3cyVS1Yb1NsVjdsbG5sTEtBa1RtOXp2dzVyV2JYbXFtSVVRMnB0NENqRW1udGVyNXliUnRZRmVGV2UwZw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T14:00:02+00:00"
+    },
+    {
+     "title": "Callahan: The Patriots' big problem vs. Buffalo isn't Tommy DeVito and more Week 13 thoughts - Boston Herald",
+     "score": -0.05,
+     "source": "Boston Herald",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMl9wRzZJNVdySEhTaUtzeXpxeXRaU0ZYMVhPdjdNR2lYbVNNcVJDN040TndpYUNYT3EzYTlwMEl3ZE96QzM0dDVXOUZ5SVJ2dmcySGJUdWZtSFFSbl9XR1hfcWtGcUJXSGFuZkM3Q1NrLUNaRENuLTJqYW43ZVBjZFJlanlUc21aM0FiRU5QWENCbDk0eUNXNjEtRThxWXp0T2FXRlhfSkhwaGtidmh2NnpNNVdtdWs4clNqV2lJMkw3Z3E1a25Tcw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T10:31:10+00:00"
+    },
+    {
+     "title": "Patriots QB Tommy DeVito held secret bye-week workouts \u2014 then lit up the Chargers - MassLive.com",
+     "score": 0.5,
+     "source": "MassLive.com",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaURFRWlnbGNEdlY4WTZBaVo0VW5KOXpXQWgxeEhreUFLZElZNTBnX0d0X2JsZXR2dnYxWmg5cDlaZkp2V3Z0a2hIc1BMejVkcGFhcElxSUZDbVdrTXlBeWZqNkN3NkgxcWJncHlNZ200eXdCRjEzNFRxWVZnOWNzWU00Nzl3MjVKVVlQMGpESWVKSFVTbkRXeDNZVWYyYWR1cnBoWjJpX0c4cHRodVF5UkxaRmdBVWJGLU11ME1rTFNaNGV0?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+     "title": "Tommy DeVito has always been himself. The Patriots are loving it. - The Boston Globe",
+     "score": 0.05,
+     "source": "The Boston Globe",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHpPV294R0o3dm5oYTdZQ0lwNE9aTDVWbXBnVzlhU0lVRDFUVy1hSkpuS19hS2MxaEFtdk8xR3NrYXJ1ZTMwVWRlcC1jTFhMSlZlNmp3eFEyc1MyVGN0NTc4VkxTVzh3R0xKTVVmUW1IQkN0NHp4R09kYjRiQmx4a0U0QXoxU25SbXBFbU04bXdsNVd2LVZYNkc1V1N0UnB0TkJIRWp5ZWJqd3FsX3JiNg?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T09:00:00+00:00"
+    },
+    {
+     "title": "Patriots Castoff Joe Milton Wins Big Award as New England Turns to Tommy DeVito - Heavy.com",
+     "score": 0.3,
+     "source": "Heavy.com",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjVJZ0NyZ1JZMW1jVmpPM0NBREhycGpQa3FlaTBiblpTSVVrY0pHWE8yaGhHdDJaeVVFWjBWVzBLZndKTFhBUGpSVml6T09GVDdCMEdQT3dLTnVfWm51LUZGUEJFVk1JTkNkWGFfcUdxX1JlU0pNXzFtVU1oVWdEZ1FYN2NUWnZqS0pqOFdPaWVVMUk?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-04T00:37:00+00:00"
+    },
+    {
+     "title": "Tommy DeVito has \u2018a lot to build on\u2019 from Patriots starting debut - Boston Herald",
+     "score": 0.15,
+     "source": "Boston Herald",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUG1Ua3hUSk1zdTBfSDFDTUVNOXdjMWY3TkZxVWlaSmNVbGdRaXM3S3g4U1ZsZzJpN2JIOVZ0a1NuckJTQmJFY2xyWGE3bFJvZTZub2c5bmZMVmNpR3dYUE5MQTNDRDBYM1B2U1kyQzFid01sSUhxeUNSRlh2THgzQjVCTGJySGE2UHpnQ2p6TGFtR29Ib3MxTW4tTkpjN2N6MTI0LUFXaw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-03T20:45:04+00:00"
+    }
+   ],
    "mult_injury": 1.0,
    "mult_matchup": 0.843,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
+   "mult_sentiment": 1.005,
    "base": 15.581,
-   "adj": 13.13,
+   "adj": 13.2,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -1512,8 +1649,8 @@
    "def_ratio": 1.01,
    "implied": 22.5,
    "weather": "Indoors",
-   "sentiment": 0.048,
-   "n_articles": 14,
+   "sentiment": 0.049,
+   "n_articles": 13,
    "headlines": [
     [
      "Brandon McManus' 22-yard FG gives Rams a 10-9 lead against Chiefs on 'TNF' - NFL.com",
@@ -1635,14 +1772,6 @@
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc1pFaE8tbldHeG5BcUI4cElIM2ZEclJyVVZVVC12Q1hfbkJ4czdOalc3US10OWNSdUlIOXNqa2tvLVcxR19zQ2N5T0V6NlN4WUNsaklWeEQzeENMYndHYVJxM2l0VU5COVgzNnFUU1R5RGE5dkgtTFFqUlZweTFUZXdOOTUzVlBrbWNzN1M4OU1jd3QzM0gxaExBV2RQcTB6U1BIRmUya1lEbGVZcERkWjdHQ2IwbGxBcEpjekstOV9lVVlUTUNJWXBfbml5Z3hGUWwzN3FlXzBDVkU?oc=5",
      "scorer": "llm",
      "published": "2026-11-29T18:29:16+00:00"
-    },
-    {
-     "title": "Brandon McManus or Dominic Zvada: Who Should I Start in Week 12? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVzhMQkluYmtURkhmYmhsTTIwSHZGQ3ZkYTJJTm9BTEVMcExhTEdDc19sYzhtMFlMSXA5OU93bVNFLUwwN1dudUhBVU83U3lMMHZCSVhUa0ZIXzJWeXh5ektWNTBqSV9yMnNZTVAzU3NqZXoxeHFQLXBSQnVQSUxsRmF3eFNnREhYanNVQ3JHaEFMZF9TeUhYX1dWaHVPODAxc3UzSU5INGUyV2Yzamtjajg4d3czSlk?oc=5",
-     "scorer": "llm",
-     "published": "2026-11-29T17:19:44+00:00"
     }
    ],
    "mult_injury": 1.0,
@@ -2831,45 +2960,6 @@
    "ros_value": 6.47,
    "group": "candidate"
   },
-  "12469": {
-   "player_id": "12469",
-   "name": "Dylan Sampson",
-   "position": "RB",
-   "team": "CLE",
-   "opp": "CIN",
-   "is_home": true,
-   "on_bye": false,
-   "injury_status": null,
-   "injury_detail": null,
-   "proj": 7.8,
-   "recent_avg": 6.9,
-   "recent_games": 2,
-   "usage_pts": 11.23,
-   "targets_avg": 5.5,
-   "carries_avg": 3.5,
-   "recent_form": 10.15,
-   "def_rank": 10,
-   "def_teams": 32,
-   "def_ratio": 0.91,
-   "implied": 16.25,
-   "weather": "60F, wind 17mph, rain 77%",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
-   "mult_injury": 1.0,
-   "mult_matchup": 0.836,
-   "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
-   "base": 8.504999999999999,
-   "adj": 7.11,
-   "trending_adds": 71650,
-   "slot": null,
-   "notes": [],
-   "matchup_grade": "D",
-   "ros_value": 7.35,
-   "group": "candidate"
-  },
   "11435": {
    "player_id": "11435",
    "name": "Emanuel Wilson",
@@ -3886,6 +3976,45 @@
    "notes": [],
    "matchup_grade": "-",
    "ros_value": 4.52,
+   "group": "candidate"
+  },
+  "9220": {
+   "player_id": "9220",
+   "name": "Evan Hull",
+   "position": "RB",
+   "team": "ARI",
+   "opp": "PHI",
+   "is_home": true,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 5.09,
+   "recent_avg": 0.1,
+   "recent_games": 3,
+   "usage_pts": 0.49,
+   "targets_avg": 0.0,
+   "carries_avg": 0.7,
+   "recent_form": 0.39,
+   "def_rank": 12,
+   "def_teams": 32,
+   "def_ratio": 0.93,
+   "implied": 17.5,
+   "weather": "63F, wind 5mph",
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 1.0,
+   "mult_matchup": 0.873,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 3.6799999999999997,
+   "adj": 3.21,
+   "trending_adds": 0,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "D",
+   "ros_value": 2.59,
    "group": "candidate"
   },
   "TEN": {
@@ -6469,7 +6598,5 @@
   "8155"
  ],
  "total": 144.66,
- "warnings": [
-  "[warn] news failed for Tommy DeVito: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Tommy+DeVito%22+NFL+when%3A7d&hl=en-US&gl=US&ceid=US:en"
- ]
+ "warnings": []
 }
