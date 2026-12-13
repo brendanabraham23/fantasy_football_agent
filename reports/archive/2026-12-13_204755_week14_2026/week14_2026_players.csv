@@ -1,0 +1,25 @@
+player_id,name,position,team,opp,is_home,on_bye,injury_status,injury_detail,proj,recent_avg,recent_games,usage_pts,targets_avg,carries_avg,recent_form,def_rank,def_teams,def_ratio,implied,weather,sentiment,n_articles,mult_injury,mult_matchup,mult_weather,mult_sentiment,base,adj,trending_adds,slot,notes,group,weekly_gain,ros_gain,bid
+11557,Joe Milton,QB,PHI,IND,True,False,,,19.41,21.05,3,,,,21.05,24.0,32.0,1.1,22.25,"55F, wind 9mph",-0.046,15,1.0,1.059,1.0,0.996,19.902,20.99,0,,[],roster,,,
+11584,Bucky Irving,RB,TB,BAL,False,False,,,19.63,23.17,3,18.69,3.0,21.0,19.81,11.0,32.0,0.93,20.5,"57F, wind 8mph",0.145,15,1.0,0.934,1.0,1.012,19.683999999999997,18.61,0,RB,[],roster,,,
+11646,Jalen Coker,WR,CAR,NO,True,False,,,13.18,12.97,3,10.91,6.3,0.0,11.43,12.0,32.0,0.95,25.75,"56F, wind 3mph",0.051,15,1.0,1.061,1.0,1.004,12.655,13.48,0,WR,[],roster,,,
+11834,Devaughn Vele,WR,NO,CAR,False,False,,,8.0,12.77,3,11.48,6.7,0.0,11.8,27.0,32.0,1.1,19.75,"56F, wind 3mph",0.0,15,1.0,0.999,1.0,1.0,9.14,9.13,34755,,[],roster,,,
+12501,Matthew Golden,WR,GB,BUF,True,False,,,15.85,15.25,2,12.05,7.0,0.0,12.85,9.0,32.0,0.94,24.5,"31F, wind 7mph",0.011,15,1.0,1.028,1.0,1.001,14.95,15.38,0,WR,[],roster,,,
+12527,Ashton Jeanty,RB,LV,LAC,True,False,,,15.55,20.85,2,16.66,5.5,13.0,17.71,25.0,32.0,1.14,23.25,Indoors,0.053,15,1.0,1.103,1.0,1.004,16.198,17.94,0,FLEX,[],roster,,,
+13346,Denzel Boston,WR,CLE,ATL,True,False,,,9.88,2.9,1,1.72,1.0,0.0,2.02,25.0,32.0,1.06,20.5,"49F, wind 8mph",-0.367,15,1.0,0.997,1.0,0.971,7.522,7.28,0,,[],roster,,,
+13968,Drew Stevens,K,WAS,HOU,True,False,,,8.15,13.33,3,,,,13.33,20.0,32.0,1.05,20.75,"56F, wind 9mph",0.038,15,1.0,0.998,1.0,1.003,9.704,9.71,0,K,[],roster,,,
+3163,Jared Goff,QB,DET,TEN,True,False,,,28.94,22.67,3,,,,22.67,32.0,32.0,1.26,31.5,Indoors,0.146,15,1.0,1.2,1.0,1.012,27.058999999999997,32.86,0,QB,[],roster,,,
+8138,James Cook III,RB,BUF,GB,False,False,,,17.07,17.0,3,18.2,1.7,23.0,17.9,29.0,32.0,1.2,27.0,"31F, wind 7mph",0.223,15,1.0,1.2,1.0,1.018,17.319,21.16,0,RB,[],roster,,,
+8155,Breece Hall,RB,NYJ,DEN,True,False,,,11.43,10.65,2,14.19,2.5,15.5,13.3,20.0,32.0,1.02,20.25,"55F, wind 10mph",-0.125,15,1.0,0.972,1.0,0.99,11.991,11.54,0,,[],roster,,,
+9484,Tucker Kraft,TE,GB,BUF,True,False,,,10.6,3.55,2,5.72,3.5,0.0,5.18,18.0,32.0,1.01,24.5,"31F, wind 7mph",-0.005,15,1.0,1.065,1.0,1.0,8.973999999999998,9.56,0,TE,[],roster,,,
+BUF,Buffalo Bills,DEF,BUF,GB,False,False,,,6.28,6.33,3,,,,6.33,,,,27.0,"31F, wind 7mph",0.0,0,1.0,0.94,1.0,1.0,6.295,5.92,0,,[],roster,,,
+DEN,Denver Broncos,DEF,DEN,NYJ,False,False,,,7.97,9.67,3,,,,9.67,,,,23.25,"55F, wind 10mph",0.0,0,1.0,1.037,1.0,1.0,8.48,8.79,0,DEF,[],roster,,,
+12524,Shedeur Sanders,QB,CLE,ATL,True,False,,,16.94,13.97,2,,,,13.97,22.0,32.0,1.09,20.5,"49F, wind 8mph",0.322,15,1.0,1.012,1.0,1.026,16.049,16.66,135352,,[],waiver,0.0,9.07,$1 of $40
+2020,Cairo Santos,K,CHI,MIA,False,False,,,8.3,8.0,3,,,,8.0,26.0,32.0,1.17,28.0,"81F, wind 16mph",0.038,15,1.0,1.2,0.988,1.003,8.21,9.76,84938,,[],waiver,0.05,8.15,$1 of $40
+2747,Jason Myers,K,SEA,NYG,True,False,,,8.52,9.0,2,,,,9.0,10.0,32.0,0.9,24.5,"46F, wind 5mph",0.0,0,1.0,1.007,1.0,1.0,8.664,8.72,52305,,[],waiver,0.0,8.76,$1 of $40
+5119,Jason Sanders,K,NYJ,DEN,True,False,,,7.14,11.0,2,,,,11.0,7.0,32.0,0.87,20.25,"55F, wind 10mph",0.0,0,1.0,0.9,1.0,1.0,8.297999999999998,7.47,33435,,[],waiver,0.0,9.07,$1 of $40
+1264,Justin Tucker,K,KC,CIN,False,False,,,8.46,3.0,3,,,,3.0,17.0,32.0,1.0,26.0,"48F, wind 4mph, rain 39%",0.0,0,1.0,1.094,1.0,1.0,6.822000000000001,7.46,107892,,[],waiver,0.0,5.73,$1 of $40
+11292,Tommy DeVito,QB,NE,MIN,True,False,,,15.65,24.48,2,,,,24.48,1.0,32.0,0.65,17.5,,-0.394,15,1.0,0.8,1.0,0.968,18.299,14.17,0,,[],waiver,0.0,13.68,$1 of $40
+5995,Justice Hill,RB,BAL,TB,True,False,,,5.63,16.05,2,10.43,4.0,7.0,11.84,3.0,32.0,0.83,23.0,"57F, wind 8mph",0.0,0,1.0,0.938,1.0,1.0,7.493,7.03,60120,,[],waiver,0.0,4.45,$1 of $40
+6797,Justin Herbert,QB,LAC,LV,False,False,,,19.94,17.3,2,,,,17.3,26.0,32.0,1.17,20.25,Indoors,0.016,15,1.0,1.045,1.0,1.001,19.148,20.03,0,,[],waiver,0.0,12.23,$1 of $40
+11562,Spencer Rattler,QB,NO,CAR,False,False,,,15.49,6.07,3,,,,6.07,11.0,32.0,0.99,19.75,"56F, wind 3mph",0.115,15,1.0,0.947,1.0,1.009,12.664,12.1,39136,,[],waiver,0.0,4.39,$1 of $40
+3257,Jacoby Brissett,QB,BAL,TB,True,False,,,16.64,18.73,2,,,,18.73,5.0,32.0,0.77,23.0,"57F, wind 8mph",0.147,15,1.0,0.908,1.0,1.012,17.267,15.87,0,,[],waiver,0.0,11.3,$1 of $40
