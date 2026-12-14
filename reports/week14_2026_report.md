@@ -1,5 +1,5 @@
 # Brendobendo - Week 14, 2026
-_Refounders Football League   - generated Mon Dec 14 05:55 AM_
+_Refounders Football League   - generated Mon Dec 14 06:46 AM_
 
 ## Recommended lineup
 
