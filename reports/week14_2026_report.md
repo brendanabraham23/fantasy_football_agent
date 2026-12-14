@@ -1,5 +1,5 @@
 # Brendobendo - Week 14, 2026
-_Refounders Football League   - generated Mon Dec 14 06:46 AM_
+_Refounders Football League   - generated Mon Dec 14 08:40 AM_
 
 ## Recommended lineup
 
@@ -78,16 +78,16 @@ _On IR/taxi: Malik Willis (IR)_
 
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Cade Otton | TE | TB | @ BAL | 7.2 | 7.5 | +7.2 | +0.7 | 275670 | Denzel Boston | $5 of $40 |
-| Michael Mayer | TE | LV | vs LAC | 6.9 | 9.8 | +6.9 | +1.8 | 100764 | Denzel Boston | $5 of $40 |
-| Mike Gesicki | TE | CIN | vs KC | 8.0 | 5.7 | +8.0 | +0.4 | 41584 | Denzel Boston | $6 of $40 |
-| Tyler Higbee | TE | LA | @ SF | 6.6 | 3.9 | +6.6 | -0.6 | 149580 | Denzel Boston | $5 of $40 |
-| Gunnar Helm | TE | TEN | @ DET | 7.7 | 3.0 | +7.7 | -1.2 | 43428 | Denzel Boston | $5 of $40 |
-| Shedeur Sanders | QB | CLE | vs ATL | 16.5 | 14.0 | +0.0 | +9.1 | 149256 | Denzel Boston | $1 of $40 |
-| Tommy Tremble | TE | CAR | vs NO | 5.0 | 4.1 | +5.0 | -2.1 | 61408 | Denzel Boston | $4 of $40 |
-| Cairo Santos | K | CHI | @ MIA | 9.9 | 8.0 | +0.1 | +8.2 | 77469 | - | $1 of $40 |
-| Jason Sanders | K | NYJ | vs DEN | 7.5 | 11.0 | +0.0 | +9.1 | 52725 | - | $1 of $40 |
-| Jason Myers | K | SEA | vs NYG | 8.7 | 9.0 | +0.0 | +8.8 | 53735 | - | $1 of $40 |
+| Cade Otton | TE | TB | @ BAL | 7.2 | 7.5 | +7.2 | +0.7 | 280836 | Denzel Boston | $5 of $40 |
+| Michael Mayer | TE | LV | vs LAC | 6.9 | 9.8 | +6.9 | +1.8 | 99954 | Denzel Boston | $5 of $40 |
+| Mike Gesicki | TE | CIN | vs KC | 8.0 | 5.7 | +8.0 | +0.4 | 41636 | Denzel Boston | $6 of $40 |
+| Tyler Higbee | TE | LA | @ SF | 6.6 | 3.9 | +6.6 | -0.6 | 149085 | Denzel Boston | $5 of $40 |
+| Gunnar Helm | TE | TEN | @ DET | 7.7 | 3.0 | +7.7 | -1.2 | 44268 | Denzel Boston | $5 of $40 |
+| Shedeur Sanders | QB | CLE | vs ATL | 16.5 | 14.0 | +0.0 | +9.1 | 149200 | Denzel Boston | $1 of $40 |
+| Tommy Tremble | TE | CAR | vs NO | 5.0 | 4.1 | +5.0 | -2.1 | 64036 | Denzel Boston | $4 of $40 |
+| Jason Sanders | K | NYJ | vs DEN | 7.5 | 11.0 | +0.0 | +9.1 | 54985 | - | $1 of $40 |
+| Cairo Santos | K | CHI | @ MIA | 9.9 | 8.0 | +0.1 | +8.2 | 76706 | - | $1 of $40 |
+| Jason Myers | K | SEA | vs NYG | 8.7 | 9.0 | +0.0 | +8.8 | 53570 | - | $1 of $40 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
