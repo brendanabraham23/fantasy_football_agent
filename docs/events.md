@@ -57,6 +57,25 @@ were mostly noise. Of 43 flagged rows, 20 were QBs restated as the starter, 6 we
 snaps"), 6 were recaps of past games, and 13 had facts in both directions that week. That led to `basis`, the
 position filter and the agreement rule above.
 
+Weeks 6-12 of 2026, current prompt (run 2026-12-16; `reports/events/` on `data`): 174 player-weeks, 86 of them
+RB/WR/TE who played. Of 2,310 role facts, 38% were `new`, 26% `unchanged`, 23% `recap`, 13% `speculative`.
+
+| feature | rows | w (95% CI) | P(w>0) | CV MAE (w=0: 5.628) |
+|---|---|---|---|---|
+| `teammate_out` | 23 | +0.15 [-0.18, +0.47] | 0.87 | 5.686 |
+| `beneficiary` | 18 | +0.17 [-0.13, +0.50] | 0.88 | 5.768 |
+| `role` | 5 | +0.35 [-0.72, +1.83] | 0.95 | 5.590 |
+| `qb_change` | 10 | +0.00 [-0.36, +0.07] | 0.48 | 5.703 |
+
+Availability: `p_play` from articles matched Sleeper's status on MAE (6.064 vs 6.047) and was worse on Brier
+(0.016 vs 0.009); articles said out or unlikely ahead of Sleeper in 4 player-weeks, and 2 of those players sat.
+
+No feature meets the bar, so none goes into the ranker. `teammate_out` and `beneficiary` lean positive but their CIs
+cross 0 and their CV MAE is worse than w = 0: candidates to record live at weight 0 and retest at season's end.
+`role` beats w = 0 on CV MAE but rests on 5 rows. `qb_change` shows nothing. The weeks were read in two chunks
+(6-9, 10-12) and the halves disagreed in sign for `beneficiary` and `qb_change`, which is what noise looks like at
+this size.
+
 ## Reading the result
 
 - `p_play` is worth wiring into the ranker if the event MAE and Brier beat Sleeper's status, and `ahead_of_sleeper`
