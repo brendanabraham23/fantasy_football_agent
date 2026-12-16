@@ -1,0 +1,175 @@
+week,player_id,name,pos,team,group,run,proj,injury_status,actual,played,status_event,status_published,p_play,teammates_out,vacated_opps,teammate_out,beneficiary,role,qb_change
+6,11559,Michael Penix,QB,ATL,candidate,2026-10-17_033530_week06_2026,17.69,,31.35,True,expected_to_play,2026-10-18T10:11:33-04:00,0.95,,0,0.0,0,0,0
+6,11584,Bucky Irving,RB,TB,roster,2026-10-17_033530_week06_2026,14.37,,6.9,True,,,,Kenny Gainwell,7.0,0.583,0,0,1
+6,11646,Jalen Coker,WR,CAR,roster,2026-10-17_033530_week06_2026,12.84,,15.7,True,practice_full,2026-10-18T11:30:00+00:00,0.97,Xavier Legette,0.0,0.0,0,0,0
+6,1166,Kirk Cousins,QB,LV,candidate,2026-10-17_033530_week06_2026,23.56,,25.65,True,,,,,0,0.0,0,0,0
+6,12501,Matthew Golden,WR,GB,roster,2026-10-18_213912_week06_2026,15.67,,22.4,True,practice_limited,2026-10-16T19:10:13+00:00,0.85,Jayden Reed; Skyy Moore; Luke Musgrave,3.3,0.278,1,0,0
+6,12522,Cam Ward,QB,TEN,candidate,2026-10-17_033530_week06_2026,18.78,,9.8,True,,,,,0,0.0,0,0,0
+6,12527,Ashton Jeanty,RB,LV,roster,2026-10-18_185750_week06_2026,15.63,,15.8,True,practice_full,2026-10-17T16:41:38+00:00,0.97,,0,0.0,0,0,1
+6,13346,Denzel Boston,WR,CLE,roster,2026-10-17_033530_week06_2026,10.13,,2.5,True,expected_to_play,2026-10-18T16:00:24+00:00,0.95,,0,0.0,0,0,0
+6,13425,Jalon Daniels,QB,TB,candidate,2026-10-17_033530_week06_2026,16.32,,14.8,True,,,,,0,0.0,0,0,0
+6,1373,Geno Smith,QB,NYJ,candidate,2026-10-17_033530_week06_2026,16.94,,16.5,True,,,,,0,0.0,0,0,0
+6,1479,Keenan Allen,WR,IND,candidate,2026-10-17_033530_week06_2026,9.61,,16.2,True,practice_full,2026-10-17T13:20:00+00:00,0.97,Alec Pierce; Ashton Dulin,6.0,0.5,0,0,0
+6,3257,Jacoby Brissett,QB,ARI,candidate,2026-10-18_185750_week06_2026,18.06,,9.1,True,,,,,0,0.0,0,0,0
+6,3271,Tyler Higbee,TE,LA,candidate,2026-10-17_033530_week06_2026,9.43,,4.2,True,expected_to_play,2026-10-16T21:07:22+00:00,0.95,Terrance Ferguson; Davis Allen,3.0,0.25,1,0,0
+6,4017,Deshaun Watson,QB,CLE,candidate,2026-10-17_033530_week06_2026,17.02,,11.1,True,,,,,0,0.0,0,0,0
+6,4983,DJ Moore,WR,BUF,roster,2026-10-18_185750_week06_2026,13.26,Questionable,0.0,False,ruled_out,2026-10-18T19:27:36+00:00,0.0,,0,0.0,0,0,0
+6,5870,Daniel Jones,QB,IND,candidate,2026-10-17_033530_week06_2026,18.7,,18.45,True,practice_full,2026-10-16T22:07:58+00:00,0.97,,0,0.0,0,0,0
+6,6797,Justin Herbert,QB,LAC,candidate,2026-10-18_185750_week06_2026,15.96,,10.8,True,,,,,0,0.0,0,0,0
+6,8110,Jake Ferguson,TE,DAL,roster,2026-10-18_213912_week06_2026,9.0,,3.3,True,practice_dnp,2026-10-16T19:01:12+00:00,0.6,,0,0.0,0,0,0
+6,8138,James Cook,RB,BUF,roster,2026-10-18_185750_week06_2026,16.94,,24.3,True,practice_dnp,2026-10-16T04:00:47+00:00,0.6,,0,0.0,0,0,0
+6,9484,Tucker Kraft,TE,GB,roster,2026-10-18_213912_week06_2026,13.21,,8.7,True,,,,Jayden Reed; Skyy Moore; Luke Musgrave,3.3,0.278,0,0,0
+6,96,Aaron Rodgers,QB,PIT,roster,2026-10-17_033530_week06_2026,22.43,,22.55,True,expected_to_play,2026-10-18T10:00:00+00:00,0.95,,0,0.0,0,0,0
+7,11559,Michael Penix Jr.,QB,ATL,candidate,2026-10-25_164703_week07_2026,19.85,,28.55,True,,,,,0,0.0,0,0,0
+7,11565,J.J. McCarthy,QB,NYG,candidate,2026-10-25_164703_week07_2026,15.8,,12.7,True,,,,,0,0.0,0,0,0
+7,11584,Bucky Irving,RB,TB,roster,2026-10-25_164703_week07_2026,16.43,,24.0,True,practice_full,2026-10-25T09:55:00+00:00,0.97,Kenny Gainwell,5.3,0.444,0,0,1
+7,11646,Jalen Coker,WR,CAR,roster,2026-10-25_164703_week07_2026,15.65,,1.9,True,expected_to_play,2026-10-25T12:00:03+00:00,0.95,Ja'Tavion Sanders,0.0,0.0,0,0,0
+7,12501,Matthew Golden,WR,GB,roster,2026-10-25_194648_week07_2026,15.6,,9.9,True,questionable,2026-10-24T20:43:02+00:00,0.8,Jayden Reed,0.0,0.0,1,0,0
+7,12522,Cam Ward,QB,TEN,candidate,2026-10-25_164703_week07_2026,16.86,,7.55,True,,,,,0,0.0,0,0,0
+7,12527,Ashton Jeanty,RB,LV,roster,2026-10-25_194648_week07_2026,16.1,,21.6,True,,,,,0,0.0,0,0,0
+7,12536,Jaylin Noel,WR,HOU,candidate,2026-10-25_164703_week07_2026,8.86,,1.7,True,,,,,0,0.0,0,0,0
+7,13346,Denzel Boston,WR,CLE,roster,2026-10-25_164703_week07_2026,10.89,,5.7,True,practice_limited,2026-10-25T14:23:43+00:00,0.85,,0,0.0,0,0,0
+7,1373,Geno Smith,QB,NYJ,candidate,2026-10-22_014529_week07_2026,21.06,,32.35,True,,,,,0,0.0,0,0,0
+7,1479,Keenan Allen,WR,IND,roster,2026-10-25_164703_week07_2026,9.31,,6.1,True,expected_to_play,2026-10-25T12:00:00+00:00,0.95,Alec Pierce; Tyler Warren,7.5,0.625,0,0,0
+7,2747,Jason Myers,K,SEA,roster,2026-10-25_215832_week07_2026,8.65,,8.0,True,,,,,0,0.0,0,0,0
+7,3163,Jared Goff,QB,DET,roster,2026-10-25_194648_week07_2026,26.36,,25.05,True,,,,,0,0.0,0,0,0
+7,3257,Jacoby Brissett,QB,ARI,candidate,2026-10-23_005219_week07_2026,17.97,,21.2,True,,,,,0,0.0,0,0,0
+7,4017,Deshaun Watson,QB,CLE,candidate,2026-10-25_164703_week07_2026,18.26,,21.3,True,,,,,0,0.0,0,0,0
+7,4892,Baker Mayfield,QB,TB,candidate,2026-10-25_164703_week07_2026,18.33,Questionable,9.3,True,expected_to_play,2026-10-25T16:17:17+00:00,0.95,,0,0.0,0,0,0
+7,4943,Sam Darnold,QB,SEA,candidate,2026-10-25_215832_week07_2026,18.93,,18.55,True,,,,,0,0.0,0,0,0
+7,5849,Kyler Murray,QB,MIN,candidate,2026-10-22_224728_week07_2026,19.75,,17.4,True,,,,,0,0.0,0,0,0
+7,5870,Daniel Jones,QB,IND,candidate,2026-10-25_164703_week07_2026,13.15,,4.7,True,,,,,0,0.0,0,0,0
+7,7083,Tyler Huntley,QB,BAL,candidate,2026-10-25_164703_week07_2026,17.05,,20.1,True,placed_on_ir,2026-10-24T19:40:11+00:00,0.0,,0,0.0,0,0,0
+7,8110,Jake Ferguson,TE,DAL,roster,2026-10-26_214702_week07_2026,7.91,,0.0,True,practice_dnp,2026-10-25T04:37:12+00:00,0.6,KaVontae Turpin,1.3,0.111,0,0,0
+7,8132,Tyler Allgeier,RB,ARI,candidate,2026-10-23_005219_week07_2026,11.44,,7.9,True,,,,Jeremiyah Love,14.0,1.0,1,0,0
+7,8161,Malik Willis,QB,MIA,candidate,2026-10-25_164703_week07_2026,17.95,,32.1,True,expected_to_play,2026-10-24T12:59:09+00:00,0.95,,0,0.0,0,0,0
+7,9230,Tanner McKee,QB,PHI,candidate,2026-10-26_214702_week07_2026,18.45,,14.65,True,,,,,0,0.0,0,0,0
+7,9484,Tucker Kraft,TE,GB,roster,2026-10-25_194648_week07_2026,11.78,,14.8,True,expected_to_play,2026-10-23T21:16:13+00:00,0.95,Jayden Reed,0.0,0.0,0,0,0
+7,9501,DeMario Douglas,WR,NE,candidate,2026-10-22_224728_week07_2026,8.58,,5.3,True,,,,Mack Hollins; Romeo Doubs,5.7,0.472,1,0,0
+7,96,Aaron Rodgers,QB,PIT,roster,2026-10-23_005219_week07_2026,23.44,,17.2,True,,,,,0,0.0,0,0,0
+8,10213,Tre Tucker,WR,LV,candidate,2026-10-28_002628_week08_2026,10.46,,0.0,True,,,,,0,0.0,0,0,0
+8,11559,Michael Penix Jr.,QB,ATL,candidate,2026-11-01_174720_week08_2026,18.44,,-0.65,True,,,,,0,0.0,0,0,0
+8,11584,Bucky Irving,RB,TB,roster,2026-11-01_174720_week08_2026,16.7,,21.0,True,expected_to_play,2026-10-29T21:00:27+00:00,0.95,,0,0.0,0,0,1
+8,11637,Keon Coleman,WR,BUF,candidate,2026-11-01_174720_week08_2026,8.27,,1.4,True,,,,,0,0.0,0,0,0
+8,11646,Jalen Coker,WR,CAR,roster,2026-10-29_224735_week08_2026,15.93,,9.6,True,practice_full,2026-10-29T19:00:00+00:00,0.97,Ja'Tavion Sanders,0.0,0.0,0,0,0
+8,11783,Ryan Flournoy,WR,DAL,candidate,2026-11-01_174720_week08_2026,9.09,,13.1,True,,,,Luke Schoonmaker,0.3,0.028,0,0,0
+8,12498,Mason Taylor,TE,NYJ,candidate,2026-11-01_174720_week08_2026,8.03,,4.9,True,,,,,0,0.0,0,0,0
+8,12501,Matthew Golden,WR,GB,roster,2026-10-29_224735_week08_2026,13.73,Questionable,20.9,True,activated,2026-10-30T00:04:37+00:00,0.95,Jayden Reed; Jonnu Smith,0.3,0.028,0,0,0
+8,12522,Cam Ward,QB,TEN,candidate,2026-11-01_174720_week08_2026,15.71,,33.3,True,,,,,0,0.0,0,0,0
+8,12527,Ashton Jeanty,RB,LV,roster,2026-11-01_174720_week08_2026,16.03,,10.3,True,,,,,0,0.0,0,0,0
+8,13346,Denzel Boston,WR,CLE,roster,2026-11-01_174720_week08_2026,10.5,,9.7,True,,,,,0,0.0,0,0,0
+8,1479,Keenan Allen,WR,IND,roster,2026-11-01_174720_week08_2026,9.28,,13.7,True,,,,Alec Pierce,0.0,0.0,0,0,0
+8,2747,Jason Myers,K,SEA,roster,2026-11-02_224703_week08_2026,8.6,,1.0,True,,,,,0,0.0,0,0,0
+8,3163,Jared Goff,QB,DET,roster,2026-11-01_174720_week08_2026,20.59,,12.8,True,,,,,0,0.0,0,0,0
+8,4017,Deshaun Watson,QB,CLE,candidate,2026-11-01_174720_week08_2026,17.49,,14.4,True,,,,,0,0.0,0,0,0
+8,4147,Samaje Perine,RB,CIN,candidate,2026-11-01_164707_week08_2026,9.11,,2.9,True,,,,,0,0.0,0,0,0
+8,4892,Baker Mayfield,QB,TB,candidate,2026-11-01_174720_week08_2026,18.55,,1.4,True,expected_to_play,2026-11-01T10:35:00+00:00,0.95,,0,0.0,0,0,0
+8,4943,Sam Darnold,QB,SEA,candidate,2026-11-02_224703_week08_2026,20.09,,23.4,True,,,,,0,0.0,0,0,0
+8,5870,Daniel Jones,QB,IND,candidate,2026-11-01_174720_week08_2026,14.0,,9.9,True,,,,,0,0.0,0,0,0
+8,6797,Justin Herbert,QB,LAC,candidate,2026-11-01_205019_week08_2026,16.86,,10.35,True,practice_full,2026-11-01T14:01:34-05:00,0.97,,0,0.0,0,0,0
+8,8110,Jake Ferguson,TE,DAL,roster,2026-11-01_174720_week08_2026,9.12,,0.0,True,questionable,2026-11-01T16:32:41+00:00,0.8,Luke Schoonmaker,0.3,0.028,0,0,0
+8,8138,James Cook III,RB,BUF,roster,2026-11-01_174720_week08_2026,17.71,,18.1,True,,,,,0,0.0,0,0,0
+8,8161,Malik Willis,QB,MIA,candidate,2026-11-01_205019_week08_2026,16.07,,20.75,True,practice_full,2026-10-29T21:03:35+00:00,0.97,,0,0.0,0,0,0
+8,9230,Tanner McKee,QB,PHI,candidate,2026-11-01_225700_week08_2026,17.36,,9.1,True,,,,,0,0.0,0,0,0
+8,9480,Brenton Strange,TE,JAX,candidate,2026-10-30_020715_week08_2026,10.86,,7.5,True,practice_full,2026-10-29T20:19:49+00:00,0.97,,0,0.0,0,0,0
+8,9484,Tucker Kraft,TE,GB,roster,2026-10-29_224735_week08_2026,10.74,,17.3,True,,,,Jayden Reed; Jonnu Smith,0.3,0.028,0,0,0
+8,96,Aaron Rodgers,QB,PIT,roster,2026-11-01_174720_week08_2026,21.28,,6.6,True,,,,,0,0.0,0,0,0
+9,11559,Michael Penix Jr.,QB,ATL,candidate,2026-11-06_024649_week09_2026,21.29,,17.1,True,,,,,0,0.0,0,0,0
+9,11565,J.J. McCarthy,QB,NYG,candidate,2026-11-08_174649_week09_2026,18.24,,8.55,True,,,,,0,0.0,0,0,0
+9,11584,Bucky Irving,RB,TB,roster,2026-11-08_225937_week09_2026,17.62,,28.5,True,,,,,0,0.0,0,0,0
+9,11646,Jalen Coker,WR,CAR,roster,2026-11-08_174649_week09_2026,13.83,,6.6,True,practice_full,2026-11-06T15:31:09+00:00,0.97,,0,0.0,0,0,0
+9,11783,Ryan Flournoy,WR,DAL,candidate,2026-11-08_164727_week09_2026,8.68,,7.3,True,expected_to_play,2026-11-03T21:51:33+00:00,0.95,George Pickens,7.0,0.583,0,0,0
+9,12501,Matthew Golden,WR,GB,roster,2026-11-08_204656_week09_2026,14.89,,32.4,True,practice_limited,2026-11-07T22:02:12+00:00,0.85,,0,0.0,0,0,0
+9,12524,Shedeur Sanders,QB,CLE,candidate,2026-11-08_174649_week09_2026,16.65,,29.65,True,,,,,0,0.0,0,0,0
+9,12527,Ashton Jeanty,RB,LV,roster,2026-11-08_204656_week09_2026,12.15,,7.0,True,,,,,0,0.0,0,-1,0
+9,13296,Caleb Douglas,WR,MIA,candidate,2026-11-08_174649_week09_2026,8.68,,13.0,True,,,,,0,0.0,0,0,0
+9,13346,Denzel Boston,WR,CLE,roster,2026-11-08_174649_week09_2026,10.72,,15.8,True,practice_full,2026-11-08T15:22:39+00:00,0.97,,0,0.0,0,0,1
+9,1479,Keenan Allen,WR,IND,roster,2026-11-08_174649_week09_2026,11.42,,6.6,True,practice_full,2026-11-06T23:54:30+00:00,0.97,,0,0.0,0,0,0
+9,2020,Cairo Santos,K,CHI,candidate,2026-11-08_225937_week09_2026,8.05,,9.0,True,,,,,0,0.0,0,0,0
+9,2747,Jason Myers,K,SEA,roster,2026-11-08_204656_week09_2026,8.75,,6.0,True,,,,,0,0.0,0,0,0
+9,3161,Carson Wentz,QB,MIN,candidate,2026-11-09_224701_week09_2026,19.25,,-1.95,True,,,,,0,0.0,0,0,0
+9,3163,Jared Goff,QB,DET,roster,2026-11-08_174649_week09_2026,26.42,,7.0,True,,,,,0,0.0,0,0,0
+9,4892,Baker Mayfield,QB,TB,candidate,2026-11-08_225937_week09_2026,19.5,,10.15,True,expected_to_play,2026-11-08T18:40:00+00:00,0.95,,0,0.0,0,0,0
+9,4993,Mike Gesicki,TE,CIN,candidate,2026-11-06_024649_week09_2026,10.16,,3.1,True,,,,Erick All Jr.,1.5,0.125,1,0,0
+9,5854,Drew Lock,QB,SEA,candidate,2026-11-08_204656_week09_2026,22.27,,16.35,True,practice_limited,2026-11-08T03:05:08+00:00,0.85,,0,0.0,0,0,0
+9,5870,Daniel Jones,QB,IND,candidate,2026-11-08_174649_week09_2026,19.16,,14.1,True,,,,,0,0.0,0,0,0
+9,6797,Justin Herbert,QB,LAC,candidate,2026-11-08_204656_week09_2026,16.68,,14.35,True,,,,,0,0.0,0,0,0
+9,8110,Jake Ferguson,TE,DAL,roster,2026-11-08_174649_week09_2026,8.3,Questionable,10.1,True,activated,2026-11-08T12:06:15-05:00,0.95,George Pickens,7.0,0.583,0,0,0
+9,8138,James Cook III,RB,BUF,roster,2026-11-09_224701_week09_2026,15.23,,16.7,True,questionable,2026-11-05T18:00:15+00:00,0.8,,0,0.0,0,0,0
+9,8155,Breece Hall,RB,NYJ,roster,2026-11-08_174649_week09_2026,10.34,,11.7,True,expected_to_play,2026-11-08T17:59:50+00:00,0.95,,0,0.0,0,0,0
+9,8161,Malik Willis,QB,MIA,roster,2026-11-08_174649_week09_2026,21.95,,5.1,True,practice_full,2026-11-07T21:11:32+00:00,0.97,,0,0.0,0,0,0
+9,8172,Greg Dulcich,TE,MIA,candidate,2026-11-08_174649_week09_2026,8.22,,3.4,True,,,,,0,0.0,0,0,0
+9,9484,Tucker Kraft,TE,GB,roster,2026-11-08_204656_week09_2026,11.28,,1.9,True,,,,,0,0.0,0,0,0
+9,9501,DeMario Douglas,WR,NE,candidate,2026-11-08_204656_week09_2026,8.76,,15.2,True,,,,Romeo Doubs; A.J. Brown,8.3,0.694,1,0,0
+10,10219,Chris Rodriguez Jr.,RB,JAX,candidate,2026-11-15_174642_week10_2026,7.77,,0.5,True,practice_limited,2026-11-14T19:34:09+00:00,0.85,,0,0.0,0,0,0
+10,11565,J.J. McCarthy,QB,NYG,candidate,2026-11-12_234643_week10_2026,20.77,,22.05,True,expected_to_play,2026-11-13T00:27:18.012000+00:00,0.95,,0,0.0,0,0,0
+10,11579,Audric Estime,RB,NO,candidate,2026-11-15_174642_week10_2026,7.84,,2.1,True,,,,,0,0.0,1,0,0
+10,11646,Jalen Coker,WR,CAR,roster,2026-11-15_174642_week10_2026,13.19,,0.3,True,,,,,0,0.0,0,0,0
+10,12501,Matthew Golden,WR,GB,roster,2026-11-15_174642_week10_2026,15.39,,12.0,True,,,,,0,0.0,0,0,0
+10,12522,Cam Ward,QB,TEN,candidate,2026-11-15_174642_week10_2026,15.22,,25.45,True,,,,,0,0.0,0,0,0
+10,12527,Ashton Jeanty,RB,LV,roster,2026-11-15_204702_week10_2026,12.0,,10.4,True,,,,,0,0.0,0,-1,1
+10,12634,Jordan Watkins,WR,SF,candidate,2026-11-13_025117_week10_2026,6.66,,6.9,True,practice_limited,2026-11-10T01:43:58+00:00,0.85,Christian Kirk; Mike Evans; Ricky Pearsall; De'Zhaun Stribling,0.0,0.0,0,0,0
+10,13346,Denzel Boston,WR,CLE,roster,2026-11-15_174642_week10_2026,10.71,Questionable,2.6,True,expected_to_play,2026-11-15T17:02:06+00:00,0.95,,0,0.0,0,0,1
+10,1479,Keenan Allen,WR,SF,roster,2026-11-15_211811_week10_2026,6.44,,11.1,True,expected_to_play,2026-11-15T20:11:18+00:00,0.95,Christian Kirk; Mike Evans; Ricky Pearsall; De'Zhaun Stribling,0.0,0.0,1,-1,0
+10,2505,Darren Waller,TE,CAR,candidate,2026-11-15_174642_week10_2026,8.91,,4.4,True,,,,,0,0.0,0,0,0
+10,2747,Jason Myers,K,SEA,roster,2026-11-15_204702_week10_2026,8.67,,2.0,True,,,,,0,0.0,0,0,0
+10,3163,Jared Goff,QB,DET,roster,2026-11-13_025117_week10_2026,24.27,,29.45,True,practice_limited,2026-11-14T21:30:00+00:00,0.85,,0,0.0,0,0,0
+10,3257,Jacoby Brissett,QB,BAL,candidate,2026-11-16_224709_week10_2026,16.91,,15.2,True,expected_to_play,2026-11-13T00:47:12+00:00,0.95,,0,0.0,0,0,0
+10,4017,Deshaun Watson,QB,CLE,candidate,2026-11-15_174642_week10_2026,19.21,,24.5,True,expected_to_play,2026-11-15T15:58:16+00:00,0.95,,0,0.0,0,0,0
+10,4993,Mike Gesicki,TE,CIN,candidate,2026-11-15_232717_week10_2026,9.8,,1.9,True,,,,,0,0.0,0,0,0
+10,5854,Drew Lock,QB,SEA,candidate,2026-11-15_204702_week10_2026,20.87,,22.0,True,expected_to_play,2026-11-14T14:19:45+00:00,0.95,,0,0.0,0,0,0
+10,5870,Daniel Jones,QB,IND,candidate,2026-11-15_174642_week10_2026,16.52,,8.3,True,unlikely,2026-11-10T18:21:51+00:00,0.15,,0,0.0,0,0,0
+10,6797,Justin Herbert,QB,LAC,candidate,2026-11-16_224709_week10_2026,17.82,,17.55,True,expected_to_play,2026-11-16T18:01:00+00:00,0.95,,0,0.0,0,0,0
+10,8138,James Cook III,RB,BUF,roster,2026-11-15_174642_week10_2026,17.71,,21.7,True,questionable,2026-11-10T22:54:58+00:00,0.8,,0,0.0,0,0,0
+10,8155,Breece Hall,RB,NYJ,roster,2026-11-15_174642_week10_2026,12.01,,14.8,True,activated,2026-11-11T20:22:50.248000+00:00,0.95,,0,0.0,0,0,0
+10,9484,Tucker Kraft,TE,GB,roster,2026-11-15_174642_week10_2026,10.77,,2.9,True,,,,,0,0.0,0,0,0
+10,9501,DeMario Douglas,WR,NE,candidate,2026-11-13_025117_week10_2026,8.57,,1.4,True,,,,Romeo Doubs,0.0,0.0,1,0,0
+10,96,Aaron Rodgers,QB,PIT,candidate,2026-11-13_025117_week10_2026,23.53,,21.05,True,,,,,0,0.0,0,0,0
+11,10218,Xavier Hutchinson,WR,HOU,candidate,2026-11-19_234649_week11_2026,7.6,,3.3,True,,,,Brevin Jordan,0.0,0.0,0,0,0
+11,11557,Joe Milton,QB,PHI,candidate,2026-11-22_174633_week11_2026,14.95,,7.75,True,,,,,0,0.0,0,0,0
+11,11565,J.J. McCarthy,QB,NYG,candidate,2026-11-22_211725_week11_2026,17.41,,17.95,True,,,,,0,0.0,0,0,0
+11,11584,Bucky Irving,RB,TB,roster,2026-11-22_174633_week11_2026,18.39,,19.0,True,practice_full,2026-11-20T21:45:19+00:00,0.97,Kenny Gainwell,17.0,1.0,0,0,1
+11,11646,Jalen Coker,WR,CAR,roster,2026-11-22_174633_week11_2026,12.92,,8.7,True,,,,,0,0.0,0,0,0
+11,12522,Cam Ward,QB,TEN,candidate,2026-11-22_174633_week11_2026,21.62,,28.7,True,,,,,0,0.0,0,0,0
+11,12527,Ashton Jeanty,RB,LV,roster,2026-11-22_211725_week11_2026,12.66,,27.9,True,,,,,0,0.0,1,0,0
+11,12540,Chimere Dike,WR,TEN,candidate,2026-11-19_234649_week11_2026,9.88,,13.3,True,practice_dnp,2026-11-17T05:37:05+00:00,0.6,Wan'Dale Robinson,5.5,0.458,1,0,0
+11,13269,Fernando Mendoza,QB,LV,candidate,2026-11-22_211725_week11_2026,15.0,,31.55,True,,,,,0,0.0,0,0,0
+11,1479,Keenan Allen,WR,SF,roster,2026-11-23_002434_week11_2026,5.62,,6.8,True,,,,,0,0.0,1,0,0
+11,2020,Cairo Santos,K,CHI,candidate,2026-11-22_174633_week11_2026,8.06,,7.0,True,,,,,0,0.0,0,0,0
+11,3163,Jared Goff,QB,DET,roster,2026-11-22_174633_week11_2026,22.37,,27.15,True,,,,,0,0.0,0,0,0
+11,3257,Jacoby Brissett,QB,BAL,candidate,2026-11-22_174633_week11_2026,15.29,,18.5,True,,,,,0,0.0,0,0,0
+11,4892,Baker Mayfield,QB,TB,candidate,2026-11-22_174633_week11_2026,19.64,Questionable,24.95,True,expected_to_play,2026-11-22T17:45:09+00:00,0.95,,0,0.0,0,0,0
+11,4993,Mike Gesicki,TE,CIN,candidate,2026-11-23_224632_week11_2026,9.18,,12.7,True,,,,,0,0.0,0,0,0
+11,5119,Jason Sanders,K,NYJ,candidate,2026-11-22_204718_week11_2026,7.28,,11.0,True,,,,,0,0.0,0,0,0
+11,5870,Daniel Jones,QB,IND,candidate,2026-11-19_234649_week11_2026,12.74,,5.5,True,,,,,0,0.0,0,0,0
+11,6528,Joey Slye,K,TEN,candidate,2026-11-22_174633_week11_2026,7.92,,13.0,True,,,,,0,0.0,0,0,0
+11,6650,Chase McLaughlin,K,TB,roster,2026-11-22_174633_week11_2026,8.58,,3.0,True,,,,,0,0.0,0,0,0
+11,6797,Justin Herbert,QB,LAC,candidate,2026-11-22_204718_week11_2026,21.7,,27.75,True,practice_full,2026-11-21T07:08:16+00:00,0.97,,0,0.0,0,0,0
+11,8138,James Cook III,RB,BUF,roster,2026-11-22_174633_week11_2026,19.38,,17.2,True,,,,,0,0.0,0,0,0
+11,8155,Breece Hall,RB,NYJ,roster,2026-11-22_204718_week11_2026,13.86,,19.0,True,,,,,0,0.0,0,1,0
+11,8210,Chig Okonkwo,TE,WAS,candidate,2026-11-20_034119_week11_2026,10.3,,10.6,True,expected_to_play,2026-11-19T12:36:20-06:00,0.95,Terry McLaurin,0.0,0.0,1,0,0
+11,9482,Michael Mayer,TE,LV,roster,2026-11-22_211725_week11_2026,11.05,,1.4,True,,,,Dont'e Thornton Jr.; Malik Benson,0.0,0.0,1,0,0
+12,11292,Tommy DeVito,QB,NE,candidate,2026-11-29_204649_week12_2026,18.26,,20.6,True,,,,,0,0.0,0,0,0
+12,11584,Bucky Irving,RB,TB,roster,2026-11-30_224633_week12_2026,20.84,,29.7,True,,,,Kenny Gainwell,8.5,0.708,1,0,0
+12,11646,Jalen Coker,WR,CAR,roster,2026-11-30_013032_week12_2026,11.19,,28.2,True,expected_to_play,2026-11-29T15:20:05-05:00,0.95,Xavier Legette,0.0,0.0,1,0,0
+12,11834,Devaughn Vele,WR,NO,roster,2026-11-29_174714_week12_2026,5.77,,11.7,True,,,,Juwan Johnson; Jordyn Tyson,9.0,0.75,0,0,0
+12,12469,Dylan Sampson,RB,CLE,candidate,2026-11-29_225439_week12_2026,9.13,,6.1,True,,,,,0,0.0,0,0,1
+12,12494,Kyle McCord,QB,MIA,candidate,2026-11-29_174714_week12_2026,16.69,,14.0,True,,,,,0,0.0,0,0,0
+12,12522,Cam Ward,QB,TEN,candidate,2026-11-29_174714_week12_2026,16.11,,28.95,True,,,,,0,0.0,0,0,0
+12,12527,Ashton Jeanty,RB,LV,roster,2026-11-29_225439_week12_2026,13.4,,13.8,True,,,,,0,0.0,0,0,0
+12,12773,DJ Uiagalelei,QB,LAC,candidate,2026-11-29_204649_week12_2026,16.02,,5.5,True,,,,,0,0.0,0,0,0
+12,13269,Fernando Mendoza,QB,LV,candidate,2026-11-29_225439_week12_2026,15.5,,15.7,True,,,,,0,0.0,0,0,0
+12,13833,Dominic Zvada,K,NYG,candidate,2026-11-27_042815_week12_2026,8.81,,10.0,True,,,,,0,0.0,0,0,0
+12,13968,Drew Stevens,K,WAS,roster,2026-11-29_204649_week12_2026,8.72,,12.0,True,,,,,0,0.0,0,0,0
+12,1479,Keenan Allen,WR,SF,roster,2026-11-27_042815_week12_2026,6.37,,3.3,True,practice_limited,2026-11-26T14:24:53+00:00,0.85,Jordan Watkins; Christian Kirk; Ricky Pearsall; De'Zhaun Stribling,2.7,0.222,0,0,1
+12,2505,Darren Waller,TE,CAR,roster,2026-11-30_013032_week12_2026,8.32,,2.4,True,expected_to_play,2026-11-30T18:09:05+00:00,0.95,Xavier Legette,0.0,0.0,0,0,0
+12,260,Josh Johnson,QB,ARI,candidate,2026-11-29_204649_week12_2026,17.87,,1.5,True,,,,,0,0.0,0,0,0
+12,3257,Jacoby Brissett,QB,BAL,candidate,2026-11-29_174714_week12_2026,16.5,,18.95,True,,,,,0,0.0,0,0,0
+12,4892,Baker Mayfield,QB,TB,candidate,2026-11-30_224633_week12_2026,19.06,,20.15,True,practice_full,2026-11-28T15:55:45+00:00,0.97,,0,0.0,0,0,0
+12,4943,Sam Darnold,QB,SEA,candidate,2026-11-29_204649_week12_2026,19.47,,21.15,True,expected_to_play,2026-11-29T18:56:41+00:00,0.95,,0,0.0,0,0,0
+12,6650,Chase McLaughlin,K,TB,roster,2026-11-27_042815_week12_2026,8.85,,0.0,True,,,,,0,0.0,0,0,0
+12,6797,Justin Herbert,QB,LAC,candidate,2026-11-27_042815_week12_2026,15.75,Questionable,0.0,False,ruled_out,2026-11-29T20:03:55+00:00,0.0,,0,0.0,0,0,0
+12,8138,James Cook III,RB,BUF,roster,2026-11-26_234714_week12_2026,17.32,,19.5,True,,,,,0,0.0,0,0,0
+12,8155,Breece Hall,RB,NYJ,roster,2026-11-29_174714_week12_2026,12.55,,2.3,True,expected_to_play,2026-11-28T20:54:00+00:00,0.95,,0,0.0,0,0,0
+12,9229,Anthony Richardson Sr.,QB,IND,candidate,2026-11-29_174714_week12_2026,16.86,,19.4,True,,,,,0,0.0,0,0,0
+12,9482,Michael Mayer,TE,LV,roster,2026-11-27_042815_week12_2026,6.46,,18.3,True,practice_full,2026-11-26T03:51:09+00:00,0.97,Dont'e Thornton Jr.,0.0,0.0,1,1,0
