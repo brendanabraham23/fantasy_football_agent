@@ -1,21 +1,21 @@
 # Brendobendo - Week 15, 2026
-_Refounders Football League   - generated Thu Dec 17 11:47 PM_
+_Refounders Football League   - generated Fri Dec 18 01:40 AM_
 
 ## Recommended lineup
 
 | Slot | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | QB | Jared Goff | QB | DET | @ MIN | 19.0 | 24.5 | F (1/32) | 20.0 | Indoors | -0.03 (15) | - | **16.5** |
-| RB | James Cook III | RB | BUF | vs CHI | 19.5 | 20.2 | C (18/32) | 29.8 | 31F, wind 12mph | +0.20 (15) | - | **22.3** |
-| RB | Ashton Jeanty | RB | LV | vs DEN | 12.7 | 13.2 | B (20/32) | 19.2 | Indoors | -0.01 (15) | - | **13.0** |
-| WR | Matthew Golden | WR | GB | vs MIA | 18.0 | 18.6 | D (7/32) | 28.0 | 40F, wind 9mph | +0.06 (15) | - | **18.2** |
+| RB | James Cook III | RB | BUF | vs CHI | 19.6 | 20.2 | C (18/32) | 29.8 | 30F, wind 12mph, snow | +0.20 (15) | - | **22.8** |
+| RB | Ashton Jeanty | RB | LV | vs DEN | 13.2 | 13.2 | B (20/32) | 19.2 | Indoors | -0.01 (15) | - | **13.3** |
+| WR | Matthew Golden | WR | GB | vs MIA | 18.0 | 18.6 | D (7/32) | 28.0 | 40F, wind 13mph | +0.06 (15) | - | **18.2** |
 | WR | Jalen Coker | WR | CAR | vs CIN | 14.2 | 15.7 | D (9/32) | 26.0 | 52F, wind 6mph | +0.01 (15) | - | **14.6** |
-| TE | Cade Otton | TE | TB | vs NO | 8.9 | 14.1 | A (26/32) | 24.5 | 64F, wind 7mph | +0.26 (15) | - | **11.5** |
+| TE | Cade Otton | TE | TB | vs NO | 8.9 | 14.1 | A (26/32) | 24.5 | 64F, wind 8mph | +0.26 (15) | - | **11.5** |
 | FLEX | Breece Hall | RB | NYJ | @ ARI | 12.6 | 5.5 | B (23/32) | 24.5 | 71F, wind 4mph | -0.07 (15) | - | **13.0** |
-| K | Drew Stevens | K | WAS | vs ATL | 8.6 | 10.3 | D (10/32) | 23.5 | 46F, wind 7mph | +0.03 (15) | - | **8.9** |
+| K | Drew Stevens | K | WAS | vs ATL | 8.6 | 10.3 | D (10/32) | 23.5 | 48F, wind 8mph | +0.03 (15) | - | **8.9** |
 | DEF | Denver Broncos | DEF | DEN | @ LV | 8.5 | 5.3 | - (-) | 26.2 | Indoors | +0.00 (0) | - | **8.1** |
 
-Projected lineup total (adjusted): **126.1**
+Projected lineup total (adjusted): **126.9**
 
 ### Changes vs. your current Sleeper lineup
 
@@ -34,44 +34,44 @@ Projected lineup total (adjusted): **126.1**
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Jared Goff | QB | DET | @ MIN | 19.0 | 24.5 | F (1/32) | 20.0 | Indoors | -0.03 (15) | - | **16.5** |
-| 2 | Joe Milton | QB | PHI | vs SEA | 11.2 | 19.4 | F (2/32) | 13.5 | 39F, wind 6mph | -0.07 (15) | - | **10.8** |
+| 2 | Joe Milton | QB | PHI | vs SEA | 11.2 | 19.4 | F (2/32) | 13.5 | 40F, wind 6mph | -0.07 (15) | - | **10.8** |
 
 ### RB
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | James Cook III | RB | BUF | vs CHI | 19.5 | 20.2 | C (18/32) | 29.8 | 31F, wind 12mph | +0.20 (15) | - | **22.3** |
-| 2 | Ashton Jeanty | RB | LV | vs DEN | 12.7 | 13.2 | B (20/32) | 19.2 | Indoors | -0.01 (15) | - | **13.0** |
+| 1 | James Cook III | RB | BUF | vs CHI | 19.6 | 20.2 | C (18/32) | 29.8 | 30F, wind 12mph, snow | +0.20 (15) | - | **22.8** |
+| 2 | Ashton Jeanty | RB | LV | vs DEN | 13.2 | 13.2 | B (20/32) | 19.2 | Indoors | -0.01 (15) | - | **13.3** |
 | 3 | Breece Hall | RB | NYJ | @ ARI | 12.6 | 5.5 | B (23/32) | 24.5 | 71F, wind 4mph | -0.07 (15) | - | **13.0** |
-| 4 | Bucky Irving | RB | TB | vs NO | 0.0 | 20.1 | A (30/32) | 24.5 | 64F, wind 7mph | -0.46 (15) | Questionable | **5.4** |
-| 5 | Raheim Sanders | RB | CLE | @ NYG | 4.3 | 8.0 | D (12/32) | 19.2 | 46F, wind 10mph | +0.12 (15) | - | **4.7** |
+| 4 | Bucky Irving | RB | TB | vs NO | 0.0 | 20.1 | A (30/32) | 24.5 | 64F, wind 8mph | -0.46 (15) | Questionable | **5.4** |
+| 5 | Raheim Sanders | RB | CLE | @ NYG | 4.3 | 8.0 | D (12/32) | 19.2 | 45F, wind 10mph | +0.12 (15) | - | **4.7** |
 
 ### WR
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Matthew Golden | WR | GB | vs MIA | 18.0 | 18.6 | D (7/32) | 28.0 | 40F, wind 9mph | +0.06 (15) | - | **18.2** |
+| 1 | Matthew Golden | WR | GB | vs MIA | 18.0 | 18.6 | D (7/32) | 28.0 | 40F, wind 13mph | +0.06 (15) | - | **18.2** |
 | 2 | Jalen Coker | WR | CAR | vs CIN | 14.2 | 15.7 | D (9/32) | 26.0 | 52F, wind 6mph | +0.01 (15) | - | **14.6** |
-| 3 | Devaughn Vele | WR | NO | @ TB | 8.8 | 9.9 | C (15/32) | 18.0 | 64F, wind 7mph | -0.01 (15) | - | **8.2** |
+| 3 | Devaughn Vele | WR | NO | @ TB | 8.8 | 9.9 | C (15/32) | 18.0 | 64F, wind 8mph | -0.01 (15) | - | **8.2** |
 
 ### TE
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Cade Otton | TE | TB | vs NO | 8.9 | 14.1 | A (26/32) | 24.5 | 64F, wind 7mph | +0.26 (15) | - | **11.5** |
+| 1 | Cade Otton | TE | TB | vs NO | 8.9 | 14.1 | A (26/32) | 24.5 | 64F, wind 8mph | +0.26 (15) | - | **11.5** |
 
 ### K
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Drew Stevens | K | WAS | vs ATL | 8.6 | 10.3 | D (10/32) | 23.5 | 46F, wind 7mph | +0.03 (15) | - | **8.9** |
+| 1 | Drew Stevens | K | WAS | vs ATL | 8.6 | 10.3 | D (10/32) | 23.5 | 48F, wind 8mph | +0.03 (15) | - | **8.9** |
 
 ### DEF
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Denver Broncos | DEF | DEN | @ LV | 8.5 | 5.3 | - (-) | 26.2 | Indoors | +0.00 (0) | - | **8.1** |
-| 2 | Buffalo Bills | DEF | BUF | vs CHI | 5.9 | 2.3 | - (-) | 29.8 | 31F, wind 12mph | +0.00 (0) | - | **4.4** |
+| 2 | Buffalo Bills | DEF | BUF | vs CHI | 5.9 | 2.3 | - (-) | 29.8 | 30F, wind 12mph, snow | +0.00 (0) | - | **4.6** |
 
 _On IR/taxi: Malik Willis (IR)_
 
@@ -79,16 +79,16 @@ _On IR/taxi: Malik Willis (IR)_
 
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sam Darnold | QB | SEA | @ PHI | 27.1 | 23.5 | +10.6 | +17.0 | 64026 | Raheim Sanders | $2 of $15 |
+| Sam Darnold | QB | SEA | @ PHI | 27.1 | 23.5 | +10.6 | +17.0 | 64305 | Raheim Sanders | $2 of $15 |
 | Anthony Richardson Sr. | QB | IND | @ TEN | 25.9 | 27.0 | +9.4 | +16.9 | - | Raheim Sanders | $1 of $15 |
-| Shedeur Sanders | QB | CLE | @ NYG | 18.2 | 16.0 | +1.7 | +10.9 | 179304 | Raheim Sanders | $1 of $15 |
-| Spencer Rattler | QB | NO | @ TB | 14.5 | 18.8 | +0.0 | +11.8 | 108072 | Raheim Sanders | $1 of $15 |
-| Justin Herbert | QB | LAC | vs SF | 19.0 | 24.1 | +2.5 | +15.3 | - | Raheim Sanders | $1 of $15 |
-| Ted Hurst III | WR | TB | vs NO | 9.9 | 12.9 | +0.0 | +4.7 | 830898 | Raheim Sanders | $1 of $15 |
+| Shedeur Sanders | QB | CLE | @ NYG | 18.1 | 16.0 | +1.7 | +10.9 | 180640 | Raheim Sanders | $1 of $15 |
+| Spencer Rattler | QB | NO | @ TB | 14.5 | 18.8 | +0.0 | +11.8 | 106792 | Raheim Sanders | $1 of $15 |
+| Justin Herbert | QB | LAC | vs SF | 18.8 | 24.1 | +2.4 | +15.2 | - | Raheim Sanders | $1 of $15 |
+| Ted Hurst III | WR | TB | vs NO | 9.9 | 12.9 | +0.0 | +4.7 | 808692 | Raheim Sanders | $1 of $15 |
 | Kedon Slovis | QB | ARI | vs NYJ | 18.7 | 20.1 | +2.3 | +13.4 | - | Raheim Sanders | $1 of $15 |
-| Tommy Tremble | TE | CAR | vs CIN | 11.4 | 11.7 | +0.0 | +5.0 | 522660 | Raheim Sanders | $1 of $15 |
+| Tommy Tremble | TE | CAR | vs CIN | 11.4 | 11.7 | +0.0 | +5.0 | 554532 | Raheim Sanders | $1 of $15 |
 | Spencer Shrader | K | IND | @ TEN | 12.3 | 10.5 | +3.4 | +10.3 | - | - | $1 of $15 |
-| Mason Rudolph | QB | PIT | vs BAL | 19.2 | 13.9 | +2.8 | +11.1 | - | Raheim Sanders | $1 of $15 |
+| New York Jets | DEF | NYJ | @ ARI | 9.0 | 9.0 | +0.9 | +4.4 | 150002 | Buffalo Bills | $1 of $15 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
