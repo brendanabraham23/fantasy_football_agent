@@ -1,5 +1,5 @@
 # Brendobendo - Week 15, 2026
-_Refounders Football League   - generated Sun Dec 20 08:47 PM_
+_Refounders Football League   - generated Sun Dec 20 10:38 PM_
 
 ## Recommended lineup
 
@@ -15,12 +15,12 @@ _Refounders Football League   - generated Sun Dec 20 08:47 PM_
 | K | Drew Stevens | K | WAS | vs ATL | 8.7 | 10.3 | D (10/32) | 24.5 | 46F, wind 8mph | +0.02 (15) | - | **9.2** |
 | DEF | Denver Broncos | DEF | DEN | @ LV | 8.4 | 5.3 | - (-) | 25.5 | Indoors | +0.00 (0) | - | **8.1** |
 
-Projected lineup total (adjusted): **127.1**
+Projected lineup total (adjusted): **127.2**
 
 ### Changes vs. your current Sleeper lineup
 
-- START **Breece Hall** (RB, 12.4 adj)
 - START **Cade Otton** (TE, 11.3 adj)
+- START **Breece Hall** (RB, 12.4 adj)
 - BENCH Bucky Irving (RB, 0.0 adj, Out (Ankle))
 
 ## Injury and bye alerts
@@ -81,14 +81,14 @@ _On IR/taxi: Malik Willis (Questionable)_
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sam Darnold | QB | SEA | @ PHI | 26.7 | 23.5 | +10.0 | +13.3 | - | Raheim Sanders | $1 of $15 |
 | Anthony Richardson Sr. | QB | IND | @ TEN | 25.5 | 27.0 | +8.8 | +14.3 | - | Raheim Sanders | $1 of $15 |
-| Spencer Shrader | K | IND | @ TEN | 11.6 | 10.5 | +2.5 | +10.2 | 24964 | - | $1 of $15 |
-| Brandon McManus | K | LA | vs DAL | 10.4 | 11.0 | +1.2 | +9.3 | 123672 | - | $1 of $15 |
-| Shedeur Sanders | QB | CLE | @ NYG | 18.4 | 16.0 | +1.7 | +8.2 | 101944 | Raheim Sanders | $1 of $15 |
-| Kedon Slovis | QB | ARI | vs NYJ | 18.7 | 20.1 | +2.0 | +10.2 | 26370 | Raheim Sanders | $1 of $15 |
+| Spencer Shrader | K | IND | @ TEN | 11.6 | 10.5 | +2.5 | +10.2 | 24088 | - | $1 of $15 |
+| Brandon McManus | K | LA | vs DAL | 10.4 | 11.0 | +1.3 | +9.3 | 124688 | - | $1 of $15 |
+| Shedeur Sanders | QB | CLE | @ NYG | 18.4 | 16.0 | +1.7 | +8.2 | 96056 | Raheim Sanders | $1 of $15 |
+| Kedon Slovis | QB | ARI | vs NYJ | 18.7 | 20.1 | +2.0 | +10.2 | 25184 | Raheim Sanders | $1 of $15 |
 | Justin Herbert | QB | LAC | vs SF | 18.8 | 24.1 | +2.1 | +12.1 | - | Raheim Sanders | $1 of $15 |
-| Spencer Rattler | QB | NO | @ TB | 14.4 | 18.8 | +0.0 | +8.7 | 42904 | Raheim Sanders | $1 of $15 |
-| Wil Lutz | K | DEN | @ LV | 8.3 | 9.0 | +0.0 | +8.7 | 30360 | - | $1 of $15 |
-| Justin Tucker | K | KC | vs NE | 7.1 | 6.0 | +0.0 | +7.2 | 29334 | - | $1 of $15 |
+| Spencer Rattler | QB | NO | @ TB | 14.4 | 18.8 | +0.0 | +8.7 | 41800 | Raheim Sanders | $1 of $15 |
+| Wil Lutz | K | DEN | @ LV | 8.3 | 9.0 | +0.0 | +8.7 | 30815 | - | $1 of $15 |
+| Justin Tucker | K | KC | vs NE | 7.1 | 6.0 | +0.0 | +7.2 | 29958 | - | $1 of $15 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
