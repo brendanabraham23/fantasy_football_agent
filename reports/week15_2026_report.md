@@ -1,5 +1,5 @@
 # Brendobendo - Week 15, 2026
-_Refounders Football League   - generated Sun Dec 20 04:48 PM_
+_Refounders Football League   - generated Sun Dec 20 05:47 PM_
 
 ## Recommended lineup
 
@@ -8,11 +8,11 @@ _Refounders Football League   - generated Sun Dec 20 04:48 PM_
 | QB | Jared Goff | QB | DET | @ MIN | 19.4 | 24.5 | F (1/32) | 20.5 | Indoors | -0.02 (15) | - | **16.7** |
 | RB | James Cook III | RB | BUF | vs CHI | 19.4 | 20.2 | C (18/32) | 29.8 | - | -0.05 (15) | - | **21.7** |
 | RB | Ashton Jeanty | RB | LV | vs DEN | 13.6 | 13.2 | B (20/32) | 19.5 | Indoors | +0.03 (15) | - | **13.7** |
-| WR | Matthew Golden | WR | GB | vs MIA | 19.0 | 18.6 | D (7/32) | 28.5 | 40F, wind 10mph | +0.11 (15) | - | **19.1** |
-| WR | Jalen Coker | WR | CAR | vs CIN | 14.2 | 15.7 | D (9/32) | 26.0 | 49F, wind 8mph | +0.04 (15) | - | **14.6** |
-| TE | Cade Otton | TE | TB | vs NO | 8.8 | 14.1 | A (26/32) | 25.0 | 64F, wind 7mph | +0.08 (15) | - | **11.3** |
-| FLEX | Breece Hall | RB | NYJ | @ ARI | 11.9 | 5.5 | B (23/32) | 24.0 | 73F, wind 4mph | +0.00 (15) | - | **12.4** |
-| K | Drew Stevens | K | WAS | vs ATL | 8.7 | 10.3 | D (10/32) | 24.5 | 44F, wind 7mph | +0.03 (15) | - | **9.2** |
+| WR | Matthew Golden | WR | GB | vs MIA | 19.0 | 18.6 | D (7/32) | 28.5 | 40F, wind 7mph | +0.11 (15) | - | **19.1** |
+| WR | Jalen Coker | WR | CAR | vs CIN | 14.2 | 15.7 | D (9/32) | 26.0 | 48F, wind 8mph | +0.04 (15) | - | **14.6** |
+| TE | Cade Otton | TE | TB | vs NO | 8.8 | 14.1 | A (26/32) | 25.0 | 65F, wind 6mph | +0.08 (15) | - | **11.3** |
+| FLEX | Breece Hall | RB | NYJ | @ ARI | 11.9 | 5.5 | B (23/32) | 24.0 | 71F, wind 3mph | +0.00 (15) | - | **12.4** |
+| K | Drew Stevens | K | WAS | vs ATL | 8.7 | 10.3 | D (10/32) | 24.5 | 45F, wind 7mph | +0.03 (15) | - | **9.2** |
 | DEF | Denver Broncos | DEF | DEN | @ LV | 8.4 | 5.3 | - (-) | 26.0 | Indoors | +0.00 (0) | - | **8.0** |
 
 Projected lineup total (adjusted): **126.8**
@@ -42,29 +42,29 @@ Projected lineup total (adjusted): **126.8**
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | James Cook III | RB | BUF | vs CHI | 19.4 | 20.2 | C (18/32) | 29.8 | - | -0.05 (15) | - | **21.7** |
 | 2 | Ashton Jeanty | RB | LV | vs DEN | 13.6 | 13.2 | B (20/32) | 19.5 | Indoors | +0.03 (15) | - | **13.7** |
-| 3 | Breece Hall | RB | NYJ | @ ARI | 11.9 | 5.5 | B (23/32) | 24.0 | 73F, wind 4mph | +0.00 (15) | - | **12.4** |
-| 4 | Raheim Sanders | RB | CLE | @ NYG | 10.6 | 8.0 | D (12/32) | 19.2 | 42F, wind 9mph | +0.11 (15) | - | **8.6** |
-| 5 | Bucky Irving | RB | TB | vs NO | 0.0 | 20.1 | A (30/32) | 25.0 | 64F, wind 7mph | -0.39 (15) | Out | **0.0** |
+| 3 | Breece Hall | RB | NYJ | @ ARI | 11.9 | 5.5 | B (23/32) | 24.0 | 71F, wind 3mph | +0.00 (15) | - | **12.4** |
+| 4 | Raheim Sanders | RB | CLE | @ NYG | 10.5 | 8.0 | D (12/32) | 19.2 | 42F, wind 10mph | +0.11 (15) | - | **8.5** |
+| 5 | Bucky Irving | RB | TB | vs NO | 0.0 | 20.1 | A (30/32) | 25.0 | 65F, wind 6mph | -0.39 (15) | Out | **0.0** |
 
 ### WR
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Matthew Golden | WR | GB | vs MIA | 19.0 | 18.6 | D (7/32) | 28.5 | 40F, wind 10mph | +0.11 (15) | - | **19.1** |
-| 2 | Jalen Coker | WR | CAR | vs CIN | 14.2 | 15.7 | D (9/32) | 26.0 | 49F, wind 8mph | +0.04 (15) | - | **14.6** |
-| 3 | Devaughn Vele | WR | NO | @ TB | 8.8 | 9.9 | C (15/32) | 18.5 | 64F, wind 7mph | +0.00 (15) | - | **8.3** |
+| 1 | Matthew Golden | WR | GB | vs MIA | 19.0 | 18.6 | D (7/32) | 28.5 | 40F, wind 7mph | +0.11 (15) | - | **19.1** |
+| 2 | Jalen Coker | WR | CAR | vs CIN | 14.2 | 15.7 | D (9/32) | 26.0 | 48F, wind 8mph | +0.04 (15) | - | **14.6** |
+| 3 | Devaughn Vele | WR | NO | @ TB | 9.1 | 9.9 | C (15/32) | 18.5 | 65F, wind 6mph | +0.00 (15) | - | **8.5** |
 
 ### TE
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Cade Otton | TE | TB | vs NO | 8.8 | 14.1 | A (26/32) | 25.0 | 64F, wind 7mph | +0.08 (15) | - | **11.3** |
+| 1 | Cade Otton | TE | TB | vs NO | 8.8 | 14.1 | A (26/32) | 25.0 | 65F, wind 6mph | +0.08 (15) | - | **11.3** |
 
 ### K
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Drew Stevens | K | WAS | vs ATL | 8.7 | 10.3 | D (10/32) | 24.5 | 44F, wind 7mph | +0.03 (15) | - | **9.2** |
+| 1 | Drew Stevens | K | WAS | vs ATL | 8.7 | 10.3 | D (10/32) | 24.5 | 45F, wind 7mph | +0.03 (15) | - | **9.2** |
 
 ### DEF
 
@@ -80,15 +80,15 @@ _On IR/taxi: Malik Willis (Questionable)_
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sam Darnold | QB | SEA | @ PHI | 26.7 | 23.5 | +9.9 | +13.3 | - | Raheim Sanders | $1 of $15 |
-| Anthony Richardson Sr. | QB | IND | @ TEN | 25.0 | 27.0 | +8.3 | +14.1 | - | Raheim Sanders | $1 of $15 |
-| Shedeur Sanders | QB | CLE | @ NYG | 18.6 | 16.0 | +1.9 | +8.2 | 98168 | Raheim Sanders | $1 of $15 |
-| Spencer Shrader | K | IND | @ TEN | 11.5 | 10.5 | +2.3 | +10.1 | 20592 | - | $1 of $15 |
-| Kedon Slovis | QB | ARI | vs NYJ | 18.7 | 20.1 | +2.0 | +10.1 | 27252 | Raheim Sanders | $1 of $15 |
-| Brandon McManus | K | LA | vs DAL | 10.4 | 11.0 | +1.2 | +9.3 | 82760 | - | $1 of $15 |
-| Spencer Rattler | QB | NO | @ TB | 14.8 | 18.8 | +0.0 | +8.8 | 42424 | Raheim Sanders | $1 of $15 |
-| Justin Herbert | QB | LAC | vs SF | 18.8 | 24.1 | +2.0 | +12.0 | - | Raheim Sanders | $1 of $15 |
-| Wil Lutz | K | DEN | @ LV | 8.4 | 9.0 | +0.0 | +8.7 | 19755 | - | $1 of $15 |
-| Justin Tucker | K | KC | vs NE | 7.2 | 6.0 | +0.0 | +7.2 | 19476 | - | $1 of $15 |
+| Anthony Richardson Sr. | QB | IND | @ TEN | 25.2 | 27.0 | +8.5 | +14.3 | - | Raheim Sanders | $1 of $15 |
+| Spencer Shrader | K | IND | @ TEN | 11.5 | 10.5 | +2.4 | +10.2 | 24916 | - | $1 of $15 |
+| Brandon McManus | K | LA | vs DAL | 10.4 | 11.0 | +1.2 | +9.3 | 115744 | - | $1 of $15 |
+| Shedeur Sanders | QB | CLE | @ NYG | 18.6 | 16.0 | +1.8 | +8.2 | 105616 | Raheim Sanders | $1 of $15 |
+| Kedon Slovis | QB | ARI | vs NYJ | 18.7 | 20.1 | +2.0 | +10.2 | 27448 | Raheim Sanders | $1 of $15 |
+| Spencer Rattler | QB | NO | @ TB | 14.5 | 18.8 | +0.0 | +8.7 | 44448 | Raheim Sanders | $1 of $15 |
+| Justin Herbert | QB | LAC | vs SF | 18.8 | 24.1 | +2.0 | +12.1 | - | Raheim Sanders | $1 of $15 |
+| Wil Lutz | K | DEN | @ LV | 8.4 | 9.0 | +0.0 | +8.7 | 27765 | - | $1 of $15 |
+| Justin Tucker | K | KC | vs NE | 7.1 | 6.0 | +0.0 | +7.2 | 27336 | - | $1 of $15 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
