@@ -1,5 +1,5 @@
 # Brendobendo - Week 15, 2026
-_Refounders Football League   - generated Sun Dec 20 08:19 PM_
+_Refounders Football League   - generated Sun Dec 20 08:47 PM_
 
 ## Recommended lineup
 
@@ -19,8 +19,8 @@ Projected lineup total (adjusted): **127.1**
 
 ### Changes vs. your current Sleeper lineup
 
-- START **Cade Otton** (TE, 11.3 adj)
 - START **Breece Hall** (RB, 12.4 adj)
+- START **Cade Otton** (TE, 11.3 adj)
 - BENCH Bucky Irving (RB, 0.0 adj, Out (Ankle))
 
 ## Injury and bye alerts
