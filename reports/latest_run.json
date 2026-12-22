@@ -5,7 +5,7 @@
   "league_id": "1389327094277767168",
   "season": 2026,
   "week": 15,
-  "generated_at": "2026-12-21T22:48:01+00:00",
+  "generated_at": "2026-12-22T02:59:42+00:00",
   "options": {
    "news": true,
    "weather": true
@@ -106,18 +106,18 @@
    "def_ratio": 1.2,
    "implied": 26.0,
    "weather": null,
-   "sentiment": 0.189,
+   "sentiment": 0.206,
    "n_articles": 15,
    "headlines": [
+    [
+     "Sam Darnold Throws Five Touchdowns and Jaxon Smith-Njigba Torches the Giants in a 38-10 Rout at Lumen Field - NewsBreak: Local News & Alerts",
+     0.7,
+     "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU2VDOGQwbHFremt2ZXNLRTFlSDI1djZCbnJxUUVQN0ROSWF4UERGWjJOMGR4U2VqejJkbFBzUTQxZE8wOGhuZlQwQzRZSnhmVmczcDNqNVVWNnJ6cGhyUllrdnJSY3FqanFQdUhmMXY1SkRWOWE0RThSX0pYM0JzMTBBQVhkYzVjMTMzZlIxU3RQUjdrLTVjclZDNHRuRUp6NzB3RnlWRUtuOTJpWmI3eDdKTllEMThVeGhrUXR2YzVqX0pjV1hPY1VsUXhRRTlHOUVkNG9ibk9LUGNLX0o2dTB4aEl1V0dTZU4wLWFtU3JQeFRSSWdONkt2LVZLd29zRXc?oc=5"
+    ],
     [
      "Just like Santa Claus, Seahawks QB Sam Darnold delivers in December - Yahoo Sports",
      0.4,
      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNREN3MmJqRTN2eWtOX1ZtVWhNOWRQM0VBNXBxNEJKbkxTME1VdE5Jc3h0bnhDMnZYeHFiaElhRnl6TVE3RjR5dFhGRm9iQkd6RTJJTEM0T0N2ZjZWSVcwa2FHUlN3NHBVLWpxTU1XNGZPczk0SWxxdXp5R0M0NkRTeENoTGhQQjI2?oc=5"
-    ],
-    [
-     "Winners, losers from Saturday's Week 15 NFL games: Sam Darnold's resurgence, Josh Allen shines - Yardbarker",
-     0.4,
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN3Q2a1R4RWo2bWh2RERsT1JRS25URGllOVZLbk1jR3JMaGJ2UC1kdnd3VzZQcnZlSTVBQ0JKUl9JNzJLVmI0dFZ0bkV0RUUyOVJTaFlZdW5JNGwya1loNFpkeE5yRFl1SnV1b2o1TFBDdTR0TTBFelJNeU5ER2NhQUt1Z0NucTZka0k0YnJHUjBUYmQ4ajhtWUxUdWxDTzRLMVNqNXkwaDc3cWUwMjhYMFhQZWUwWERQUlBHNWVraUpSV2tReHl6d2I3RUFERGpPWmNPVVlJUnpGMFdTTm8tNQ?oc=5"
     ],
     [
      "Sam Darnold Rallies Seahawks Past Eagles Into Key Christmas Day Playoff Test vs. Rams - Athlon Sports",
@@ -126,6 +126,22 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Sam Darnold\u2019s turnover-free turnaround rewrites Seattle Seahawks season - Lyndy's Sports Annuals",
+     "score": 0.3,
+     "source": "Lyndy's Sports Annuals",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmEzNUNSYnN2c1JGS1VoYkJsX21UWUFsX2x4WE1pT1VoMVBuYnNDdU1MRlhSLXJnaXFDaFEzU1JsdDI4cEVkNW1DeXhMZE14eExjbmxUbXA2TFFmYjF4NEU0dEprdC1GMXpycWxTVXZjeVFGZldxcU1BZjdTd2ZpTnNHdmxRNnFrallyalFybWNYTlFIYXpzaW4wUDFTWGpOaGNpd3ZWaXJzdEJaTEt0encwOEp1SzQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T02:05:00+00:00"
+    },
+    {
+     "title": "Sam Darnold keeps shutting up his haters, and you'd think they'd have learned their lesson by now - Fox News",
+     "score": 0.15,
+     "source": "Fox News",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVB3Tk9QdG5jQmMtbUk2aG1BZFpnalhRYk4weEtmb0Z5TjR6SkhsTEVNN09xQmVVVzR2eWw5VnE1dm9hMUFKd3dxamNTNjNuYlV0QTRBRGttYzhJQnVPdElQS01aRWlQSkU2em9ldDdad2VJZVptQnRMQ2hIY2k0QUd4amh4QjFiVWZ0UURHSTRwVmliblo2OEc2UUIxQUdpM2JTVlRFY2JsMlE?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:48:50+00:00"
+    },
     {
      "title": "Seahawks QB Sam Darnold gets another solid grade for play in Week 15 - Seahawks Wire",
      "score": 0.3,
@@ -149,6 +165,14 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYklsWGV3NVhhY2hyVjA2c3dILVprWm9ndGl6OFR2RUl4Q0IteE5Vd3g1NGxScUhsZmUxb0JsY1E2QzJrbEZwd2k1OE05b2o1Y0l2c0lBNlRmbXFYd051U0I3U2NIWGZURjdRWW1NVTg2S0Q0R3dLYTYtY0pLc3Rkc1YyN1pJU1dpQWFkeHNmSUNITExnYTNQNlUxX3YwUlZITDBuVWF4dTc0WVdCRXQ0?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T16:29:28+00:00"
+    },
+    {
+     "title": "Sam Darnold Throws Five Touchdowns and Jaxon Smith-Njigba Torches the Giants in a 38-10 Rout at Lumen Field - NewsBreak: Local News & Alerts",
+     "score": 0.7,
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU2VDOGQwbHFremt2ZXNLRTFlSDI1djZCbnJxUUVQN0ROSWF4UERGWjJOMGR4U2VqejJkbFBzUTQxZE8wOGhuZlQwQzRZSnhmVmczcDNqNVVWNnJ6cGhyUllrdnJSY3FqanFQdUhmMXY1SkRWOWE0RThSX0pYM0JzMTBBQVhkYzVjMTMzZlIxU3RQUjdrLTVjclZDNHRuRUp6NzB3RnlWRUtuOTJpWmI3eDdKTllEMThVeGhrUXR2YzVqX0pjV1hPY1VsUXhRRTlHOUVkNG9ibk9LUGNLX0o2dTB4aEl1V0dTZU4wLWFtU3JQeFRSSWdONkt2LVZLd29zRXc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T09:44:23+00:00"
     },
     {
      "title": "Don't look now, but Sam Darnold is BACK #nfl #seahawks #shorts - Central Oregon Daily",
@@ -191,12 +215,12 @@
      "published": "2026-12-20T19:48:59+00:00"
     },
     {
-     "title": "Sam Darnold has been a big reason for the Seahawks' winning streak to push for the playoffs - Times West Virginian",
+     "title": "Sam Darnold has been a big reason for the Seahawks' winning streak to push for the playoffs - Oskaloosa Herald",
      "score": 0.3,
-     "source": "Times West Virginian",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWjMwS1lELUplVWwxUnE4aldPY3AwRjMtanVtaGFnTURfai10VXhBeGpsS3hqLTRsQkwxOEpKZkhmNlgza1prd1VfRTFYckUzSTZ3RGV2QTNxb016X2F2VlM0RVliT3RvdmJiWEx5UHVCdm9ibXd5ODJfWURoTExCQkM4Z05tME1UcGJfcUxHYXNRNWdTcDNETEg5NDY3RlZWREMzUVBPeFRpVzlYSE9QR1FUR2p0S0xXOUJWdEZnb3hOV2dMMDk1X2hsU2dHVUxsZnFneVBZWlFHV25CeU9MSl9udkdjU3NIeC1xLWZkNA?oc=5",
+     "source": "Oskaloosa Herald",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcmliV0djc2lTMWJqTzV4MGZ0UWg3dXFGQjUzT2toSy1MNjFEUHE4SktQbW1UeUZObkNUVlh2NzFNZ0JlWXMwcnkzcFk4Yk1mZXhvS05zWUFOZ2xzV2dhc1BDd3FlQlJRU3BGNzZjNXg3cXU2VGRjQzhUZ2dHZHpUYW9uSEhDMl9UOHJlY2ZXcHIzejZ4Z25IZFJfcUFfTDZ4Vk9oWHdMVHFocGJ0SUl3VUwzaW83RHpOOWF1N09FOGxRY0pzdjEwS1NPc2I2OE50WERWM1dQaEdkYWRGYXBxMFluSmYwU0FaOHRzWjlxMEdiWHlwRlFNTmJiaU5xUzdjWHd0WXVvcw?oc=5",
      "scorer": "llm",
-     "published": "2026-12-20T19:45:00+00:00"
+     "published": "2026-12-20T19:48:59+00:00"
     },
     {
      "title": "Explaining my Sam Darnold comment on Saturday - Seaside Joe",
@@ -221,38 +245,14 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDlaOTJZZXUtSHNTM1J1WWlrbHNnUWhiaktPUmpzWU10LXBjVjNLOGF3UDZQQnhMRG1hVlZhQkxIbkhNMkxVOVhfUjItdVN4Mk8tWldVX2pSZkFxVzNSdTl4QkRvUnM5MjgwSkh0dmNENklIelJ1YlVsekNiZmhFNXBpMXNKWXJfOXVtdFlNRHM3bWNDMGVhVjlB?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T07:53:00+00:00"
-    },
-    {
-     "title": "Sam Darnold Efficient in Week 15 win - Fantasy Footballers Podcast",
-     "score": 0.2,
-     "source": "Fantasy Footballers Podcast",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObG1IbHJxUjNYVHpHVmlLMlJsa0RaalN2dHJHZjlvVWJGM05iMU1LaHBmYURGcG9KTUlwTUNlazNVMzhuTjlRdUllQS1IMUR5dm1CV0I5WmZCTXRMbEp3QlQwaktsdTNhNGREbWhhWUV3RzdxLXhNZUJrM0xlNTd0VXI0QXBqUUl4TjBPUDVvSkk?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T07:46:11+00:00"
-    },
-    {
-     "title": "Winners, losers from Saturday's Week 15 NFL games: Sam Darnold's resurgence, Josh Allen shines - Yardbarker",
-     "score": 0.4,
-     "source": "Yardbarker",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN3Q2a1R4RWo2bWh2RERsT1JRS25URGllOVZLbk1jR3JMaGJ2UC1kdnd3VzZQcnZlSTVBQ0JKUl9JNzJLVmI0dFZ0bkV0RUUyOVJTaFlZdW5JNGwya1loNFpkeE5yRFl1SnV1b2o1TFBDdTR0TTBFelJNeU5ER2NhQUt1Z0NucTZka0k0YnJHUjBUYmQ4ajhtWUxUdWxDTzRLMVNqNXkwaDc3cWUwMjhYMFhQZWUwWERQUlBHNWVraUpSV2tReHl6d2I3RUFERGpPWmNPVVlJUnpGMFdTTm8tNQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T05:14:59+00:00"
-    },
-    {
-     "title": "Why the Seahawks, Sam Darnold believe their best football is here: \u2018We\u2019re hitting our peak\u2019 - The Athletic - The New York Times",
-     "score": 0.3,
-     "source": "The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRUY3dGhKeEc3a2JHbWprWTNvVVFDZXVjYmZTZS1IdGxfWmtCUnZ6ZHByQUZuRmIxNFR3MUpxYXVnMVBuVlJvRUlvaG5peWxkQkUxNE10XzZuaGlScnJnLThLWmdWazh4RnZVZngzQW16WXRlbVFGWXM4RGFCaDFRazFIU3NHb2J6UTl4UUF3VUJ4ZE0?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T03:10:00+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 1.179,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.015,
+   "mult_sentiment": 1.016,
    "base": 22.198,
-   "adj": 26.56,
+   "adj": 26.59,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -282,7 +282,7 @@
    "def_ratio": 1.27,
    "implied": 23.0,
    "weather": null,
-   "sentiment": -0.157,
+   "sentiment": -0.118,
    "n_articles": 15,
    "headlines": [
     [
@@ -302,6 +302,14 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Can Anthony Richardson Be Trusted in Fantasy Football Week 16 When Playoff Stakes Are Highest? - Yahoo",
+     "score": 0.0,
+     "source": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTElneWEzNS1NRFRZb3RaSWcybHQ1bWJfakdhUHEyR1B1ZGRSdzNGeEJxSUhkYTZYSFBnUmdjd21KZ0pxWTZ3TUI0ZGlsWHJQSjVCOFFwSllwQUxVMDZ0R19qTzVZakpVYm8yanJhekt2aHN0TDhNRG9qVEgySE81ZTM3YlZ3WVp3aDBQMmxOdnhrbWlpcFE?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T21:02:55+00:00"
+    },
     {
      "title": "Can Anthony Richardson Be Trusted in Fantasy Football Week 16 When Playoff Stakes Are Highest? - Sports Illustrated",
      "score": 0.0,
@@ -335,12 +343,20 @@
      "published": "2026-12-21T14:00:00+00:00"
     },
     {
+     "title": "Anthony Richardson Stats 2026: Advanced Stats & Game Log - A to Z Sports",
+     "score": 0.0,
+     "source": "A to Z Sports",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsOU5pZ21DTGwyUTNvXzZNcjhoNTNJOGVRajV4QmwtOWc3VTd1UnFsbzUzNTM1dFJKbVVJU0FTcmQ0MEUtRk91ZGRBdXBKMVFvRXNtcm1VcHZzUzNHYUtFTVV1S1VkS2ZuYXJ2eg?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T13:02:00+00:00"
+    },
+    {
      "title": "Anthony Richardson says 145-yard performance \u2018just wasn't enough' as Colts fall to Titans - Yahoo Sports",
      "score": -0.3,
      "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzg1dHVUU0VXbG1qQ3hwMF9mS2V1TUJXcDJQeHZ3LXZ2YnNZUE9JREtYZGR4NDkyaUh3dXl2aVc2MGJaRzZETWZFMXVlbVp4aWZrNzVFWWtuNER3X2lGd1Etd2ZBTHdTZHVSR1ZRdGF5ZUN3WHZKWS10NjVqMG4tTERGalJobms1NGRTVF93?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblpxTnlwRHhUMFZOdVo4enhyX083TjAzREVXSDhoYlBCUE9vS3BVTDllOGViaUlYNG9VZjluaGp2Z2hMVHAtX3R4Y2k4Ni1JYnloV0J3RnJ2YWlhRUp1OHY2RHVWSGFtbFl3Z0hkV0ZZeU9Bd3JqeTk5b2VUNEhmN1hkdUpST2lBbTMzVFNB?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T06:19:58+00:00"
+     "published": "2026-12-21T06:18:05+00:00"
     },
     {
      "title": "Colts Considering Retaining Anthony Richardson As 2027 Starter - NFL Rumors - ProFootballRumors.com",
@@ -405,30 +421,14 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsTllweERadE5DYkpPVkZ0ZjZaLWQzeWVHY2VLWENhZ0dtMkp0WTdSWFR3N0h2UUxkbzQwYS05TUF6Mmg0SFNGd3JaSjVTbHhiMklhcDk4aEI0cXBLSklRV2txajJzTVZRNmpjWHRZbENEX3ZHMk1IQjBYTk1KTzg?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T23:08:58+00:00"
-    },
-    {
-     "title": "Top Takeaways From Colts' Week 15 Loss to Titans: Anthony Richardson Struggles, Defense Rebounds - Sports Illustrated",
-     "score": -0.35,
-     "source": "Sports Illustrated",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb3BTaXROQjBpVXpNMmhVWHUzWXFqQ3RPUElSbHZZQlV1U2x6blI4RU1vSzBBSXk1bGg2SkFqS3RSQ3QtNm9YNVA2SnVyRThoMmhsOGdiLWZWNWpZUlNZLUVSa0ZJbXpWTEs2eUI0UU9EU0w5d21zRUlsY1ZoQV9adjBveTlobjZob0FqbENCY0dLaC15M0hheFlYUHVTN2swUExEekZqY1EzZzRiaU1ORjFGdnBYd1NBR19HUUJTeDhmamUwMFE?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T22:22:33+00:00"
-    },
-    {
-     "title": "The matchups that cost the Colts the game vs. the Titans, starting with Anthony Richardson - IndyStar",
-     "score": -0.35,
-     "source": "IndyStar",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOckRlOFdRTGhabEs1UFpEU1NLQ3VxMXhjSC1kdGhTbU5yMjU4bEZuaU85aDhqakpfTTJ4OXBWbzJJZjhSb25mN3pwRkpUMlJ4cXNRNXN5TzN4akVnaGh5Qm03ZXhBTTlwUGZxbmlkcmJMT3phSHhWdGRyc1FlT0UwZlVxd2xzMXY1czBnYVpMajFGOHJvbFJ0X2JsV1RUU0J6Y21rZzJwdWNjVHJIakF6SlVRS2Ztd1JHOGNJYnYxdDBsWnVlXzkwUjJVRjktSlZFNm1SSE5XbW1SbmNhSGc?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T21:31:00+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 1.141,
    "mult_weather": 1.0,
-   "mult_sentiment": 0.987,
+   "mult_sentiment": 0.991,
    "base": 22.162999999999997,
-   "adj": 24.96,
+   "adj": 25.06,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -458,26 +458,58 @@
    "def_ratio": 0.95,
    "implied": 20.5,
    "weather": "Indoors",
-   "sentiment": 0.033,
+   "sentiment": -0.021,
    "n_articles": 15,
    "headlines": [
+    [
+     "Would the Chargers Consider Sitting Justin Herbert vs Dolphins? - Yahoo Sports",
+     -0.4,
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWktxUGl1azVnX2lWdzF0dkZzdE5hcm5oN1l6eVo1MjlnYldERTNoOGdKWVBiY1lBT0Z4M3gtTnJkempyY25oNk1uZTViT1hiUlhYVVlRcFYyZkdSa3pfREU3QXlqd3lhX3R6Sk54NmFkeEFJWUktZFNJQUIxR29sM3U4bnZBRjluclROSFY1Y0o1bVQyVWo1eA?oc=5"
+    ],
+    [
+     "Week 16 Fantasy Football Waiver Wire 5 MUST Adds Including Justin Herbert, Justice Hill & More - Yahoo Sports",
+     0.3,
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUNOZW1qN1M3a3NMbHp5ZXFEOTZ0MmRhSHpBTmVXZlQyc3cyZUYwVTlRR3JRYkMxWDhGaVFUelIyelpyMEx6eVE2RWtybkRxaThlUTY2U1A0cjdMUU5tazROZkRMNzFGUnkwVGVqOE9rQlhxZDdmNFI2TExkRUhHb0RHa05MamxLYnE5bmRHTQ?oc=5"
+    ],
     [
      "Early Fantasy Football Waiver Wire For Week 16: Emanuel Wilson, Justin Herbert & More - FantasyLife",
      0.3,
      "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODJSSU5nZmI0TVVuV2hCUENmeHdiekZoc0p3Ukh5UU1fbGNfa2dJYXVKa09aWHJkSjRDYXo5cU9MWWY4dXhwX00zZ1BQXzQtX1dkR0RNQUtaV2NITHltb1kyVWNFVDVhaWhpcUl1ZUhUVExSMHhqRFMwN2FocGlEXzNpbVdXbzVQNnllQzkzbVFTeDFhUGc?oc=5"
-    ],
-    [
-     "Justin Herbert Playing Much Better Football - CBS Sports",
-     0.3,
-     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEVaSU9ydnNvMXVwdjFqNERlZ28wMnBiVU83NW5rRDF4WlBZZXhhOWhYMTh2RU1yWWJlaXVkblhFeU9YUTFKN0lWYnlQMDZldURiejgyLUlqMnlLYWRNZHRjbkpjNWNRV1UwbGNJSzllNkM1cFI4SEZndnFKQm1aSGc4SGkzODlCal8yTkpR?oc=5"
-    ],
-    [
-     "Los Angeles Chargers news: Justin Herbert cool under pressure since McDaniel firing - Yahoo Sports",
-     0.15,
-     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFpGRVJfWVh4clUtQmFENGVPYXA1WVBTREF6ZlY5NU1tYm9kRGJrWS1vc0ZVZUU1WXpnSmJ1bTQ5ZGcwQ1pYS2F5c0pyUzRNdFpraV91UTdLbmo1RnBlRDBsV0xISV8xeXJ1MnhnZkdDVWIxWG9XQ01QQTM3aXBCTkUwR1J5SmJnbDNCc0JB?oc=5"
     ]
    ],
    "articles": [
+    {
+     "title": "Could Los Angeles Chargers' Faith In Quentin Johnston Become A Bigger Problem For Justin Herbert? - NDTV Sports",
+     "score": -0.15,
+     "source": "NDTV Sports",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUmpRV1BGZzlkcVhFd0RlNEJyOXJORzFPcFBOeG56aDl5TUlqcWpuMVRRM0pFaXdiYXhhR2c5M3VEM3dta2d2TEJKRmV5LTkzWHJaR3VDQmRuTGNnMEJ5aEs1dm5Ua0J1RFo5aThmcFczVmlGQ0lSRUM3bkxTMzlvMEFicmVXLVlla0xvNlhIUzhvSTNoUHJQTTRMUVRQcmZ0aFRhaEY4M3EtTGpLTWpELWRNZlNPSWZsSXkyVVNXWTJDdE9KdFRSZ3FZcGRHU1FU?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T02:16:14+00:00"
+    },
+    {
+     "title": "Would the Chargers Consider Sitting Justin Herbert vs Dolphins? - Yahoo Sports",
+     "score": -0.4,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWktxUGl1azVnX2lWdzF0dkZzdE5hcm5oN1l6eVo1MjlnYldERTNoOGdKWVBiY1lBT0Z4M3gtTnJkempyY25oNk1uZTViT1hiUlhYVVlRcFYyZkdSa3pfREU3QXlqd3lhX3R6Sk54NmFkeEFJWUktZFNJQUIxR29sM3U4bnZBRjluclROSFY1Y0o1bVQyVWo1eA?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T01:37:00+00:00"
+    },
+    {
+     "title": "Week 16 Fantasy Football Waiver Wire 5 MUST Adds Including Justin Herbert, Justice Hill & More - Yahoo Sports",
+     "score": 0.3,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUNOZW1qN1M3a3NMbHp5ZXFEOTZ0MmRhSHpBTmVXZlQyc3cyZUYwVTlRR3JRYkMxWDhGaVFUelIyelpyMEx6eVE2RWtybkRxaThlUTY2U1A0cjdMUU5tazROZkRMNzFGUnkwVGVqOE9rQlhxZDdmNFI2TExkRUhHb0RHa05MamxLYnE5bmRHTQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T22:38:45+00:00"
+    },
+    {
+     "title": "Chargers' Quentin Johnston Experiment Crippling Justin Herbert's Offense - Yahoo Sports",
+     "score": -0.25,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXZPR2xSaldzZjFxdkFoVG9NNDlQYzVfYm1VX2JUWDVnTVFvTXRSeVB2Q05DYnNqTTgyMEpMdW1NeE11b3BndEZka0dSSV9FR1htaWhwMVhSUEFXc0VYbGJrU0tNcFY1SkphUUV4OElmbTZ0VTkwOWE5QU1fRXZJeGVFT1VsUW9PSkVESFA0MGJYbW1CTHgxd2lkUmhiNkFf?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T20:00:03+00:00"
+    },
     {
      "title": "Chargers QB Justin Herbert Receives Interesting Grade For Week 15 Performance - Yahoo Sports",
      "score": 0.0,
@@ -509,6 +541,14 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODJSSU5nZmI0TVVuV2hCUENmeHdiekZoc0p3Ukh5UU1fbGNfa2dJYXVKa09aWHJkSjRDYXo5cU9MWWY4dXhwX00zZ1BQXzQtX1dkR0RNQUtaV2NITHltb1kyVWNFVDVhaWhpcUl1ZUhUVExSMHhqRFMwN2FocGlEXzNpbVdXbzVQNnllQzkzbVFTeDFhUGc?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T05:15:01+00:00"
+    },
+    {
+     "title": "NFL Reality or Reach: Cam Ward Over Justin Herbert - 247Sports",
+     "score": -0.05,
+     "source": "247Sports",
+     "link": "https://news.google.com/rss/articles/CBMikAZBVV95cUxOYmlWNG1nSkt5d1JpOGl0NkFNekk3VG45Zm5JbFBTSXJQVW0xZEJBMnkyRmJGZ3AzbUtxS3dkVnZVN3c3dVFJWUQ2Wm9RVXRpU2VsRDc3WHR5UzhWWVFyS3U1ZkRybUtRMFFSdTJGdmNJelJoQjdvY2RKek5kMUUtSnNKU29hbjVkdjhZNF9BaldZc29meUVveVJlOU5KRTVfR0lHVnVKcVdFR1U3OFQ1UGJsR2lvWnRKQVZZNTA3UktyWFJITGhPVnNNVWxLM0tuWGlEREtwa3NHQXAzVmtoeWdkel83STFWMjM3Z2FfZHF4Q3Jxbk9VMnRtTXFocGVYNTV2ZVVfcG96MUVGa1BXZ2ZCbzg1aF92YW9wc1BvcGZGUGtsQ2hGS0g2Sl9CMGhEcWU2UUlrNXJHWjJxY3YyNmsyVVM1N1drVTBfOXBtMS1QdnI3aWxzRC1ONzFvc25tYTdFYjNtcGhzS0dxZEtzU0ZoUHgwcDB2c1lfbnd2bXRqc1dVdjQzM2ZOWGJjWmdvcWMtSFk5eXQtWnJUa084N0taNDVBVzJlb1FFUEh1NTM2cVN6VkgzMTlDY0ZQTmJVYXQ4Zlo4SkJLT3pPeUdDWjNteVhLRjZjUXR4anA1bnhzUDFtcTc2OFBhYlk4Q1l2aGo4TF9kT1ZNTW0zcVU1ZHJwekJIeTVHN1pJcTNCbHhvYk5XMVFRenhvVnVzMldsVl92cDZCLUI0VFZCcTdwaEtubzlzRzVQWnJmTkNTdlQwa1JyOFA4M052SjQ1eDBfWHBEWDhXcDY0TVpLSDduT3hVdW4yZUUxbEhDZkFYU3FWaDRkNGx1d3pxNklRekdvdWZBTWs3V3cxUm1GYWJweGF6Y2hFSWY3bkhxWTVtM0NBSjN3TXllNFVCd1JrY3cyYnE2Zm9sSHF6MXpaRHROV1h2T0dqV015RnZsVHFlS2p6UWJKOXplb1pRNTcxQ2hqMm02dGRtVG1LZnhydTYyZDZ1ZFNLWW4yY2hYNnRXYmdaWE5WMXFuaFlxY2pzVWV6?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T18:37:12+00:00"
     },
     {
      "title": "Tom Brady says there is \u2018nobody better\u2019 than Justin Herbert when he does one thing - Yahoo",
@@ -557,54 +597,14 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUndYZ0xRb3NoVllfOXdHdS03NE5MVEE2M0wwc0MzNktCZnpFLURGTnpRQlhXLWtiT1BDN0taMGZkT3docGs1dXpYZUktaW54V2hraXBCQ1U2ekhXZWVVQ0hMb2tUWnR2RWpGNlZxYXpwaGJpdlNXYW93dmwxVG9FTU9YYWNMak5uVEMxLUUzNUI?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T15:00:00+00:00"
-    },
-    {
-     "title": "'Handsome, rich, and his fianc\u00e9e is Madison Beer': Justin Herbert has found happiness with Madison Beer, - The Times of India",
-     "score": 0.0,
-     "source": "The Times of India",
-     "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOaEExaWV6LTMzYnYzMDNBT19KSU5xSUU1dnJuMUt0Z2l6NEFYbFBqMy1fUzdrSUxiYTh2MEVVX3pvbEJkd0RHcTVtNUlTa1BIb29ic3c2WGhNZFVmQ1VIb0dKUlRBRWdjU1FtSmVxTmhtS05tZHRvQld4RUFnbWlrblkyMldaUUVuX1U0QkN4bEdYQTZFdzRzS1k1ZFVRTG1KSmpyMXBuVWpwam9iRmJsdGdxMFFZQkFjUWROdURJZHRXa1NtZHlpV2M5d002TGVsS0J6MU1jaFBNNF9xRXNJcHFGWXNoZFBKT3NlNS1jMTREUjZPSWluOVlwSnRyODl3emt2Zk1DMV9aQW5WLUlLc1dKMmMxZE5YTmxzOTZYU0xNT3JCenZ1NG9TX05Jel9EeVdfR0kxR1hUWHBaME1BUXB6Mk44LUkwZEJ3U2cxaXBuNzFOSm1QU3dGUXphZWR3blHSAecCQVVfeXFMTTl3Zk5rOVhQbXZVdFI4MWZuZUFjbmJYZ2pHRnNhTXlBTllRVWpCVnByNjVmTk41MWFmU2VheHViTGp4TUJvalVqaGM1RG5scGR3UjdZdmVLa2sySjJjX3c5T185dWtILUQ4a3lwYjNXUGk0WURpb2NMQXp4VGlqT18yUFdVajVNWWd6QTRSajNRRTc1WURENDF2d3hMQWNkQnhaVU1TUlpjS014NGNaM3BzMkZSM25WUF9KTHZyZDZrT3NjZHZ4Q3lXYUFFSXlUdjZOWS1lTlprSVpHZXNXX3hmNXIzUlZYMW1xWWZ3Z3l5VGVfN0ZDcmRubVlILWZCRmJfZ0NoV2VRRkVabmdrNU1TZTlveFd5MlYzTkJucXUwQWhNWUU3M3lJWGpERndvU1gwX284S1FHWFc2dWhsai14QlFFbXlVcEJYckc3UEdESFAxX3dlZUpfd2NoQlA5NktiRmdMNUE?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T11:31:00+00:00"
-    },
-    {
-     "title": "Colin Cowherd explains why he has no \u2018life sympathy\u2019 for LA Chargers superstar Justin Herbert - Yahoo",
-     "score": 0.0,
-     "source": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVlhMME50M2JnYThnQlpKWkFFWjMzNlVJWWY2Y0Q3NXhaRktOd0Z1QzR2YmZTb1Voa2U5R3lGYVFhR0Ezd0U3OERkWnQwek5vYnlNX0hyTG9raVhEM1NtNkdlOERfWWo1MEpadURIS2pLdThuZDB4bW1oSHRGMDhwUUJfYw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T10:50:00+00:00"
-    },
-    {
-     "title": "Justin Herbert Playing Much Better Football - CBS Sports",
-     "score": 0.3,
-     "source": "CBS Sports",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEVaSU9ydnNvMXVwdjFqNERlZ28wMnBiVU83NW5rRDF4WlBZZXhhOWhYMTh2RU1yWWJlaXVkblhFeU9YUTFKN0lWYnlQMDZldURiejgyLUlqMnlLYWRNZHRjbkpjNWNRV1UwbGNJSzllNkM1cFI4SEZndnFKQm1aSGc4SGkzODlCal8yTkpR?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T08:56:16+00:00"
-    },
-    {
-     "title": "Richard Sherman pushes back on Chargers' Justin Herbert turnaround talk - Chargers Wire",
-     "score": 0.0,
-     "source": "Chargers Wire",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbndsZ0w3WUx6dmFMNExMSTA2Wi1kcU4waVVJbDVDa2VHdUF4djY1dndFRHN1enV0cW9UdHRRX3AwYzVQeGFUa0E5STVERlZkblJhM3llWEFtLWFnUE9kMHlhMGwyOE5mMm9tcTh5RnhQTkpZR0dkdzdPMWJmcWhQRkhCSElrNVpkYXRlc0ROdGJiaWFhaFdmMmxDSlI4M01LMkNYVF9yQTBmclNQMXg4TTZXaGVlUVFVQzAtRHlrN2J5QW9rTkxVc3dtYUFwLVFBLUVXVWlVRXdROU14TVgyaw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T02:07:00+00:00"
-    },
-    {
-     "title": "Watch Is Justin Herbert being let down by the Chargers? - First Things First: OT - FOX One",
-     "score": 0.0,
-     "source": "FOX One",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjFveXpMWTJ2UGVLZkFCbFB4MUpnazNHc0xKNFJBQmN2ZElhSnp5MUx2czF1WUNNUWVWdG96NVdhZVdNT1c5aUpjdkg5MzVTZ1hmc01yYUZlemFOUFVqTVdUR2pqZVZPQmpOMC1ET2p4UDlsZE45SEJuMUxQcG00MEFZcUNSeGM4MThLT3Vuemp2NXdiMl9pVUV0SU8ydGdrYUE?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-18T23:04:46+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 0.927,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.003,
+   "mult_sentiment": 0.998,
    "base": 20.234,
-   "adj": 18.81,
+   "adj": 18.72,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -634,7 +634,7 @@
    "def_ratio": 1.21,
    "implied": 19.0,
    "weather": null,
-   "sentiment": -0.133,
+   "sentiment": -0.148,
    "n_articles": 15,
    "headlines": [
     [
@@ -643,17 +643,49 @@
      "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNUVRSE1tZWU1UXJuY25CZ1JyMUFmcTd4Y215Q1RpSUd0UVQ3c2VUV2NHT2VOajR0aFNUSlNzamJGWU5OUGxVQTg0MWotLVlCNkU2M1QydFlzbE5rd25yVzJKUkI1UHVFNDZVTTlfS0ZCTHM1a3EwclMzRUJVYkctZVl3aUFxcU5GZElsckZ5MHZHaFow?oc=5"
     ],
     [
-     "Shedeur Sanders Gets Tony Rizzo's Verdict After Three-Turnover Loss to Giants: \"He Had a Bad Game\" - Pro Football Network",
+     "2027 Browns mock draft if Shedeur Sanders is unable to lock down \u201cQB of the Future\u201d - Yahoo Sports",
      -0.3,
-     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFhmMW8tZjFVLXVuaXFXQ2dFQkZhNlhFMG8wUDJtVWU2TWV0YV9jaVlEQkhEYTV4RGJGWEZsMk9INGMzcFlMeFFSRXRlTTlEQXNrdzNlOU44bDFyT1pvQ2w0bF84TTl2dkVqdlJNemVhUDE5MzF4NVpuSFo4LVBRNlhjSU8?oc=5"
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU1BlemQwQ1Z0QjNSRnNsS1RKY3h0LS03RHI1dDNFMDRkODB0YTlXakNfTWpRNUxmdmRUMExieURtbTEtREtoeDN5S3ZmVWMzQ0w1aDF5bmE4eU1Jank0T0dMX3JPMmRzcUN5Mm5QTlJoOWIyVldCZHI4b19YbHhqOVljaGdFeVdCeDdZ?oc=5"
     ],
     [
-     "NFL Fans Push Back on Excuses for Shedeur Sanders' Interception vs. Giants: 'Respectfully Stop It' - Pro Football Network",
+     "2027 Browns mock draft if Shedeur Sanders is unable to lock down \u201cQB of the Future\u201d",
      -0.3,
-     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RV25wWjc3Qlh0SGR0b0hjUDh3dk5MZlI2Vm1UR3dGVDJNSmFZOHpDMnJyOFdvOHkyTUZvQ1hTUjRZVmtZWndZTVV2SjRQOC14dFBSSDNNa3pXMThhZzhubHB3QVc0dnZLUHM1VHphVjl3UHNFVFZaNw?oc=5"
+     "https://sports.yahoo.com/nfl/articles/2027-browns-mock-draft-shedeur-230125548.html"
     ]
    ],
    "articles": [
+    {
+     "title": "Deion Sanders Doesn't Hold Back on His Son's NFL Performance - Sports Illustrated",
+     "score": -0.15,
+     "source": "Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWNXdFVOZ0VuRWluTV9IZXpaRmNOdGRlc3hLMWlKMFpITThiV0NOdUUyWGYyUTI2dEFjN2RMeHpMeUE4R1VyR0kyZjN4RVZWVUJYdl9fWFlndjAwVF9wVzY5NmZFMDhVbXJSWVM4d01NTG1IdHFDaFJQeVhZSUV5V1V5SFVKbndTVl9oQlQ5SG5WczFqYVBfMGRsX2ZRZlg2bi1FTWRmcDRkTFU?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:30:00+00:00"
+    },
+    {
+     "title": "Todd Monken supports Shedeur Sanders after Week 15 struggles 'The NFL Report' - Yahoo Sports",
+     "score": -0.15,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalphTDJhaTVXRFY3eC1qX095c2hBOGh4bUhfb3ltUXFSWllOX3hqNlhTWmJYM1FLWFVpLS16dGxQazRIR19YTFZIMDZqZ3pJZF9XOVh1TWZZYjJIMFZIN0lseGZfX2RENDRjb0dTM3IzNV9uUXhkeVhIUVRxekVibnJmT3VFdlg4YkRGWUNiVnFQaGNERXc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:29:00+00:00"
+    },
+    {
+     "title": "2027 Browns mock draft if Shedeur Sanders is unable to lock down \u201cQB of the Future\u201d - Yahoo Sports",
+     "score": -0.3,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU1BlemQwQ1Z0QjNSRnNsS1RKY3h0LS03RHI1dDNFMDRkODB0YTlXakNfTWpRNUxmdmRUMExieURtbTEtREtoeDN5S3ZmVWMzQ0w1aDF5bmE4eU1Jank0T0dMX3JPMmRzcUN5Mm5QTlJoOWIyVldCZHI4b19YbHhqOVljaGdFeVdCeDdZ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T23:01:25+00:00"
+    },
+    {
+     "title": "2027 Browns mock draft if Shedeur Sanders is unable to lock down \u201cQB of the Future\u201d",
+     "score": -0.3,
+     "source": "SB Nation",
+     "link": "https://sports.yahoo.com/nfl/articles/2027-browns-mock-draft-shedeur-230125548.html",
+     "scorer": "llm",
+     "published": "2026-12-21T23:01:25+00:00"
+    },
     {
      "title": "Browns HC still proud of Shedeur Sanders after Week 15 performance - Yahoo Sports",
      "score": 0.1,
@@ -663,12 +695,12 @@
      "published": "2026-12-21T19:25:22+00:00"
     },
     {
-     "title": "Shedeur Sanders Shows Accountability, Takes Blame For Browns Loss - Yahoo Sports",
-     "score": -0.15,
+     "title": "Deion Sanders doesn\u2019t hold back on Shedeur Sanders criticism after Browns\u2019 turnover fest vs. Giants - Yahoo Sports",
+     "score": -0.3,
      "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkdDME1wa0NHTzU4YWtrR1Vpb3VXNjB0aHotSHhZWFdHSkFqUWN0cVJ4QUtwWXVIa3ZINTVHTDNZSERFZmRHRFVZaHNiT1NuOXNYOERHZmFzZWhTTGJkcnNMVDRVOUFjRkVsTjUyMFBRZzlHX3lJMXlxZjhzTmNfMFB4ejhhN3BtSkhKUFNuQ0F1dmdDbTQyc2t5RQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeWNtMEtqOEx2NmoyZ2Y0RjR1SU9iUlZKVFNBcldQQkJvcjVyWUJQYjE4SnB4d0d6UjZLQnJyZFhZSS01ekY2UXN6bEFzbVZ4RWFoRjNIRWtyTXdncmFYY2JDa1JhX3lwV2ZVV3I3R0tYdk9XSlhaTFBfZEhjMlNoS1BxQUJRZw?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T19:08:01+00:00"
+     "published": "2026-12-21T18:45:35+00:00"
     },
     {
      "title": "Watch Colin Cowherd and Jason McIntyre debate Shedeur Sanders' NFL potential - The Herd with Colin Cowherd - FOX One",
@@ -693,14 +725,6 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNUVRSE1tZWU1UXJuY25CZ1JyMUFmcTd4Y215Q1RpSUd0UVQ3c2VUV2NHT2VOajR0aFNUSlNzamJGWU5OUGxVQTg0MWotLVlCNkU2M1QydFlzbE5rd25yVzJKUkI1UHVFNDZVTTlfS0ZCTHM1a3EwclMzRUJVYkctZVl3aUFxcU5GZElsckZ5MHZHaFow?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T17:49:31+00:00"
-    },
-    {
-     "title": "Shedeur Sanders Gets Tony Rizzo's Verdict After Three-Turnover Loss to Giants: \"He Had a Bad Game\" - Pro Football Network",
-     "score": -0.3,
-     "source": "Pro Football Network",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFhmMW8tZjFVLXVuaXFXQ2dFQkZhNlhFMG8wUDJtVWU2TWV0YV9jaVlEQkhEYTV4RGJGWEZsMk9INGMzcFlMeFFSRXRlTTlEQXNrdzNlOU44bDFyT1pvQ2w0bF84TTl2dkVqdlJNemVhUDE5MzF4NVpuSFo4LVBRNlhjSU8?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T17:23:45+00:00"
     },
     {
      "title": "2027 NFL mock draft: Jeremiah Smith makes history, Mahomes gets a playmaker, Browns replace Shedeur Sanders",
@@ -735,53 +759,29 @@
      "published": "2026-12-21T16:00:00+00:00"
     },
     {
-     "title": "Browns\u2019 Shedeur Sanders crashing back down to earth vs. Giants puts dent in playoff odds - Yahoo Sports",
+     "title": "Shedeur Sanders had three turnovers in a crushing loss, but coach Todd Monken has his back: 'How do we coach it better?' - Yahoo Sports",
      "score": -0.3,
      "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR05SbWEtNlVCbDgzQWMwWG1PNUJpZ1pub2lQQlpYTnE5WFREUFl1OWRhZkNXcmlSbE9ITmR0anh2c0VvdEZoSXRaaXlzM0oydVZYYUhYUWdVSFZLUWdRY18zOHlGYlpJUTdqRGNSYnU4TzRpcGI3dGpqbWVvTGZGSENGNWNCLXhhWm52RkhOTGF1Sjg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTktjWW55Q01qZmFKS0VZS0M0c29rcFJQMTFYaG9fM2NualpFNGlPOGZ6OU1hNnZOQ0JybmJyRXlNOFFfaFZNNnFTTVlndEo1cUJ4djJ0RlJYcEtwbmRVOV80UGt0SGpYRUFXcUwtOTZDN1NyZk42ajBXNHlwMjBHN3g3NlZSYTZ0RnpTZVZmbk5Wdw?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T14:46:40+00:00"
+     "published": "2026-12-21T16:00:00+00:00"
     },
     {
-     "title": "Browns QB Shedeur Sanders needs to use Week 15\u2019s loss as a learning exercise - Yahoo Sports",
-     "score": -0.2,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOV92cVVaTE82WUc3Q1pUNllkWDdHYVlEMW8zM3BJbHJkbHd3TUJCdGhHRWpQNWcyQXJNYnBIaXJMNUNhRnZrZUtKbVJSelQtUHFCU3psWU5HeHdoTHQxNFY1S3k0SENRSlFKNHN4NVloU0MwX2VpSmJQR2JvekhEbzl2NVAtWjdTWmJKZg?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T14:42:51+00:00"
-    },
-    {
-     "title": "Browns Fans Ask About Shedeur Sanders, the Second-Half Defense and the Draft After Giants Loss - Yahoo Sports",
+     "title": "Shedeur Sanders Walked Away From Browns\u2019 Collapse Excited About 1 Thing - Newsweek",
      "score": 0.0,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFBaWl9RQXVEU0c3Z2xtaDFjMkMzTFdjSUhnaTFxVDVIMGZLNC16WDJ6OHppZjh2S1NEMjJINHJZRVE3S25TbVc2dkIyb0VaaFN0MWVNdXZKdGxySzh2MDJLSW54RXJ1Xy01MHphaTlaVkdlMFd0N0pWN2JwZ1EwWVlMUkNhWHFPRkZVMg?oc=5",
+     "source": "Newsweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQzRFbi1SUGFWWjk1VS1lZVAweXZCUE5JX1VPcUxELUliX0xsby1fRG42VVBxd2hGanRTVFB6VzNfQ3JWUkYzMk5EeUtqdUhvdGFXZVptSHBCUzJlcWxmVFFtVHlpSWpwcE5VbUQtaWR3amkzeVdJME5nd0lkMkVQUVRCeU5WU2wwbTRHQnllRktON3pjTGFER1N3QkZMeDBLUEoxSGJ4MGVmblR4?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T14:23:00+00:00"
-    },
-    {
-     "title": "NFL Week 15 Sunday takeaways: How about more hype for the Panthers and a lot less for Shedeur Sanders? - Fox News",
-     "score": -0.3,
-     "source": "Fox News",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVFd0OENLenhqR2ZLTDZyNkdxbHI1WklzZ0stSEY5Q2w4WktPYjBIVDhCTVUzY240SjRZMmlCdW5CN0RMWUxUMDQ1ekVoS21ZRFBEdEY3NFo3RHMweGpiZm52Xy05VFg0TzJmeUY3RW1rMUN1NW53U1ZYcHB3YzJsVFFFUEo5b3djckZ5M3BBdlBDczhKS0JPbC16b0tDRFNXRTFJV1Zrc01wdw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T12:03:00+00:00"
-    },
-    {
-     "title": "Shedeur Sanders Cleveland Browns, Headline Historic Day in AFC North - Yahoo Sports",
-     "score": 0.0,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZE5ubndxZHRuV3hTTnQ5VUhtdGRYS3FZbTdXY05TbGtwWDlHRXVSSzNLNFhnZWV1OGh0RzE2TFh0Rjh2M0w2Tlh3SnFMVDdnWlBKVE9BemJGd2JGUXVVM1Z2ZVZGRk16N3ItWW1JTlJaVG1BSUJiQTFXNFJKM3d3Q2lpOWVRYXZhejBGS1JpR0I0MVlNNzZVWUlR?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T12:00:30+00:00"
+     "published": "2026-12-21T15:05:00+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 1.014,
    "mult_weather": 1.0,
-   "mult_sentiment": 0.989,
+   "mult_sentiment": 0.988,
    "base": 18.058,
-   "adj": 18.11,
-   "trending_adds": 58240,
+   "adj": 18.09,
+   "trending_adds": 43712,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -810,7 +810,7 @@
    "def_ratio": 0.88,
    "implied": 21.5,
    "weather": null,
-   "sentiment": 0.005,
+   "sentiment": -0.021,
    "n_articles": 15,
    "headlines": [
     [
@@ -819,17 +819,25 @@
      "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVDZsc2Eycl9vOTFOaTR3dWthdkN6VGI0ZXJKMkVwc3lBR0V5VmhEWGlaRURfNEQwYS1mSFZIbWd2QkRkbUt4RUZkMVhQb2JEM1VGcG5DdkFWWWRGRWVUa0dkV2puUXRvWS1qaTlHWnJuQTUxOXZyNlNoXzZMVVpmbWVhc21GZ0xqbFg5SEVjWHdzTU50NmwzZm5ETmhmZFlRS2pPajFIN19oU09zMnNRdW9wdmc5ck12MklBS0UtRWV5Q3RSRFc3MzFDNlM?oc=5"
     ],
     [
+     "\u2018Absolutely not\u2019 - Rob Gronkowski says JJ McCarthy won\u2019t start for Giants next season and may not be on the roster - HITC",
+     -0.3,
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVkZLNG5IRDRFZmExenA4eHBOZk1Tb2pwd2VlTDd5cHJ5VXdJMzFTS3liUktLbm9HNWIwMko1aVdPajB0NnU2OE03enFsZVVhUktEM01jM1BPZFpVMVhYb3pOREVRNXlrRUltRHZ3NDZXOTlKdmhPeVR5c2NNZXRjOV9WQTZSbUJTQU9PLTY2VE0xTmdpdkJ5QWtJTF9CYzdwM1hKLTlqU3p0VmxyU3o0ZTJxdGJmQlAyalgzMllUMzg1R1Q4Z2h3UGVNNA?oc=5"
+    ],
+    [
      "Malik Nabers taps down both toes for leaping 18-yard TD in back of end zone from McCarthy - NFL.com",
      0.3,
      "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb18tdHRUdFZhRHVESUN5RUx6RlB3b0ppWjBNSUZDYzVvVmRoaUlVV1lMOTNXbDhGcG01ZnpLc2MtSzFKZTJBSzVKbFJ2ajFGQy1CMnN5NFZwellKb0RhTFFYUmxEdW9yOVpSbkR0aWVPN1pfbmZRd0tCbXYwTlp5cWFmOVFKZWpuQ3E0NWwza2hiVWlFeWtyTF9XSEkyY3dGcTdSLXQ0MzlUNGJwaGtiSFU2THEySzg?oc=5"
-    ],
-    [
-     "Can't-Miss Play: Malik Nabers looks like Megatron at the catch point of McCarthy's 32-yard launch - NFL.com",
-     0.3,
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN1dtOWFMZ2lBREdFUnlHTzdsa2JualpEbFBqQjI3aGc1VTlzSDZfZWRyWHBETkNtMDhHUEVmamEwSVpialR4M3FmUjUwSERiWXZEa19zWHp4VlY1RTJlSFBrQV8xN010Q0I5X3Jsazh6TU81Skkwc0UyaWFNZTZua200dHlFdFVTd05xNHBFejZEczdTdExXbGhfMkM1NFAwclF3eXNJU3dpRVllalZndy1pUjRUbTZscWpkV25WUEs?oc=5"
     ]
    ],
    "articles": [
+    {
+     "title": "\u2018Absolutely not\u2019 - Rob Gronkowski says JJ McCarthy won\u2019t start for Giants next season and may not be on the roster - HITC",
+     "score": -0.3,
+     "source": "HITC",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVkZLNG5IRDRFZmExenA4eHBOZk1Tb2pwd2VlTDd5cHJ5VXdJMzFTS3liUktLbm9HNWIwMko1aVdPajB0NnU2OE03enFsZVVhUktEM01jM1BPZFpVMVhYb3pOREVRNXlrRUltRHZ3NDZXOTlKdmhPeVR5c2NNZXRjOV9WQTZSbUJTQU9PLTY2VE0xTmdpdkJ5QWtJTF9CYzdwM1hKLTlqU3p0VmxyU3o0ZTJxdGJmQlAyalgzMllUMzg1R1Q4Z2h3UGVNNA?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:30:00+00:00"
+    },
     {
      "title": "J.J. McCarthy: 'So proud of this team and the resiliency we showed' after Week 15 win over Browns - NFL.com",
      "score": 0.0,
@@ -837,6 +845,14 @@
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWY1bnREQ2c4T2wtUlFNVTVQREI5OTQ0MldLcHMwLXhqRTA1QWxhcmRfS0stV2hxTW9ZMndQWlNaZ092SDZ1ajdpYjE0TzZoOHhoeW1oYmpvUU9YUG82ZmRXVWJ5Yk1TblhqMlFWV21iU1JkSXg1dDNkSGJLbjZ4LUlOTWt6YlN5ZkdjaXE3NVdvdV9FTlduNVltT1BHbU54TWkxRFlkcWtmUm83dnpNbXRnLTJITWF1V0FiNA?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T18:33:04+00:00"
+    },
+    {
+     "title": "Malik Nabers Addresses 'Outbursts' and 'Remarkable' J.J. McCarthy Play in New Video After Giants Win - Bleacher Report",
+     "score": 0.15,
+     "source": "Bleacher Report",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGtmT2RyT3NMU0phN3FpNmJpNm8wei1uWUtfbkRLRy1JalA3eGF1b19USkNzRmY3MWVHN3ZSN3d0aDdqRVJJRUFybkUzV19yUzRvUWxZeEk2TFlSeHlDYnRBRXVzNjZ3NFlEY0R1SjNPaW8xZUxhM2hDMXZQb3U5R3lwZkdIV3NVWnhEcHpISDFVRTM2V3p3VHdrUEJ5ckxDeWNJNFB0NERaaXY3VkhFc3pLa25OX0lnb2EzeWFtSU14bnRobllPUmlrZTB1U19xdnc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T17:32:07+00:00"
     },
     {
      "title": "J.J. McCarthy: Second half vs. Browns was a glimpse of who we are - NBC Sports",
@@ -933,211 +949,19 @@
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVDZsc2Eycl9vOTFOaTR3dWthdkN6VGI0ZXJKMkVwc3lBR0V5VmhEWGlaRURfNEQwYS1mSFZIbWd2QkRkbUt4RUZkMVhQb2JEM1VGcG5DdkFWWWRGRWVUa0dkV2puUXRvWS1qaTlHWnJuQTUxOXZyNlNoXzZMVVpmbWVhc21GZ0xqbFg5SEVjWHdzTU50NmwzZm5ETmhmZFlRS2pPajFIN19oU09zMnNRdW9wdmc5ck12MklBS0UtRWV5Q3RSRFc3MzFDNlM?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T20:51:00+00:00"
-    },
-    {
-     "title": "Can't-Miss Play: Malik Nabers looks like Megatron at the catch point of McCarthy's 32-yard launch - NFL.com",
-     "score": 0.3,
-     "source": "NFL.com",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN1dtOWFMZ2lBREdFUnlHTzdsa2JualpEbFBqQjI3aGc1VTlzSDZfZWRyWHBETkNtMDhHUEVmamEwSVpialR4M3FmUjUwSERiWXZEa19zWHp4VlY1RTJlSFBrQV8xN010Q0I5X3Jsazh6TU81Skkwc0UyaWFNZTZua200dHlFdFVTd05xNHBFejZEczdTdExXbGhfMkM1NFAwclF3eXNJU3dpRVllalZndy1pUjRUbTZscWpkV25WUEs?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T20:34:10+00:00"
-    },
-    {
-     "title": "J.J. McCarthy NFL Stats & News - RotoWire",
-     "score": 0.0,
-     "source": "RotoWire",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rdDV6RFhmWDZINGthbG1iWUozakRkcng4QVdtZTVqeTNaM1ZTX0VrZGZLcGVwMWtHMHViS3FnM19oZTltRWF3VEtPTno2dWQ3eWJJQWlma1llbWZDUlh4b2VFV1FPSEQ0Vnc?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T19:23:24+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 0.914,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
+   "mult_sentiment": 0.998,
    "base": 17.773999999999997,
-   "adj": 16.25,
+   "adj": 16.21,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
    "ros_value": 17.79,
-   "group": "candidate"
-  },
-  "4972": {
-   "player_id": "4972",
-   "name": "Mason Rudolph",
-   "position": "QB",
-   "team": "PIT",
-   "opp": "BAL",
-   "is_home": true,
-   "on_bye": false,
-   "injury_status": null,
-   "injury_detail": null,
-   "proj": 16.31,
-   "recent_avg": 13.92,
-   "recent_games": 3,
-   "usage_pts": null,
-   "targets_avg": null,
-   "carries_avg": null,
-   "recent_form": 13.92,
-   "def_rank": 25,
-   "def_teams": 32,
-   "def_ratio": 1.14,
-   "implied": 21.0,
-   "weather": null,
-   "sentiment": -0.514,
-   "n_articles": 15,
-   "headlines": [
-    [
-     "Mason Rudolph Expected To Miss Rest Of Regular Season With Grade 3 Hamstring Tear - NFLTradeRumors.co",
-     -1.0,
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM25WYzVYcEMwZ1QtdEhnTTNkTW0tMUpSRzV5WERBSFVKWHQ3TGlFOGxoR1hPcUxYQlo2LTZ1bV9SV2RJQmlTWF9kT2dRQURmNjRjZzRhems4UW8tNHgzZXBEV1JhbGNRSS1IMGtaNF9TUVk1SFRySjJUZERoMGlBa2wwUzhKbnZqUXVFa1Y2ZXpZU1JvNHdDWXlqOXh3V2x0Ymt2QnMxaXZWaU5S?oc=5"
-    ],
-    [
-     "Fantasy Football Injury: Mason Rudolph Ruled Out, Will Howard Takes Over at QB - Sports Illustrated",
-     -0.8,
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGR4LVF5SmhNcGFoS24zY3BNaHhYMmwyODdUMlJrcFF0YXlqNVpnX2szLUFfaGFocS10ZVdzUW5GcGFsWE81QVpSVXFRam44T3l6a2pNZHlvQmdNWUZpNnBtNnVjYUhQM3hiSDJPOFdjVzZ2OENYR1c1VWRUUkl5c1hDazZxV3phVHA2VkxmRE15Q2Utbk1qZ2ZGS0NJdHFxNU0weGdrbTFHMnV5SWV2QTFKN240WC1EaWNaOUdSN00?oc=5"
-    ],
-    [
-     "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury - CBS Sports",
-     -0.7,
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1RJcWU1X1NscWVVN0hmR3M4aE5xWFpyN2JOUDFvZGFYTUNMbmdfXzdfVTMzaG5sRm5lZ00wWGd4SF9aTDZuelBTb2F4OUVQUXRHSThDVS14WnRwS2pCeDRrLW9PcWRvZjZHTDlYdkg4NDM5bUtqek5hNEhNcFJ4U3BLSDdEb2RyN1o5NFVMamdEN2FhZEdjQWxpTUxfQWg3VDNsWUNBU2dTV1p1cE9BNQ?oc=5"
-    ]
-   ],
-   "articles": [
-    {
-     "title": "Fantasy Football Injury: Mason Rudolph Ruled Out, Will Howard Takes Over at QB - Sports Illustrated",
-     "score": -0.8,
-     "source": "Sports Illustrated",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGR4LVF5SmhNcGFoS24zY3BNaHhYMmwyODdUMlJrcFF0YXlqNVpnX2szLUFfaGFocS10ZVdzUW5GcGFsWE81QVpSVXFRam44T3l6a2pNZHlvQmdNWUZpNnBtNnVjYUhQM3hiSDJPOFdjVzZ2OENYR1c1VWRUUkl5c1hDazZxV3phVHA2VkxmRE15Q2Utbk1qZ2ZGS0NJdHFxNU0weGdrbTFHMnV5SWV2QTFKN240WC1EaWNaOUdSN00?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T21:52:40+00:00"
-    },
-    {
-     "title": "Steelers Facing QB Move After Mason Rudolph News - Athlon Sports",
-     "score": -0.4,
-     "source": "Athlon Sports",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnlEWnEwU2RCRXVqRE9XX0NWQkk3OGFsUzR0M3dsQXRzWHgtXzBnZnV3MWNwaEhmRWFobW5odWhSbURIVmV5X3NUYldIb1JEQnlfeURIMGVQTDBjSFZ6MGFZTkdWYW1Ta1kwWW5fV29iOHRoZmdDMlE5el8teDJKUi03aHEwSEkzY1hGR3dGdw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T21:41:13+00:00"
-    },
-    {
-     "title": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury - CBS Sports",
-     "score": -0.7,
-     "source": "CBS Sports",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1RJcWU1X1NscWVVN0hmR3M4aE5xWFpyN2JOUDFvZGFYTUNMbmdfXzdfVTMzaG5sRm5lZ00wWGd4SF9aTDZuelBTb2F4OUVQUXRHSThDVS14WnRwS2pCeDRrLW9PcWRvZjZHTDlYdkg4NDM5bUtqek5hNEhNcFJ4U3BLSDdEb2RyN1o5NFVMamdEN2FhZEdjQWxpTUxfQWg3VDNsWUNBU2dTV1p1cE9BNQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T21:09:00+00:00"
-    },
-    {
-     "title": "Steelers HC Mike McCarthy Names New Starting QB Amid Mason Rudolph Injury - Newsweek",
-     "score": -0.7,
-     "source": "Newsweek",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmQtMFlrSFRPWElsWUFWcDBaN3JyaWEzRXU4SXVGVk93cVk0Y2R3MWtDU0Z4c0Rnc1B6M05tU0NHTnhPdFp4OFVBMXd4M2JsUWtsVEhkTG4tMkNUYnlmNmx2TU16REY0aEVNUHgzNFpmOGVjNWxMRFo2eVVIYUNWWkMzTTkySFVfYlJjaTdTWmNlWFl1aEZqRURadExyNlpRWnIwNGhnT2o0U19HRXJpTHZJMl9VM2lvcmc?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T21:06:00+00:00"
-    },
-    {
-     "title": "Steelers HC Mike McCarthy Stands By Decision to Play Injured Mason Rudolph - Yahoo Sports",
-     "score": -0.15,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTm1PMnZvU2diUi1uNFRwY25MMEZTdEZGZHRXejFpUUpZeDVKaDlSWV9lcjI5dXdZZ3lyXzJ2Z0RkcG14RnJqWVpwLXhQRXh6NGdORkxSajNaakVwdDBxZkYyamNsV3J0STFuWU9LRnlTazRXRzhBb3Q2dGFzTFRpQ3c3YVM2Q0pGcmFXWE9B?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:59:46+00:00"
-    },
-    {
-     "title": "Steelers chaos continues as team to start Will Howard over Mason Rudolph - The Sun",
-     "score": -0.7,
-     "source": "The Sun",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44UjN1Y2Y2bHdzc2k4THdIYUY1UGNvYUdQbWNGcTJ3eUVmQ2lEODZNTFFFOFBiZWtieHRjN0xyaFN5WXFOLWFrUGNjaktBUERuamt6YnFvYjFGUjdGZ0tieDV1T1M0bUtCNGYzZ2xBTkg2Z1hDMTM0aWFEUEl4QzA?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:52:44+00:00"
-    },
-    {
-     "title": "Cleveland Browns: Division rival shuffling quarterbacks once again",
-     "score": -0.3,
-     "source": "SB Nation",
-     "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-division-rival-shuffling-205240129.html",
-     "scorer": "llm",
-     "published": "2026-12-21T20:52:40+00:00"
-    },
-    {
-     "title": "Steelers turning to Will Howard at QB after injury to Mason Rudolph - Toronto Star",
-     "score": -0.7,
-     "source": "Toronto Star",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZDFwaGNqVDhTOUtLVWpaTm55Tzc2WXFEYVA0TW02N09BdjR4RDhwSmVpeFphWkFfSlRKOVJNZDNESWZpdEhaZ0NMdFdjdHFVTGl4UnRCSlhQM3kzVnZ5dTgyQVd5dE1Ib21tQ2FDX0Z2RXNUcUZwVHNGU3B1TnpkeFNPWjk2TmFHajFLbF9LS1pBSzlJT29ZQ1ZOalFiNV9DclRlSFlxUDBrd2NEVFlIZDJBdDMwa0YyamZZdlN4WkprcHZZbF90UjN3dlk3NlBVWjF6YkU5RXBnbWdRVmxsejlDV0hLUVE?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:49:55+00:00"
-    },
-    {
-     "title": "Steelers turning to Will Howard at QB after injury to Mason Rudolph - Newsday",
-     "score": -0.7,
-     "source": "Newsday",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94b0lFc0xvZXhDT1VTdmpIYi1iNE1Zbk80Wkh1WnJCbXVQQUk3OFZCZ0FyT1E1UTMzc1c5cjRTV2lQYVBwcE0wUFQ4eC1pYV9aelF6TUwwX01kb0JTZVdVbTB0bVJCSDExRm1hYzRUWVBMcVMy?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:48:49+00:00"
-    },
-    {
-     "title": "Steelers turning to Will Howard at QB after injury to Mason Rudolph - Leader-Telegram",
-     "score": -0.7,
-     "source": "Leader-Telegram",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaTJRYVc0QjI3MjUwNlJjY3o1LWNjR3dNR3NPb094R2V1cGhIRHFuN0hJY2RTd05IWlRGenJWYUJmbndGd2p3RkhZdmhQMjN2bFROdWdRQUJtQzF0ekthRENRY0xzd25Gc3Fyb2ZyVWhMQjZPS0NpbjdtcmJqWFNZS0VEOEwwZHZyVGdEUmpabWZ6bGlUUElJMVY3aURrRzVzdEpRZVFoRnNaRl9DZDZaNW5Kb0xRMlUwcGNzMnJlZk5VY1pONWkxMV9xQllReFBJVmh3QmxfRDVqLWduUmpNeXFFSjRUY0k0aGVTZzVFVTM?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:48:22+00:00"
-    },
-    {
-     "title": "Steelers turning to Will Howard at QB after injury to Mason Rudolph - Yahoo Sports",
-     "score": -0.7,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2phTk1TU19iWnVJZndSNWxJYVRRNVRCejlSMERRZk9aVFFkdi1kXzZXV21qOEprck0xZW1oejc4V0NJWGVTdk9va2Y4ejlYSmhYVE5zdmo0V1AwYzI0dzhzdUVtYUtXU05TTmVMaE5Hci1KR2JvSUNvR2FUQjdmZFI5bFh6OTBBZ2VjeUdSVQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:48:21+00:00"
-    },
-    {
-     "title": "Mason Rudolph Expected To Miss Rest Of Regular Season With Grade 3 Hamstring Tear - NFLTradeRumors.co",
-     "score": -1.0,
-     "source": "NFLTradeRumors.co",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM25WYzVYcEMwZ1QtdEhnTTNkTW0tMUpSRzV5WERBSFVKWHQ3TGlFOGxoR1hPcUxYQlo2LTZ1bV9SV2RJQmlTWF9kT2dRQURmNjRjZzRhems4UW8tNHgzZXBEV1JhbGNRSS1IMGtaNF9TUVk1SFRySjJUZERoMGlBa2wwUzhKbnZqUXVFa1Y2ZXpZU1JvNHdDWXlqOXh3V2x0Ymt2QnMxaXZWaU5S?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:45:41+00:00"
-    },
-    {
-     "title": "Pittsburgh Steelers to Start Will Howard at Quarterback After Mason Rudolph Suffers Hamstring Injury - Eleven Warriors",
-     "score": -0.7,
-     "source": "Eleven Warriors",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOVFsZVVhUDh4c0ptWmg2YlhVcjhkUXdtdWVYaEhBMEFhNkZqeFFnaEZqbUExX29UMm9XXzJSTzRGWFZfeExGLTlnT2g5OVFLSXB3Nm5YVzRmZ2UzTndNMWRNbGhQTGhvYXBwbnhCOEJzbjV1Umw3ZmxGNUZ6ZWNINWRhV1ZJNzhTb21tLTFaSWdhNlh5Y3kwWXhUT01rUHU1bk1aQmZ0d1VSUUJJamR0dkp0bkM1LXQybnhFR29DOEJnd29DTndfcDlnMGRxZHdlTkUySkg3MHp5VE9CWkZXV2VvbkRyd0lhWHlLZFBwTDFJWUwzOFFHTnZn?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:42:28+00:00"
-    },
-    {
-     "title": "Will Howard Set To Start For Steelers After Mason Rudolph's Hamstring Injury - FOX Sports",
-     "score": -0.7,
-     "source": "FOX Sports",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVoxUjFRNXg0cG9CTGJVdXl1eDJQaUZSeWZvcUgwa3FSdENMdFllcktZcTdTVVlUdklPMkNTM05sYWNRYURwTE9PeVJKMElDb3FHRU5YdzJIZlBmYV9WZnFGWHZEQUwtZnBhQ21FSVVyNkJxcnRDeVR0ZUlFQ0FRYWtubUs0MkFGRERwYkNUb094QTM4WFVOV1B0WmRRQ0FWV2xVSHZWUkrSAagBQVVfeXFMUDFBejNQc18tdWM5V3dMbWdkbjRMU0xJSXBKWnp2TlVRT2xVd2NXcTJQZGlMMlFLdUpOVWFxTHhVUW1XNXhpNS13d3phVzdoakZuYWp5QTJUNFlQSFJJQkpRcmtVLXpIdkNBR2pXZkhkT1plZDVkSUU2U3gyWXhidDlpVm5MZDBURERBM09DMTZXYWpua3h6aGxQdTk4SjE5Tm1IcVJJbGRn?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:38:10+00:00"
-    },
-    {
-     "title": "Mason Rudolph Deserves More Blame For Overtime Debacle, Former NFL HC Says - Steelers Depot",
-     "score": -0.3,
-     "source": "Steelers Depot",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDhQVWlyQ2phX3F4Yk96SWVNTWpxd09zRjR2Q2RtUHZXaDJVZUNuZ0w1eFFpSVcyTVdTcEtPM0hULUNXM0pQbzZWa0pOS0JxOThmZk9feFFsa1F0Y1F5RXhKUGF0VnNvbUlEWTBxSHZURGhHUkFRdU8tV1VLM3ZYT0xEUzdWbHVnbHMtMVU4cGZxRlB3b2lQTk92dW1jNVVuVUpmODlGSmQ3dW1a?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:36:45+00:00"
-    }
-   ],
-   "mult_injury": 1.0,
-   "mult_matchup": 1.029,
-   "mult_weather": 1.0,
-   "mult_sentiment": 0.959,
-   "base": 15.592999999999998,
-   "adj": 15.39,
-   "trending_adds": 0,
-   "slot": null,
-   "notes": [],
-   "matchup_grade": "B",
-   "ros_value": 15.11,
    "group": "candidate"
   },
   "829": {
@@ -1162,7 +986,7 @@
    "def_ratio": 1.09,
    "implied": 19.0,
    "weather": null,
-   "sentiment": 0.239,
+   "sentiment": 0.188,
    "n_articles": 15,
    "headlines": [
     [
@@ -1183,12 +1007,28 @@
    ],
    "articles": [
     {
+     "title": "NFC Notes: Bijan Robinson, Baker Mayfield, Andy Dalton, Buccaneers, Falcons - NFLTradeRumors.co",
+     "score": 0.0,
+     "source": "NFLTradeRumors.co",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGRIWktweGNveGlDU0gwQW5qQmtZaVNmdkI2SWR0QkpoRHhhejFkRVhJSE9PMGdsVlZaNkQ5bTBoYzRacnl0VXFzU3ZHQW5KajNaZThHaDFGWlhIMDE1dllUOUFwTnl3ZEhFTFlQVFVFNUtlSXlEUFVTR1lKNzdMYnVYREp6S3JST2steG4xSDVWRG5Kam9LUEQzNXpTZw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:00:17+00:00"
+    },
+    {
      "title": "Falcons\u2019 Andy Dalton Passes Joe Montana in NFL History - Yahoo Sports",
      "score": 0.1,
      "source": "Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaTNFSUVDa1FPWVI2cXRKZUg2VzE0ZVFXVWZIc2NVMlk3dzZsaV9JdVhxSW5HM0RSXzJsZk1PXzJ6bXRNUDJjWm8xellzU2txQ1djRTNUSzlBdDk4bWV1WHVsbURGU1ZoWmQzSEczdXNoR0x6UWRXT1dFbm15MHlobGQ5ZjRYamR4ZnZF?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T21:33:33+00:00"
+    },
+    {
+     "title": "Ex-Bengal Dalton passes QB legend on all-time yardage list - Yahoo Sports",
+     "score": 0.1,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnBoWlZCamRteGRKMnoxcTJ2R2hFUWtLQlgweWZhYUx5QVNUd3FSdDlUZkFLczlzZ1RWMGhVM1JxWWU5VmVlUFJNZnJrLXNGODBGeEY0MGZUS1phWjR5dnluRXp1NzZ4SDk2UzMyREdzTG1JaUFlX1lLYVU2Nmx5ZE00bHZIUQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T21:28:20+00:00"
     },
     {
      "title": "Ex-Bengal Dalton passes QB legend on all-time yardage list - Cincinnati Enquirer",
@@ -1215,12 +1055,12 @@
      "published": "2026-12-21T18:33:33+00:00"
     },
     {
-     "title": "Falcons\u2019 Andy Dalton passing Joe Montana in NFL history books sounds fake - Yahoo Sports",
+     "title": "Falcons\u2019 Andy Dalton passing Joe Montana in NFL history books sounds fake - ClutchPoints",
      "score": 0.1,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDczR19TcWdSTWJpRm1Tc0UtbTR4a1dHZmFzalJIWnBmUVVLdHBZZGc2YXlUMksyUHlqZWZicDhQSGZxcWd1SDduVDF5blZBZ1ZFTVpDQllHTlBCMWxGV3BkdmlKTnN2aGhVa1VOdXJQSTYxdHUtNjBnSF9xbDJjbUg0MTA0ZzRJYkk2WQ?oc=5",
+     "source": "ClutchPoints",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlU3bWxQeGI4bURUMUJHc2wwTDhLSU1iVG9iRVBFeGMyckNkWDhwQjdTXzcySmM3dGlmVVZsU05PRVFhc293ZEdWS1pKa2dyZVpqSE9SMG5JclV6YlRueS1GOHQ1MF9mUENOM0JRNDdieWZfLTh2OGNUTDhpTHowcGJnSC1mdm95dnpoRThtamJBN0lIUEFWQUlNSTRCX3NYeFR5MXVFT3dpRDc0Z21zRkFKdV9YMkxsVE9n?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T18:24:37+00:00"
+     "published": "2026-12-21T18:03:03+00:00"
     },
     {
      "title": "Andy Dalton praises Falcons rookie WR after game-winning TD - Yahoo Sports",
@@ -1263,12 +1103,12 @@
      "published": "2026-12-20T23:44:04+00:00"
     },
     {
-     "title": "Andy Dalton wins as starting quarterback for sixth NFL team - Touchdown Wire",
+     "title": "Andy Dalton wins as starting quarterback for sixth NFL team - AOL.com",
      "score": 0.15,
-     "source": "Touchdown Wire",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGE2UUppVHhzZ1dkMk5Kb3ZpSFAtdnB3X0R0Y2poM2dibmFNMEs4RTZpQmtxVHVzalNrS01ES2xsa0UyWGloU3EyTjhVa2dlVE5xRXp0ZFd3N0tyLUl1SEtsM0pxeVI4ZnNsVEVHMGhRQTg1em5zQjFlbE9CbkhBY2UtUXJSRElTaG9tdnd0M1diTWpqdmk5cnR4Vk5NcFZTU3hWQUpzbzlCX1JLR1N4NFctTWFpUQ?oc=5",
+     "source": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0VRUjRIOWduQkI0MUU0WXFJOHNkUERKMlpxNUlWMzdOWkR6dnJRMlc5QnlUMm9Pb0JVY0N5dl81ZUxQX1AzLVE4ZXRWZW9uN0E5RzYyTVdlRDlKd0wyenNFZ09HUXdDcG4xRWNLQjFfUnBJYkU1Q2RQV0wyMzFpQVFJTjRvNmFx?oc=5",
      "scorer": "llm",
-     "published": "2026-12-20T22:29:00+00:00"
+     "published": "2026-12-20T22:29:22+00:00"
     },
     {
      "title": "Andy Dalton leads Falcons to stunning comeback over Commanders - Yahoo Sports",
@@ -1285,30 +1125,14 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHdTbU9DX05sdHNvNmZJS0w5U0FBamIybGFpLTdwMTNtak9YM2JLbGVJVGpOMm5EdGJrV2VNUHB0UVlOblgxM0tPaXN0d3NnZWtlRTFlZklXSnpfcHdXZ1BCUEdKMzl0ZVNkcHRXTl9VNkF6UDNId3lId2tCSDQtaDM0QUNaVjNU?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T21:44:22+00:00"
-    },
-    {
-     "title": "Andy Dalton throws 4th-down TD pass, 2-point conversion to lift Falcons to win - ESPN",
-     "score": 0.5,
-     "source": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByR295VEp5b1kySzQtOHVCRWhDYkVJUU9RRWpsdjNfekE1RFh6aDVzeXpJTmp5enNvWjJWdV9CeHFyU1NlZHlrdE10ZDl0MlBkRTI0N0pQUTBPcC0wckUyLU9ZRUt1OTVWX0tickx3NkljbFdxd0tMTldB?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T21:37:55+00:00"
-    },
-    {
-     "title": "Andy Dalton leads Falcons rally with late touchdown, 2-point conversion to stun Commanders 22-21 - Bozeman Daily Chronicle",
-     "score": 0.5,
-     "source": "Bozeman Daily Chronicle",
-     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNVzFJcmZmSndXSmI3aXZValJVSkFTM3M1YXVSQUxoM1UyQ0lCeE0ydFZPODRqS3FRbFNfQWNJMnVhQ3N2eVgxMUw4ZUwxNTVtWWtJb0JwQjQxVURtc0k2NUtWWmRES2FsRWtTMnZvWGhFQnd2dk1JbWZkQkRyUWxqandMNVVZYURDMGdOamxQUF9kSXR1cEJGSUlDcG1uaEJQSU90a2plOGlXcDZqMHpzdEdLeXNxRjVCUjVET3pNUGNtT1kxbnNPa2tBZG0yZVNtdnZlSkJUX3RHUHhxV3F0QmxxYTF6WV9KWF9RTEdPQ2ZOc3Znd2Y2OUdMUmlETVJfSWJteEpUeE9HM1A5NFhVMFVBajduMDRJYVV0Ng?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T21:31:04+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 0.959,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.019,
+   "mult_sentiment": 1.015,
    "base": 16.055,
-   "adj": 15.69,
+   "adj": 15.63,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -1338,7 +1162,7 @@
    "def_ratio": 0.73,
    "implied": 18.5,
    "weather": null,
-   "sentiment": -0.08,
+   "sentiment": -0.041,
    "n_articles": 15,
    "headlines": [
     [
@@ -1347,14 +1171,14 @@
      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLWxIaGEwam9QLW1Hb09OUlhOQ0w0cHpNMWVTZS1pRWtCdU1DdmNPOE1ld3F3YTlMQlZ0VG9ROWg5NEUyektJNUtoN29KWlI0d2FfT1ZSN0Z1bFpIWWFvZjY1cGFwNmNOYy10MEFDUjAxbzltdDd3dVBNQzliOERyZHAwS0E0dWxvbXNucUktZWlBZWJjaUw4VTZOaFdCYkpSRFpYWUNxTXlBcDBUVm1XV1NxbXFmMmFmbDVhZWJnUVphX0o1eXdsUkNmN1ZZSkRzbWdodjhVQXUzVk9sV2c?oc=5"
     ],
     [
-     "Jesse Minter does not rule out playing Joe Fagnano at QB in last three weeks",
-     -0.5,
-     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-does-not-rule-out-playing-joe-fagnano-at-qb-in-last-three-weeks"
-    ],
-    [
      "Jacoby Brissett Held without TD in Week 15 - Fantasy Footballers Podcast",
      -0.3,
      "https://news.google.com/rss/articles/CBMimAFBVV95cUxONzV4ODdnV1dPN0Q5TzE4bnJ5UklBdUtCbWxyWGtrN0EyaXVJYUY1ekVYeW94dEd3OE5PcHdhenNjMzJtQWlmUURISGF4WTBpellQX2lWYm9ubVFKWGhOZ2RuNHVkYkV5M2hQTWhHelU2ZGlEREVHZlgtWHhvdE9Ja3Q5dnl4dXN5TlkwekUyVGdLMGd1RWZVQg?oc=5"
+    ],
+    [
+     "Steelers get the ball back after picking off Jacoby Brissett - ESPN",
+     -0.3,
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ0Vha3NSMlpndjRrb1cwTXdiY1ZFdEYwamZiQy1tdnN3cDlDTWRxVDZiYVBzYm5EOUMtTldPcjFPaC1PM0s3M0NQa0dZbHRZMXZCa1dYOGUyaGpsVTNGV2dKZjBqdTAzdDNfbW1PLVlWNy1rT3g1R2tSUjc1bW1kNFR1VWZqYTZwQVp3ZTc2akd4V2hoWmtr?oc=5"
     ]
    ],
    "articles": [
@@ -1383,12 +1207,20 @@
      "published": "2026-12-21T18:10:26+00:00"
     },
     {
-     "title": "Jesse Minter does not rule out playing Joe Fagnano at QB in last three weeks",
-     "score": -0.5,
-     "source": "profootballtalk.nbcsports.com",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-does-not-rule-out-playing-joe-fagnano-at-qb-in-last-three-weeks",
+     "title": "Jacoby Brissett Stats 2026: Advanced Stats & Game Log - A to Z Sports",
+     "score": 0.0,
+     "source": "A to Z Sports",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FNFNKdWVwLU5ZRWxRUDQyZ0cyMlVEWnZlVVYyaV9FT1hxU1QtMjB6Z0dQN1hBc0dlNWtYXzQ0T1hLUFNOUnRXOFNreUx6YWg4dkpHM0pZanVGdTNlMlBhTDhQb0xRUm1Z?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T17:26:10+00:00"
+     "published": "2026-12-21T13:02:00+00:00"
+    },
+    {
+     "title": "Chris Blair or Jacoby Brissett: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDA5Ung0b2tFakhlVnF1bU1iZ2xiamY3VWxmQ1UybWVRMDF3N0hzZ2hHNnhRVVl0S3RtU2NBTC13OFZDOE5JZ1UyVC1rSHVFZE5EOU9YVnJURFgzdF93UFBnTW1mYUE4VmRXYm56ZHVNNmJ6cmU1MEwtVHpUdndrSTBiQkJzTHBJRS1UVFYzWm1YdFNmZDlYTF9TZTdRRDh0aEdvTHMwUDZsdlVGekUxQVpxV1I?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T11:25:05+00:00"
     },
     {
      "title": "Jacoby Brissett Praised 6-Foot-4 Rookie Rising Star After Ravens\u2019 Tie - Yahoo Sports",
@@ -1423,12 +1255,28 @@
      "published": "2026-12-20T21:14:54+00:00"
     },
     {
+     "title": "Who Should I Start for Week 15? Kirk Cousins, Spencer Rattler, Baker Mayfield, Jayden Daniels, Bryce Young, J.J. McCarthy, Malik Willis, Fernando Mendoza, Jacoby Brissett, Quinn Ewers - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZkhqWFpiNUdZZFpsNDEyeDE1cmVRVlVOSldQdEwtZGJnTVl3ZV84SnhiYmppZmFVb0g2VF81NjV1MnpIaGpDVy01TGZaT3U1c19xYW1aM2JhVGl4Rm52YlJlOVlNeG81Y2dqdVU1QmFVZC1mODRDUmhHaUhvdC1ZY19ocWxLeGR6WVB3MzZHT2hTQU5SbDliRUxXcUhrVzg5MjdaeEkwZnpxRC1TdGhFd3h5VUh5TUMwdTF6azJSdWozaEdrc1RpcExPSDczazQ0WGc2dHE0aWtZUG9CWjZfdUVGTTZVa25UV1JzeUVMNFJtX2NnYzVoRkloc1N5MlhIdURodld5ZHBldk4wWVcwblhBNHpic3ZFX3JvdkxXRFlTRmZyWkhwT2FCX19GMDAt?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T12:46:59+00:00"
+    },
+    {
      "title": "3 Best Ravens Player Prop Bets for Week 15 at Steelers: Jacoby Brissett\u2019s Line Looks Low - Athlon Sports",
      "score": 0.25,
      "source": "Athlon Sports",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jcHVCWkxSNHAwaGdSR0FULWZaLTlSa1BVNUd6djl0VmtOODdyNWZubXFzNng3NWlwXzg4RC1EOGVmWXkweTlGTnZDcnp0Mng1Z0l4RFI5aEZmNHA2RTkzRG1vVi1zTE8tOEt0RzNVeFBvSmZrN0lRNg?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T20:09:00+00:00"
+    },
+    {
+     "title": "Efton Chism III or Jacoby Brissett: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVHhvb0JONURPTWxlQ19xTmkxaFM5dUZ5VU5XdnNJN3QySTZheHNKYmo3VUltMnFXVnp3Z1BfWW5ybEhmclhrYmVXdGFBQWh0d1p0QUFSOHdYNlRRd0R4SExzUEsyamNhN29abEdRckVrMDRlZXJuVHVhSktTbVV4ejJCelQ0RWNuNHFva1pxV25LWEZoZUc2RHFnQjRzaDdpYlB0OUc5Ny00bU1tMEx0c19jUk50bXMt?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T13:39:43+00:00"
     },
     {
      "title": "Jacoby Brissett or TreVeyon Henderson: Who Should I Pick Up? Fantasy Football (2026) - RotoBaller",
@@ -1453,38 +1301,14 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PZjM5ZGtoVDQ5RWE1bmpHOUhwa1A0b2k5YU5oMWN3dGsweF9zUEU2aTVQWFIzRkREWERtMVBGZVVlV3BUQk5oSEtrTVN5NFY4VlFwMnk0UVkyMW1NcVRaSEFjUEhyVi03RXdn?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T08:00:00+00:00"
-    },
-    {
-     "title": "Jacoby Brissett Prop Bets: Passing Over/Under Lines vs. Steelers - BetMGM US",
-     "score": 0.0,
-     "source": "BetMGM US",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jeEhFcmFUa1BkNmpTZWgxUlN4Mmk2S1l4WE83N0JQSEVLc2FZOU1sVFhEUjBuNjgxZ1gzeHVxOFNoWThBRVQyaEdDTHhoeXZYb0ZySHo3ME1Ua3d1MUdtS3Z0dWNacWl3c1ZMeFgwb2Vsa0FxbVJqVA?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T08:00:00+00:00"
-    },
-    {
-     "title": "Jacoby Brissett Stats 2026: Advanced Stats & Game Log - A to Z Sports",
-     "score": 0.0,
-     "source": "A to Z Sports",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FNFNKdWVwLU5ZRWxRUDQyZ0cyMlVEWnZlVVYyaV9FT1hxU1QtMjB6Z0dQN1hBc0dlNWtYXzQ0T1hLUFNOUnRXOFNreUx6YWg4dkpHM0pZanVGdTNlMlBhTDhQb0xRUm1Z?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T07:40:00+00:00"
-    },
-    {
-     "title": "Jabari Small or Jacoby Brissett: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdER0dVpNNUZsUjhkRnZLckF3OVlkX1RndWtFZUh4d3JTdzQ3Nmk4ZlRFUkRkWl9KWUVLRzlpZ1VuX1d1QzBLT2E0YVcxcGVnd1NScUxydkctVGg1ZXVZNlR0bzhLYXRlNF93NlppcW43cEpWZ2FIWVpETUkzcGxVeHFRajhFY1B5ekljc3pFSkNkTWpQbVBrQ2N2Sy1GNnJRSnFqVXJIUGdLWFIwMFU1Q3MtWFFvZw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T07:15:14+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 0.8,
    "mult_weather": 1.0,
-   "mult_sentiment": 0.994,
+   "mult_sentiment": 0.997,
    "base": 18.506,
-   "adj": 14.72,
+   "adj": 14.76,
    "trending_adds": 0,
    "slot": null,
    "notes": [],
@@ -1514,7 +1338,7 @@
    "def_ratio": 0.81,
    "implied": 18.5,
    "weather": null,
-   "sentiment": 0.039,
+   "sentiment": 0.115,
    "n_articles": 15,
    "headlines": [
     [
@@ -1528,12 +1352,44 @@
      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uOEU0LWhSWXdMeXR3NzYyMXItbjhYU0RSb0RrTGVKSkhzNXQxOTVaVVFlTmRvSVV5Skk3UTZfdWljbzZIU0Q5NWZfY2xvRFRIUVV2NXY4QWgzdVBPTjkyTVZ3?oc=5"
     ],
     [
-     "Rod Walker: Saints\u2019 QB Spencer Rattler deserves his props for getting Kellen Moore\u2019s offense going - NOLA.com",
+     "Saints fill-in starter Spencer Rattler showing promising growth in an otherwise lost season - Bozeman Daily Chronicle",
      0.3,
-     "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX202SmJVZGk3dERFa2NzQ000Nlg4NDhaOTVoRzlsbWFjWEhBYk1jaHM5MWNIeWU2OXF2bERadkoyU3JNMnFjRzNSYmRWRHJIUTg3Snhham5uT1cxYnBzSE9XRHU3T1JZOHVrZk5NYkdsUEdWQkwtbEJIM0NZclAyQkNINmJTZzlLaGo2bHBJNnpyNWtNTHBXak01bkZid2dXSzRuVGNsczNhOUlMb200SEVvTVkzdGNDYVJDd1JNYnRKR2VZNGVFN3NDanl1NjlTTHpEUmphaEdHdnBVRV9qZGFXWlZlOW1JLVc1aEdTZ1YyNHBoZ0RMNzFXOEF5dFhvX0HSAYICQVVfeXFMTV9tNkpiVWRpN3RERWtjc0NNNDZYODQ4Wjk1aEc5bG1hY1hIQWJNY2hzOTFjSHllNjlxdmxEWnZKMlNyTTJxY0czUmJkVkRySFE4N0p4YWpubk9XMWJwc0hPV0R1N09SWTh1a2ZOTWJHbFBHVkJMLWxCSDNDWXJQMkJDSDZiU2c5S2hqNmxwSTZ6cjVrTUxwV2pNNW5GYndnV0s0blRjbHMzYTlJTG9tNEhFb01ZM3RjQ2FSQ3dSTWJ0SkdlWTRlRTdzQ2p5dTY5U0x6RFJqYWhHR3ZwVUVfamRhV1pWZTltSS1XNWhHU2dWMjRwaGdETDcxVzhBeXRYb19B?oc=5"
+     "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUl8tWWVHVU5LUElPalBfYzBraFRIUmZ4OHotRlByRTJmd0xhLWJEVkhscWpCZVl3bHJiSDBfb243bWhGdVhKeUlsc19fVWFiTzNXQjdqOG5Tb0RYWGhtVmZ2OGVxbDE1WlkxejQ5WkZRaEZQU2pQRjF0Y0YzZl9Wb0RpdGtYSzNrVTRUaDVITnBDeGZ6NkFjckpiTDU5Zl9lQzJJM3BVenZQRGhPdkZrQnFxRGpFVkZNR2s5WF9BMFREeGZqNzhJR1NVQ1h0VFBtaXpuRWpLR2J4WlNGdkRBZ0thamZENnN0YjE4eG5leml6NEd5dGIxWjV2VUc0WlNyd1UxdjZTX0hzZ2U0MHFHa3I4VzhkRHhaSFB3?oc=5"
     ]
    ],
    "articles": [
+    {
+     "title": "Saints fill-in starter Spencer Rattler showing promising growth in an otherwise lost season - Bozeman Daily Chronicle",
+     "score": 0.3,
+     "source": "Bozeman Daily Chronicle",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUl8tWWVHVU5LUElPalBfYzBraFRIUmZ4OHotRlByRTJmd0xhLWJEVkhscWpCZVl3bHJiSDBfb243bWhGdVhKeUlsc19fVWFiTzNXQjdqOG5Tb0RYWGhtVmZ2OGVxbDE1WlkxejQ5WkZRaEZQU2pQRjF0Y0YzZl9Wb0RpdGtYSzNrVTRUaDVITnBDeGZ6NkFjckpiTDU5Zl9lQzJJM3BVenZQRGhPdkZrQnFxRGpFVkZNR2s5WF9BMFREeGZqNzhJR1NVQ1h0VFBtaXpuRWpLR2J4WlNGdkRBZ0thamZENnN0YjE4eG5leml6NEd5dGIxWjV2VUc0WlNyd1UxdjZTX0hzZ2U0MHFHa3I4VzhkRHhaSFB3?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T02:14:08+00:00"
+    },
+    {
+     "title": "Saints fill-in starter Spencer Rattler showing promising growth in an otherwise lost season - The Killeen Daily Herald",
+     "score": 0.3,
+     "source": "The Killeen Daily Herald",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbUxROVM1cVhOM2laa2hnX2ZOX21lZjdIYU55TUdpLUZsVG1jRmdUMW5RczdibzkyQWQ2YUVfR21hRmlBLUttckx6VjZHbDk1RTUtLVJBaWozZ0NNX1RZTG1UbnBJYWdycjRfUXlkV2NZSTJObGh2LWRna1dhN05DR3lYbWRMOXk0eV9iOTVKTTZDQTJjenMwUjByOTRSbml5YVhKWkhCazJmbWt4dGVZd0RoZE5GT3FlS1Q2bGpDbmtFRmVsTEtMRlBaUWNMY3J3anNIZXdzQXVfVmFLMDU5SjhhYjdYc2ZPRjlOT2FHVzN1RjdCRUhRR0tDM05xY0NZekE?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T02:14:08+00:00"
+    },
+    {
+     "title": "Saints fill-in starter Spencer Rattler showing promising growth in an otherwise lost season - Corsicana Daily Sun",
+     "score": 0.3,
+     "source": "Corsicana Daily Sun",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPQll0d1JnemRJUGtRSGE2WFJPc29oSlVrT0RlbzNkSzJrQ2JQdllnaDJTcHlSamlPUW44bGpTNDloSXRHbVdSZnVBcHJxeWtQMzl1ZVNTMGVER0xjZGY0cXFHWmdrTWxzUmRwQ3B3SlpBTXV3R3p1RzVBc0ZoYURSTjFVak0tQ3drWERfQl80QU00TUg0Tl9raXhFNW1IQTFaOXlVSURiNjhGRVB3c2xNRTAxbm1xQXFWZ2J1dHVzM0J6X2xKUXJ5TVl2WkhXYWRINEVURld0RDkwY3NrUUtrM1FyN2J6YVNSVDZ6WHdLM0NnU2lQSlVOMi1zVjlKSURWb0dfZ2NqZjVteEZxUlVkb2FTclZCZ1RZRFBHQ2pCTU55VkxS?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T02:14:08+00:00"
+    },
+    {
+     "title": "Is Spencer Rattler the Saints\u2019 2027 Starter? What the Week 15 Win in Tampa Told Us - Athlon Sports",
+     "score": 0.15,
+     "source": "Athlon Sports",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUhGdUozQ19GZU9PUDk2eGJhU2stNXFmeWhwWlpiNTJsMGh0TmQxRW1yYXNhQTJVcm0zSXZwNVpvTmtwTjdmaTA5c1RTZEdPcHQ1REt4aWtTR2hwbC1aVjM1dm9DYUV3WHo0SkNQWHBudUxKc2NHQ3VxWXFxQ2poYTlhLXZFUWE5YmI0OUdBRQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T23:17:00+00:00"
+    },
     {
      "title": "Spencer Rattler shares takeaways from Saints' Week 15 win - Yahoo Sports",
      "score": 0.0,
@@ -1557,6 +1413,14 @@
      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX202SmJVZGk3dERFa2NzQ000Nlg4NDhaOTVoRzlsbWFjWEhBYk1jaHM5MWNIeWU2OXF2bERadkoyU3JNMnFjRzNSYmRWRHJIUTg3Snhham5uT1cxYnBzSE9XRHU3T1JZOHVrZk5NYkdsUEdWQkwtbEJIM0NZclAyQkNINmJTZzlLaGo2bHBJNnpyNWtNTHBXak01bkZid2dXSzRuVGNsczNhOUlMb200SEVvTVkzdGNDYVJDd1JNYnRKR2VZNGVFN3NDanl1NjlTTHpEUmphaEdHdnBVRV9qZGFXWlZlOW1JLVc1aEdTZ1YyNHBoZ0RMNzFXOEF5dFhvX0HSAYICQVVfeXFMTV9tNkpiVWRpN3RERWtjc0NNNDZYODQ4Wjk1aEc5bG1hY1hIQWJNY2hzOTFjSHllNjlxdmxEWnZKMlNyTTJxY0czUmJkVkRySFE4N0p4YWpubk9XMWJwc0hPV0R1N09SWTh1a2ZOTWJHbFBHVkJMLWxCSDNDWXJQMkJDSDZiU2c5S2hqNmxwSTZ6cjVrTUxwV2pNNW5GYndnV0s0blRjbHMzYTlJTG9tNEhFb01ZM3RjQ2FSQ3dSTWJ0SkdlWTRlRTdzQ2p5dTY5U0x6RFJqYWhHR3ZwVUVfamRhV1pWZTltSS1XNWhHU2dWMjRwaGdETDcxVzhBeXRYb19B?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T11:00:00+00:00"
+    },
+    {
+     "title": "Chris Brooks or Spencer Rattler: Who Should I Pick Up? Fantasy Football (2026) - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbVB0cVI0VkpPRFEyRHEzMVYwRXhHaWw1a0pyQVZzZjE0dU5vU2NOMFBEVk1LaFBoQ0FWYnVQSkxfbGtheGswbmU3UEFLcXA0amF5eUctWTRYdEhIcjFEanJRdWEyNGg4NUlWdV9vSEtJN21zS2dEdmEweWd4Q2EzR3lWZnJRTDZ1WFo5dkFaS0pSeTFHQ0JrZ3UxbklHWmxUVWhEeTN5M00ta2dO?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T02:45:09+00:00"
     },
     {
      "title": "You Just Lost At Home To Kellen Moore And Spencer Rattler - JoeBucsFan.com",
@@ -1583,6 +1447,14 @@
      "published": "2026-12-20T22:11:30+00:00"
     },
     {
+     "title": "Keionte Scott intercepts Spencer Rattler's two-point pass attempt - NFL.com",
+     "score": -0.15,
+     "source": "NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkZKdlZFQk5sQ3NyTUIzOEcwRVB5QXBYMENoLU9Jb3lZNEt4WkFiUGpXYmlpeWF6NmR2U1RyRzNadUlaTFNTaWlrOU5XSEdhLS0ycTRQUTNLdE5ZQ1Y3Rkp4UzBKMkpxSGphWG1hUkI1cVhsb2NVMXd0dkJzZVlGcFcyUENuUkZpOFN3bjF6Y1czVWMwM0RB?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T20:36:42+00:00"
+    },
+    {
      "title": "Can't-Miss Play: Rattler's 65-yard TD launch to Olave gives Saints the lead in Tampa Bay - NFL.com",
      "score": 0.4,
      "source": "NFL.com",
@@ -1605,63 +1477,15 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92THlmZmQyQnZwX3hmc2Vua1VMTU9NTXpwa01BN0lpU2FtTlRYc0VlZFBpOG1xR1lWSkctWV9CQlNhWlkyNVRjdlp4VU0xZ0pIcUtQa0pWNFdGc0xoN1Q1ak1ibG9kZ3dWSnVYbDN2WQ?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T19:58:00+00:00"
-    },
-    {
-     "title": "Vita Vea Sacks Spencer Rattler Against Saints - Peradaban.id",
-     "score": -0.15,
-     "source": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pMjY5S3NBM0UxY0VFVmZLdjlJbkc0ZWRhQmo0TldZYVdsUm13WjZDaXhoOUZoSGU4RU5WMElsbktPMFVmV1M1bmhlTEJsTmx1WTVSeDVMekh3ZFhWZE5lYUtMZw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T19:50:00+00:00"
-    },
-    {
-     "title": "Vita Vea Sacks Spencer Rattler in Buccaneers Saints Clash - Demokratis.co.id",
-     "score": -0.15,
-     "source": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCcGlSdXJaVzltS09FazlPZnBmV0puMjc1UmRPaFVCa2pSSnd0dERsc3pZSEt0bklxVFBxMnNtSVNTVjJBZ2xjb0U0cmxJOUVyU053QWZxMW0xOVhhRVI1ZGFTTjhqY3lPMVE?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T19:48:00+00:00"
-    },
-    {
-     "title": "Spencer Rattler receives his own pass off of David Walker's deflection - NFL.com",
-     "score": 0.05,
-     "source": "NFL.com",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdTEwUVplWTRtbjY4QjNlT0tkRVpWZVQxQkZacm5WTWtxaU1ZaktxWHJHY25VOTBGT210THJDd0lZcUd2WEdJSkpWYUhnS0pUUEZLMmtZVmhjUkFlVnlKYTRVd1ZKdXpKVVJWVXpSOG5qNmdfN2JKQjVXcWptVkZsTFdHWlBseEJxVV84TDEwbFZNVUY0ZGpzM0hTNUVhUQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T19:09:59+00:00"
-    },
-    {
-     "title": "Kedon Slovis or Spencer Rattler: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkZpYVVkb2pUOXQyWVFFWHpjUnlDazl4YnFIcUMxMU9YaUwtcVIydGt5WWdfbnAwUWNiMjFXQUNCaTh3SXpOX0JMR2NXVFkyNGx0Q2hfY1A2Mnh2a1lKTzFxMkcyaVU5R0Q5b2ZfTks0SlVzUUNITV96d3JuOC1pUzBlaU13NW1NLWlaRkZLaHpwQjA2Tmlaa1lyNHlGcWQtZjlwWkdwMThZM09xMjVpLTMwblR6Zw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T18:02:37+00:00"
-    },
-    {
-     "title": "Spencer Rattler risks starting his career 1-16, only the third QB to do that since 1950 - NBC Sports",
-     "score": -0.15,
-     "source": "NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaVhFRGZPdVE1aWdYWGN4bDI0NVdsQVpQbXdZTzRXUFBVY1R5WnJnQU1lUmNqb0wxZmNDa2F3UFkxbDF3TmVmNG1Hczd0VFh1YzJBb2lRMi1OMm5uNFpTR3hZOWJCV2tfb0JNTGQ3bXlEMnN0a1ZtSW82XzkwRGFrTVFzUlJ1Q195blQtU29SNE1CMmpicEU2eVpackgxOGppLTNWY1ZSWjdNSDRuQ2Jad0xHMmQ2ZXBzQzRpRU5jS2M3bnZLMGdtWTFFN1ROX0RTdmx1Yy1wdXF6cENLRjBXbW9n?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T17:28:55+00:00"
-    },
-    {
-     "title": "Who Should I Start for Week 15? Kirk Cousins, Spencer Rattler, Baker Mayfield, Jayden Daniels, Bryce Young, J.J. McCarthy, Malik Willis, Fernando Mendoza, Jacoby Brissett, Quinn Ewers - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZkhqWFpiNUdZZFpsNDEyeDE1cmVRVlVOSldQdEwtZGJnTVl3ZV84SnhiYmppZmFVb0g2VF81NjV1MnpIaGpDVy01TGZaT3U1c19xYW1aM2JhVGl4Rm52YlJlOVlNeG81Y2dqdVU1QmFVZC1mODRDUmhHaUhvdC1ZY19ocWxLeGR6WVB3MzZHT2hTQU5SbDliRUxXcUhrVzg5MjdaeEkwZnpxRC1TdGhFd3h5VUh5TUMwdTF6azJSdWozaEdrc1RpcExPSDczazQ0WGc2dHE0aWtZUG9CWjZfdUVGTTZVa25UV1JzeUVMNFJtX2NnYzVoRkloc1N5MlhIdURodld5ZHBldk4wWVcwblhBNHpic3ZFX3JvdkxXRFlTRmZyWkhwT2FCX19GMDAt?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T12:46:59+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 0.82,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.003,
+   "mult_sentiment": 1.009,
    "base": 17.555,
-   "adj": 14.44,
-   "trending_adds": 45216,
+   "adj": 14.52,
+   "trending_adds": 43424,
    "slot": null,
    "notes": [],
    "matchup_grade": "F",
@@ -1690,7 +1514,7 @@
    "def_ratio": 1.28,
    "implied": 23.0,
    "weather": null,
-   "sentiment": 0.114,
+   "sentiment": 0.115,
    "n_articles": 15,
    "headlines": [
     [
@@ -1727,6 +1551,14 @@
      "published": "2026-12-21T11:03:33+00:00"
     },
     {
+     "title": "Colts sign kicker Spencer Shrader to contract extension - NewsBreak: Local News & Alerts",
+     "score": 0.15,
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmNHSUJHWkFlR0dIZHlfTndzMXc4ZENjVXNWYUs1b0pDYzB6aFRCUWNqMjlIdjBwMHcyd0wxZm5nYXREUVdWWjdJRjNLYUU4QlUtRDVuZFpOU3BMV0s4emRNbVJ5MEczekc0b0lqZTVydmpWanZWUnY4TV9CbzhIOTNtZkphSm45QjNIWWFnS190eTZBckFzV2h1OGtmR2k3UmQ1V19qZGROX01SdGJXRA?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T08:08:28+00:00"
+    },
+    {
      "title": "Colts Extend Spencer Shrader After Record Setting Season - cwibc.co.id",
      "score": 0.3,
      "source": "cwibc.co.id",
@@ -1751,20 +1583,20 @@
      "published": "2026-12-20T15:25:23+00:00"
     },
     {
-     "title": "Myles Price or Spencer Shrader: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFBaZUZZUWhWamNENGVTc2RsVmhDLVlUaTRVbE5oOHNwNFJnVnJqYzg3X1p0cEU0WS1nbDZXMFpINHdES29LX3IwejhlbmxRQVRlVlZWNXgyTmZuTGdqYUVPSGZRNzlkb014cXZqNjhCMXlldG90V3JIa3B1cUlCN2xwMHVlTVh0M1ZYTnBGa1M3OVZDYmU2bjZ4dnlEeG12SzNPcjkwcERaQlQ4X0xPdGVFRGY?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T12:12:03+00:00"
-    },
-    {
      "title": "Indianapolis Colts Lock Up Spencer Shrader to 3-Year Extension - Yahoo Sports",
      "score": 0.15,
      "source": "Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSllxbkhIQ2tQblFod1l6b0wzVlJwSjNXTXN6ZzRIbks0U0ZhcmNfVmIxRXV0V2VfODZPWVdYejItRUMyMGN2cDJNOUw0NGxSc2pPMlBaQy1FX0g4aGNMbmhFOXFrMnNpdzh5RkZDaThjeWRGWGR4c0VQZEVqLUpyR29sYjdfb0R5YWpVMW1uVUktUUN2UlBJ?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T10:18:39+00:00"
+    },
+    {
+     "title": "Josh Johnson or Spencer Shrader: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMlNMeGQwdWlpcnlUYXBfTXZ1dEd6SFpvRHVNYTJTY21lNlVzZkZXZnZJMDU1cERKMlNGekRfbnltYVBVMGVkR05oNFVkX05uX1MtWGg1U0hyWEs5cGlzd0M2Y1BSdno4V0ZTYmZJdnF3S1N6OFZpV0U5NkJOZ0w2Y2JjdXVaNEFKejFGcS01WXV0a2FHc0hYQzFLS1NXWDZZV1NsZ054cDBsMlh1Z2diMkpPNnpVUQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T08:47:59+00:00"
     },
     {
      "title": "Colts sign kicker Spencer Shrader to a 3-year extension - IndyStar",
@@ -1775,6 +1607,14 @@
      "published": "2026-12-19T21:59:05+00:00"
     },
     {
+     "title": "Colts sign Spencer Shrader to contract extension - NewsBreak: Local News & Alerts",
+     "score": 0.15,
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMG5qNERldEtXS2Q0UFFrWFFWMEEyYVI1NG1RWHVkcjllamdnbzJKS0l2SGlSLTRuUVV3UnFtQXp1SEwyYmZ0Sy01Sjhud2Q2WWVmUnY5R01WQWdwclR1cDdfdURTM1ZOVWxjVkViNGlSbGtuWGJIZUFaMXp1a0ltYVgxbEFLNEVnV3BBSGo0dTRiVERlcXBfRHhnbU5CVzBqbHZUdnowWThLOWtmT3VKYUNveHY?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T20:58:43+00:00"
+    },
+    {
      "title": "Spencer Shrader Signs Colts Extension After Tying NFL Lead In Long-Range Field Goals - NDTV Sports",
      "score": 0.15,
      "source": "NDTV Sports",
@@ -1783,20 +1623,20 @@
      "published": "2026-12-19T20:41:31+00:00"
     },
     {
+     "title": "Colts sign kicker Spencer Shrader - NewsBreak: Local News & Alerts",
+     "score": 0.1,
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWRFZG1zZXNwWGN6RmZrV3BMOGNGSldlNGRTZGFzbllMSUZKVy1KTjlTRTRiWmI4VFFjbVdRa2xwdktHeUVpY3d1a244bzFWdC1UYW1lNUJKVFAzaGt4Q3lST0ZkaHZUZ2FUV0FzX2Rjdm1DMUdaTndrTmZNN1FTT2U2U2xRa1plY0o2cTBYenhWeDJ3WUJWeEc5VWxHN0F1?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T20:32:38+00:00"
+    },
+    {
      "title": "Colts Award Spencer Shrader With Well-Deserved Contract Extension - Sports Illustrated",
      "score": 0.15,
      "source": "Sports Illustrated",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NUNVllVGppZFJJSGF6OEUxdFRmcHd6X1ZOMW9VckFxVGE1WkdCamZIMVQ5TlVyVGhvcVgwY2xDcGMtVWdOVklSc2hOaHBWbzRYUkd2THZCclBuTE9BUU13VjRfai02eGxtSFpiSmk1czFac2FlRFZQZjlENVZiYU16RlJDalRHYkZQRjlELUNhdXV1RDZNWFV3?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T20:11:55+00:00"
-    },
-    {
-     "title": "Colts sign kicker Spencer Shrader - NewsBreak: Local News & Alerts",
-     "score": 0.1,
-     "source": "NewsBreak: Local News & Alerts",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWRFZG1zZXNwWGN6RmZrV3BMOGNGSldlNGRTZGFzbllMSUZKVy1KTjlTRTRiWmI4VFFjbVdRa2xwdktHeUVpY3d1a244bzFWdC1UYW1lNUJKVFAzaGt4Q3lST0ZkaHZUZ2FUV0FzX2Rjdm1DMUdaTndrTmZNN1FTT2U2U2xRa1plY0o2cTBYenhWeDJ3WUJWeEc5VWxHN0F1?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T19:48:13+00:00"
     },
     {
      "title": "Spencer Shrader Week 15 Outlook for Fantasy Football (2026) - RotoBaller",
@@ -1813,22 +1653,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRW0zV0JUN0xnRktITDBjUjFod19CYnhRMUNBX1JEajVXajFIanhqTUswVkVkR3kyRGNVWmIyNmJkWUpvd1UzcFZvNXRPSjBHSnB0SjUtbXZvZ3V6X3lCOUh4ZnF2dlB0UWgxcGhWNHJrSk95Q0FoT19sWVVWSDFhSk5jTEMxUmdLYVRyRFM3d1ZWOUFxYzRuNjVsZjVvUG8?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T18:57:00+00:00"
-    },
-    {
-     "title": "Colts sign kicker Spencer Shrader to contract extension - NBC Sports",
-     "score": 0.15,
-     "source": "NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN3NTenhsUnZxV2lGdHNSaFZNdzBYTWo5N0twTVpwUmNVeE1YSU40a1ZnNXFZNnFIZzViSkotdEU0aktKaEJIZ2FZQS13NjRJOWxUTlBLUnlWVHlRdWV3U2RxTkQyM1NFY241RGdsc2lkN1FkakZLbEZGY1FjdmxybkJSbUxISUdpdXNJVkliVGF4bm9SaFJlVFF5NUZoWkRRcnFKT1BIU3RHXy15M0FqWkRYOVRwWHFy?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T18:40:40+00:00"
-    },
-    {
-     "title": "Spencer Shrader Gets contract extension with Indianapolis - Fantasy Footballers Podcast",
-     "score": 0.15,
-     "source": "Fantasy Footballers Podcast",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLS1lSXlIZkJTTnZ2b1BrT0ZHMnJhRk1RNzhfa0hvckpLMTIwVXY5TW9PMWNHbG9iTDYwcjJ5dy1CWFJCQU1FOUdyOFlSdXRIdkFDRWdRQ2pkcWNOeERlYzdmWFYxbXhOZ2lhX3gwWmRWNkNqcy1hbmlPc3JyQlg3X2VicWN1V19uQ0pjQ3ZETzZEVDIxMFhaM2NYVXVWZk5kcjdEYU1WYzJLRTZ0?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T18:22:48+00:00"
     }
    ],
    "mult_injury": 1.0,
@@ -2013,7 +1837,7 @@
    "mult_sentiment": 1.016,
    "base": 9.959999999999999,
    "adj": 11.67,
-   "trending_adds": 346064,
+   "trending_adds": 320108,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -2042,7 +1866,7 @@
    "def_ratio": 1.06,
    "implied": 25.5,
    "weather": "Indoors",
-   "sentiment": 0.154,
+   "sentiment": 0.181,
    "n_articles": 15,
    "headlines": [
     [
@@ -2056,9 +1880,9 @@
      "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMGRJUTBVSW9Hd0MyMGw5TTA5WWQyLXRnSXloOFVaSFljYUNRd0U1ZDZOUGRGMkNSWnFEeUVNcGdBb0FmMUQ1Ti1xVDU5VHVuOF9mbUx5Z3dDc1VlMkpiTVlZaG1FV3FWSEhrVWxfMC1RaTRKd014Vkptb3ZfQ1pHYkx0ekx6UzVpRzc1SGgxYXRNT2FMY2pZeVV5Rm4weVZOd3NTanlB?oc=5"
     ],
     [
-     "Live on NBC: Kirk Cousins finds Jordan Addison on flea-flicker TD for Vikings - ESPN",
-     0.3,
-     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CTHBDbGQ4cE1lVEtQSENpTGtWdTFpbTdDVFpENU9jeWJZYl85OTNoZm1qc2U5cWxSLTRvWmJsQ2xtS2t1S0p5R1FnRFpFNFhudG9ObnZUUWk?oc=5"
+     "Trick plays fuel big night for Jordan Addison - Yahoo Sports",
+     0.5,
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3hoMmxxem5PN2s1OE1hY0QyalVCcVBHRVd2LTJQRmtfU1lKaXlxRlRLZGhUelFPMmxOTG5qYUpoQ2tabG9nZ3N0a1M3VmhoeTNEM0h4R0c4XzRKTlVxazRqSWFVNWlPSWl5SExXd0h6cWMwbVRZY0RrSWpWRERlcm50cmJRdw?oc=5"
     ]
    ],
    "articles": [
@@ -2101,6 +1925,14 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMGRJUTBVSW9Hd0MyMGw5TTA5WWQyLXRnSXloOFVaSFljYUNRd0U1ZDZOUGRGMkNSWnFEeUVNcGdBb0FmMUQ1Ti1xVDU5VHVuOF9mbUx5Z3dDc1VlMkpiTVlZaG1FV3FWSEhrVWxfMC1RaTRKd014Vkptb3ZfQ1pHYkx0ekx6UzVpRzc1SGgxYXRNT2FMY2pZeVV5Rm4weVZOd3NTanlB?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T08:38:24+00:00"
+    },
+    {
+     "title": "Trick plays fuel big night for Jordan Addison - Yahoo Sports",
+     "score": 0.5,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3hoMmxxem5PN2s1OE1hY0QyalVCcVBHRVd2LTJQRmtfU1lKaXlxRlRLZGhUelFPMmxOTG5qYUpoQ2tabG9nZ3N0a1M3VmhoeTNEM0h4R0c4XzRKTlVxazRqSWFVNWlPSWl5SExXd0h6cWMwbVRZY0RrSWpWRERlcm50cmJRdw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T07:38:00+00:00"
     },
     {
      "title": "Live on NBC: Kirk Cousins finds Jordan Addison on flea-flicker TD for Vikings - ESPN",
@@ -2173,23 +2005,15 @@
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWXhHaW5ORFJjU3NmczlZN0hkeFJXdkpNSmFmd1NEWVAtZWZDQmM2d2VKSzF2WF80eGtSX0ZYaklnTDUtWVBTODBGMlFfOERmVU9hVTVHZmVpbEF6U0dqQlRMOUptc2FqNVhLeEtpWGdFQ0p4N29IQU5oemNtQWpvaTM5NWpfaTFoWUZqbGQtT2dOWXV6cXZrRjZ6ZlVpYlpCcEhmVUZnMmJiWkZPQmM2MWVoVWtYYnFE?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T03:10:23+00:00"
-    },
-    {
-     "title": "Lions vs Vikings Player Props for Jahmyr Gibbs, Jordan Addison, T.J. Hockenson - Yahoo Sports",
-     "score": 0.0,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWVR1Ul9uUmYyclR3OEtZR3BqSjVTYzRVQW9TSTdqeEg3blpDVThSNXJEbVBxNDE3QkVlaEpnTEtfOERMX0hBX05sTXRtV09IR0YxRGxBNHU5WWg3bWVaLVVXcFZLU2dpZHotVHdMRE9fYXJ3cXZPSlhfWVFSSGlfbGZlMFJGdm0xeEJMd0Z2WQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T03:00:00+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 1.092,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.012,
+   "mult_sentiment": 1.014,
    "base": 9.617999999999999,
-   "adj": 10.63,
-   "trending_adds": 63531,
+   "adj": 10.65,
+   "trending_adds": 70299,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -2218,17 +2042,114 @@
    "def_ratio": 1.2,
    "implied": 28.0,
    "weather": "Indoors",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
+   "sentiment": 0.053,
+   "n_articles": 10,
+   "headlines": [
+    [
+     "McManus Leads Week 15 Fantasy Kicker Streaming Options - Demokratis.co.id",
+     0.5,
+     "https://news.google.com/rss/articles/CBMiakFVX3lxTFAycVJTamVIZjA2WjE4by1FWHpKWGI4TGpFSEZ5WWRhaEtsdUwzVEhDUjYwd25sRTlWWWFSd0s5bUc4V0R4YmwyTld6RXNJNW5qamM5UHFsaENmM2xvVFo3QlMtSVYwVkdYY1E?oc=5"
+    ],
+    [
+     "Rams Kicker Brandon McManus Gains Week 15 Fantasy Appeal - cwibc.co.id",
+     0.4,
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45aDh1dVg2SGM3QWxTdUNMYlZUejFJZ2hQdGJwZnhualVMektZMllhbGl6Z3loUWFCakdFc2lPc0hqNm9KWk45QnZ4NDNKUGZwTFR2eV9PN2lTTVdycHRwWWhYMA?oc=5"
+    ],
+    [
+     "Brandon McManus makes lone field goal in Week 15 - FantasyPros",
+     -0.15,
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGhiYkdoejMyTXlvQUhxUHZNeHhoTnVyTG5TMUNGRGpCU0xyc0JjUFFub1hOSzRwb2d5eGRoYWNCTzEtUGRxdFBSeVpjNXFFSDNxWlhmY1dvOEF2UktTQVBPYkd3QXNQUFJuS3lxUy1OdE5iYlBPdmNaUDVSR2NNS1lHc2kyUnFKWmx4RFN2RlAzdUtvdXJvZdIBngFBVV95cUxQeklNYm1QY21heElxRnRTaTVTWlFaU2Q4dnF3Zk9KOUlfMl9mZW1RVXdqYkdrYzJMbEhvdDQzcENOenJ1NDFyRldIbk1WTXBRZWMzOUtSTktNTkNmRGJtbzdsWWZKdGNxbmFKQ0ZMemt0Q3pZRUtUcFBpRW5qczh5LVY2ZkhwcFNZUWlPS3gzb0x0c0xxbmFKZ2lVWHptQQ?oc=5"
+    ]
+   ],
+   "articles": [
+    {
+     "title": "Brandon McManus makes lone field goal in Week 15 - FantasyPros",
+     "score": -0.15,
+     "source": "FantasyPros",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGhiYkdoejMyTXlvQUhxUHZNeHhoTnVyTG5TMUNGRGpCU0xyc0JjUFFub1hOSzRwb2d5eGRoYWNCTzEtUGRxdFBSeVpjNXFFSDNxWlhmY1dvOEF2UktTQVBPYkd3QXNQUFJuS3lxUy1OdE5iYlBPdmNaUDVSR2NNS1lHc2kyUnFKWmx4RFN2RlAzdUtvdXJvZdIBngFBVV95cUxQeklNYm1QY21heElxRnRTaTVTWlFaU2Q4dnF3Zk9KOUlfMl9mZW1RVXdqYkdrYzJMbEhvdDQzcENOenJ1NDFyRldIbk1WTXBRZWMzOUtSTktNTkNmRGJtbzdsWWZKdGNxbmFKQ0ZMemt0Q3pZRUtUcFBpRW5qczh5LVY2ZkhwcFNZUWlPS3gzb0x0c0xxbmFKZ2lVWHptQQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T08:38:32+00:00"
+    },
+    {
+     "title": "Brandon McManus or Cade York or Jason Sanders or Will Reichard: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQVJaS2lwM2hHX1ZWVWthSlVDb0J3TTBGaEZtQUxVeXNCdmZZQ044dzhDSndjaWNuZ3VfdU5tOFZYQ3M0bE54Qm5jNHd5SERCZ2dUbm04OVJqbzdSWGZlQVd0T1daVy1iUW53d1FVVW5tYm1zNEM5QXVQUTVncXBVZVgtamxabGhCMW43ZXZGY21LUEludGl5aE5QVzVTUy10dnNLQmhYd0dWY2pCajFqOVl0N3YxZl91RmlkSExab1k4R2ZwN3N5cS1IOE1OWTlGVWpxNDhyYw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T03:55:59+00:00"
+    },
+    {
+     "title": "Brandon McManus or Drew Stevens: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmh6NXJkRE5GX2I1MmJnUmgzaTJBYzg0c2M0V29lSENnU0laMjQ3VEthU0dHczVhcEo0dFJfazlhLWFVXzkyM0xGNmt3c0o4MG9YREtyR0RQYmM3QkloTGpydFdPWjc0X2p2cHp6QVBCU1FkS3o5MlItSUw3RWYwcFJ4TnprS2FzMDdZQzNBbkhROGhlUlc4WDg3ZDg2aGxLSDVpeXd0YU42aHUwSENBQUttTjBwZw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T21:06:45+00:00"
+    },
+    {
+     "title": "McManus Leads Week 15 Fantasy Kicker Streaming Options - Demokratis.co.id",
+     "score": 0.5,
+     "source": "Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAycVJTamVIZjA2WjE4by1FWHpKWGI4TGpFSEZ5WWRhaEtsdUwzVEhDUjYwd25sRTlWWWFSd0s5bUc4V0R4YmwyTld6RXNJNW5qamM5UHFsaENmM2xvVFo3QlMtSVYwVkdYY1E?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T13:55:34+00:00"
+    },
+    {
+     "title": "Rams Kicker Brandon McManus Gains Week 15 Fantasy Appeal - cwibc.co.id",
+     "score": 0.4,
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45aDh1dVg2SGM3QWxTdUNMYlZUejFJZ2hQdGJwZnhualVMektZMllhbGl6Z3loUWFCakdFc2lPc0hqNm9KWk45QnZ4NDNKUGZwTFR2eV9PN2lTTVdycHRwWWhYMA?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T13:49:34+00:00"
+    },
+    {
+     "title": "Brandon McManus or Marvin Mims Jr.: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWY4M1lOaS1hV09LUmxFYV9udVhkcmxSWEQ2NlhyMnp6Yk1hVDNYT002NGJiYmoxdVJIb1B4azZjZ1dBZ0lGV0lVeUkzSEg1M3kyWTJETThxVDhVLTcyMWxMa2dPaUNiS2R1UzdaNzZsRWtGZ1U1aWh4d0VZUS15S1V5NDMta0Q3ZEtYb01sQnpBemxQT09nWmg5Ymx6Rk5DYUllS2k2UjB4b3ozXzNCVmxiOEdKcmc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T10:02:31+00:00"
+    },
+    {
+     "title": "Brandon McManus or J. Michael Sturdivant: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTNpT3lyd3hSVEYwdjJVNUZfcTZ5c3JSTTVPV1lBNHpuS2lNVnZNcG9rdWpScGNKbUJiOGFSNHZMMXdDb3FfWnBaS21kSGRWd004MUFNQm1iQlZwS29nWEh1NjU2RU04WERkRHBNSmx5SmdRS2hnNEg4WE9FZDZ1eER0ZlkwcXR6Y3dXUHZIT3E2aml5bjlfeXpEYVFrQl9vVkVkdmQtUFlqOGJvQUtWeXYxSmctdlhMcnBpUXMyVQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-18T22:17:22+00:00"
+    },
+    {
+     "title": "Brandon McManus Week 15 Outlook for Fantasy Football (2026) - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWNDLU5OVnFJS1FZbVp0RjBteU1mY2VuelFidm40S0MzVHVxSDhIeFI3ZlE5alcwRjF5aXBYbHpLZlNHZzRPRW1RSjU2WThmSk41cDBIZlBneWJSdnZBa011MHdLZmk3MkZFaDVoTnR2WmdjdS1DeUVGaDNKdHUwRVZQbThqVmxNTGdpQjMzYndRUW1LRGtIaEJERmw5ZjZCa1VFN0c5aVdXMW80eFJKT1p3?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-18T21:20:19+00:00"
+    },
+    {
+     "title": "Ben Sauls or Brandon McManus: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEJDRHU2dUhxbHY3Ql9HRmZuVWhNLVhZMHVkeEo0c3ZzdGh1em1JdHdNOXVaQlFWYmJkbjl5YXRBVGhEUUowUXo5WktURFdpd1JZSVhjVzVsem9ETk5jdjBFZGJhbG1SeDY3aFZUSjVBOFdndWIwMjFlSnFyNmNkYnlUcUpoOHAtVGNLOWllV0M2NS1JQU9hR0FiRnE3UjAyNWkwVWJ4LThlVEJSRUsyNUFn?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-18T10:53:44+00:00"
+    },
+    {
+     "title": "Brandon McManus or Tyler Warren: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1BQYjFwN2tiRVV6a2Z5V0hlMlBjeGVuNldKVUZ4a1Q5TEt1MkxNWk1kQjVqclh4LWNUdF9mSnFfSEliTng5MU9WSXdJczVWY1I5MVB5aGI5RHhJOEYyREFmZHNZYTAwazNvYUV1Zm9xRW85TXdYUk9GaTR3UUFzTzZMVFFGcjRPMHZGQ083NXNIdEVZbDBpZk4yWEVWR2lUQTFGLWtnQ1pIemNUVGFtTnluUEhDZw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-16T21:13:29+00:00"
+    }
+   ],
    "mult_injury": 1.0,
    "mult_matchup": 1.2,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
+   "mult_sentiment": 1.004,
    "base": 8.69,
-   "adj": 10.43,
-   "trending_adds": 101392,
+   "adj": 10.47,
+   "trending_adds": 93528,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2267,7 +2188,7 @@
    "mult_sentiment": 1.0,
    "base": 9.835,
    "adj": 10.11,
-   "trending_adds": 58230,
+   "trending_adds": 46980,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -2384,7 +2305,7 @@
    "mult_sentiment": 1.0,
    "base": 10.904,
    "adj": 9.66,
-   "trending_adds": 35976,
+   "trending_adds": 29952,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -2501,7 +2422,7 @@
    "mult_sentiment": 1.0,
    "base": 10.283,
    "adj": 9.23,
-   "trending_adds": 55503,
+   "trending_adds": 42408,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -2579,7 +2500,7 @@
    "mult_sentiment": 1.0,
    "base": 8.299999999999999,
    "adj": 8.89,
-   "trending_adds": 21540,
+   "trending_adds": 0,
    "slot": null,
    "notes": [],
    "matchup_grade": "-",
@@ -2657,7 +2578,7 @@
    "mult_sentiment": 1.0,
    "base": 9.104,
    "adj": 8.79,
-   "trending_adds": 37051,
+   "trending_adds": 40817,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -2813,7 +2734,7 @@
    "mult_sentiment": 1.0,
    "base": 7.093999999999999,
    "adj": 8.38,
-   "trending_adds": 24840,
+   "trending_adds": 25160,
    "slot": null,
    "notes": [],
    "matchup_grade": "A",
@@ -2852,7 +2773,7 @@
    "mult_sentiment": 1.0,
    "base": 7.814,
    "adj": 8.32,
-   "trending_adds": 48177,
+   "trending_adds": 42552,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -2891,7 +2812,7 @@
    "mult_sentiment": 1.0,
    "base": 8.51,
    "adj": 8.31,
-   "trending_adds": 29505,
+   "trending_adds": 28755,
    "slot": null,
    "notes": [],
    "matchup_grade": "F",
@@ -2930,7 +2851,7 @@
    "mult_sentiment": 1.0,
    "base": 8.059000000000001,
    "adj": 8.24,
-   "trending_adds": 99300,
+   "trending_adds": 116808,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -3054,6 +2975,45 @@
    "ros_value": 8.07,
    "group": "candidate"
   },
+  "12520": {
+   "player_id": "12520",
+   "name": "Xavier Restrepo",
+   "position": "WR",
+   "team": "TEN",
+   "opp": "IND",
+   "is_home": true,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 7.31,
+   "recent_avg": 6.5,
+   "recent_games": 3,
+   "usage_pts": 8.55,
+   "targets_avg": 4.7,
+   "carries_avg": 0.0,
+   "recent_form": 8.04,
+   "def_rank": 13,
+   "def_teams": 32,
+   "def_ratio": 0.97,
+   "implied": 24.5,
+   "weather": null,
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 1.0,
+   "mult_matchup": 1.023,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 7.528999999999998,
+   "adj": 7.7,
+   "trending_adds": 19702,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "C",
+   "ros_value": 6.9,
+   "group": "candidate"
+  },
   "IND": {
    "player_id": "IND",
    "name": "Indianapolis Colts",
@@ -3164,7 +3124,7 @@
    "mult_sentiment": 1.0,
    "base": 7.020999999999999,
    "adj": 7.48,
-   "trending_adds": 29988,
+   "trending_adds": 31296,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -3242,7 +3202,7 @@
    "mult_sentiment": 1.0,
    "base": 7.055999999999999,
    "adj": 7.41,
-   "trending_adds": 417087,
+   "trending_adds": 419346,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -3281,7 +3241,7 @@
    "mult_sentiment": 1.0,
    "base": 7.067,
    "adj": 7.23,
-   "trending_adds": 98455,
+   "trending_adds": 113099,
    "slot": null,
    "notes": [],
    "matchup_grade": "C",
@@ -3337,7 +3297,7 @@
    "on_bye": false,
    "injury_status": null,
    "injury_detail": null,
-   "proj": 8.28,
+   "proj": 7.98,
    "recent_avg": 6.0,
    "recent_games": 3,
    "usage_pts": null,
@@ -3348,22 +3308,22 @@
    "def_teams": 32,
    "def_ratio": 0.92,
    "implied": 23.5,
-   "weather": "55F, wind 20mph",
+   "weather": null,
    "sentiment": 0.0,
    "n_articles": 0,
    "headlines": [],
    "articles": [],
    "mult_injury": 1.0,
    "mult_matchup": 0.976,
-   "mult_weather": 0.94,
+   "mult_weather": 1.0,
    "mult_sentiment": 1.0,
-   "base": 7.595999999999999,
-   "adj": 6.97,
-   "trending_adds": 36900,
+   "base": 7.386,
+   "adj": 7.21,
+   "trending_adds": 36912,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
-   "ros_value": 7.14,
+   "ros_value": 6.99,
    "group": "candidate"
   },
   "NYG": {
@@ -3554,7 +3514,7 @@
    "mult_sentiment": 1.0,
    "base": 8.032,
    "adj": 6.1,
-   "trending_adds": 26451,
+   "trending_adds": 24624,
    "slot": null,
    "notes": [
     "Questionable (Concussion)"
@@ -3673,7 +3633,7 @@
    "mult_sentiment": 1.0,
    "base": 5.87,
    "adj": 5.9,
-   "trending_adds": 47856,
+   "trending_adds": 42280,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
@@ -3751,7 +3711,7 @@
    "mult_sentiment": 1.0,
    "base": 6.047000000000001,
    "adj": 5.68,
-   "trending_adds": 50436,
+   "trending_adds": 55044,
    "slot": null,
    "notes": [],
    "matchup_grade": "-",
@@ -4065,7 +4025,7 @@
    "mult_sentiment": 1.0,
    "base": 4.276999999999999,
    "adj": 4.07,
-   "trending_adds": 99250,
+   "trending_adds": 114295,
    "slot": null,
    "notes": [],
    "matchup_grade": "-",
@@ -4104,7 +4064,7 @@
    "mult_sentiment": 1.0,
    "base": 2.849,
    "adj": 2.48,
-   "trending_adds": 136572,
+   "trending_adds": 167568,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -4143,7 +4103,7 @@
    "mult_sentiment": 1.0,
    "base": 0.23399999999999999,
    "adj": 0.19,
-   "trending_adds": 19408,
+   "trending_adds": 22608,
    "slot": null,
    "notes": [],
    "matchup_grade": "F",
@@ -4182,11 +4142,52 @@
    "mult_sentiment": 1.0,
    "base": 0.0,
    "adj": 0.0,
-   "trending_adds": 54000,
+   "trending_adds": 78940,
    "slot": null,
    "notes": [],
    "matchup_grade": "B",
    "ros_value": 0.0,
+   "group": "candidate"
+  },
+  "4972": {
+   "player_id": "4972",
+   "name": "Mason Rudolph",
+   "position": "QB",
+   "team": "PIT",
+   "opp": "BAL",
+   "is_home": true,
+   "on_bye": false,
+   "injury_status": "Out",
+   "injury_detail": "Hamstring",
+   "proj": 16.31,
+   "recent_avg": 13.92,
+   "recent_games": 3,
+   "usage_pts": null,
+   "targets_avg": null,
+   "carries_avg": null,
+   "recent_form": 13.92,
+   "def_rank": 25,
+   "def_teams": 32,
+   "def_ratio": 1.14,
+   "implied": 21.0,
+   "weather": null,
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 0.0,
+   "mult_matchup": 1.029,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 15.592999999999998,
+   "adj": 0.0,
+   "trending_adds": 0,
+   "slot": null,
+   "notes": [
+    "Out (Hamstring)"
+   ],
+   "matchup_grade": "B",
+   "ros_value": 15.11,
    "group": "candidate"
   },
   "8161": {
@@ -4250,18 +4251,18 @@
    "def_ratio": 0.67,
    "implied": 14.5,
    "weather": null,
-   "sentiment": -0.467,
+   "sentiment": -0.409,
    "n_articles": 15,
    "headlines": [
+    [
+     "Eagles QB Joe Milton could be done for season after injury diagnosis - Yahoo Sports",
+     -0.9,
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb29UeFRDSndXRS1PcDdPWjFHR2l4XzM4V3dGLXM2S3Q4QlgtcEw0RWVRQ3J6b1Y1b1pqZ09YY3otSTBrUExOOHBlb1BEd2hCZGQ4dkVSX2J3akFIZ0N4Qm5PYjZMcmNON0NMZDNZUXZEVEY2N2tINTRjYVNyd3ZoNGRDdmh4Zw?oc=5"
+    ],
     [
      "Eagles QB Joe Milton could be done for season after injury diagnosis - NJ.com",
      -0.9,
      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDNEdmRvWko4MnNza3o3SnZoZDl5elFSQVNLUGk2UmlxWmlFY3lhLWY3Z3VQLXVaZHNsOUNfdUV5bl9Xd25sd2gxS3QtYVhDVVNzYTlYV0RyVDJvcTNDdWkwX1d5cm1jcS1jYzJWTEZjOVU5TFF1Q013emhEZnVuRFdIOHg2NkhRbmZjR1FKREN2VGVONDlrYzJITWxvYS13elROcmFOb3ByRzJ4NUVlUWkxMUE?oc=5"
-    ],
-    [
-     "Reports: Eagles QB Joe Milton III (ankle) could miss rest of season - Sacramento Bee",
-     -0.85,
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ib3pOSHFOa2lGaWh6MjNWS19hRUdVaHljRFcwN1FwTnZBOXVYMUstMWJ4QllQM2gxci1xUTNMdzNpVl94OHQyVHpJNmtBdnJRRE1CUHJVYWk2VGlMY3lDLV9DZFlLQQ?oc=5"
     ],
     [
      "Fantasy Football Injury Update: Joe Milton III's Season in Jeopardy, Limits DeVonta Smith in Fantasy Playoffs - Sports Illustrated",
@@ -4271,20 +4272,20 @@
    ],
    "articles": [
     {
+     "title": "Joe Milton III Seen on scooter - Fantasy Footballers Podcast",
+     "score": -0.15,
+     "source": "Fantasy Footballers Podcast",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVhzdmRBb2Vsa2N0cjlQV184RmtObGd2Qy1WYngxUEZMMnNURUhTRHJtdmJYaGNYelRLR3o0OGVrRGpMSkNvbHl1bDNYY1lUV2VCanl2WE1WRy0yUmpGcUxZU3dncTRCUlRnS3NQaDNieUFOV2x3R1lONnRxR015SXJPMTQ3UUha?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:12:49+00:00"
+    },
+    {
      "title": "Eagles-Seahawks Film Review: Much more impressed with Joe Milton and players than the coaching staff",
      "score": 0.15,
      "source": "SB Nation",
      "link": "https://sports.yahoo.com/nfl/articles/eagles-seahawks-film-review-much-222318674.html",
      "scorer": "llm",
      "published": "2026-12-21T22:23:18+00:00"
-    },
-    {
-     "title": "Nick Sirianni declines to name Christmas Eve QB1 vs. Texans with Joe Milton banged up - Yahoo Sports",
-     "score": -0.5,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWkI2TFNvaXV6b3dHajRqcjlPNWtQYmhqSVZnM1h2bG5uLS03c2RVYm5GeXZ3NGh3OHZ1R1owS2x5aEd3T0RISTZkTjFYSWVGUFBOaVBEQjg5dnNhR0NiWUlaWmlLbngzbU03MTBtU3NhSTRjb1Y3bWFpcEJvNFZ3NmxSYjN0TnMzdlJvQTIyUU1JNHBW?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T21:45:10+00:00"
     },
     {
      "title": "Fantasy Football Injury Update: Joe Milton III's Season in Jeopardy, Limits DeVonta Smith in Fantasy Playoffs - Sports Illustrated",
@@ -4309,6 +4310,14 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRTRjN18yQ19nWmRHNWhhYjljemZlWFI3WXFqQmoxS1ozMGY3YVFTWUFBZnY2VlI2LU1PbXRNcFVaeXFyQllSaldEOW1oeFlzZDhlM3kybEFfaC1xS0otcHFBaTlPaXo3d2tlVFlIV1RCWE52OFJmanFCR2NWRFJSNlg0VXVHdDkxb1A0U1pKSy15bFN4WE1ZVEFvSEx3NVl1RloyZmRn?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T19:08:06+00:00"
+    },
+    {
+     "title": "Eagles QB Joe Milton could be done for season after injury diagnosis - Yahoo Sports",
+     "score": -0.9,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb29UeFRDSndXRS1PcDdPWjFHR2l4XzM4V3dGLXM2S3Q4QlgtcEw0RWVRQ3J6b1Y1b1pqZ09YY3otSTBrUExOOHBlb1BEd2hCZGQ4dkVSX2J3akFIZ0N4Qm5PYjZMcmNON0NMZDNZUXZEVEY2N2tINTRjYVNyd3ZoNGRDdmh4Zw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T16:47:58+00:00"
     },
     {
      "title": "Eagles QB Joe Milton could be done for season after injury diagnosis - NJ.com",
@@ -4359,6 +4368,14 @@
      "published": "2026-12-21T13:21:00+00:00"
     },
     {
+     "title": "Joe Milton III Stats 2026: Advanced Stats & Game Log - A to Z Sports",
+     "score": 0.0,
+     "source": "A to Z Sports",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4Um9yM2VUd1lKNWZpTlNLZE9KREl4QVRXNmp0dHdobVdLb3NHZHR2b0JPUzBXWEdDQkwwQXZ6ZjlkbmJqaVNrVkN1QjcyZDU2UFBVTG8wdDhOMm9KZVMwLXNENFlvaGM?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T13:02:00+00:00"
+    },
+    {
      "title": "Eagles QB Joe Milton Suffers High Ankle Sprain, Tanner McKee Expected to Start vs. Texans - Yahoo Sports",
      "score": -0.8,
      "source": "Yahoo Sports",
@@ -4373,30 +4390,14 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFByVGlMVlVfd3V4OXlwb1RmdExDNjNVbTJpQjdFLTVlSTBXdDRNRHdxdDlPU0NiQnk1MHZBakpGa210NndrcXpIZXZlbmptQ1JnTEx0bW1Zd0VZOWlfRy1KQVVSLTZiTU5hQkx6RHRyZlhaMTM5Q3JrMzVnN0Z3NlQ4T3ZoN3l3SlVjUlNpcWhta3VpeVI2N3hFX3JVVzkwTjd6MzQ4Zw?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T09:03:58+00:00"
-    },
-    {
-     "title": "Reports: Eagles QB Joe Milton III (ankle) could miss rest of season - Sacramento Bee",
-     "score": -0.85,
-     "source": "Sacramento Bee",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ib3pOSHFOa2lGaWh6MjNWS19hRUdVaHljRFcwN1FwTnZBOXVYMUstMWJ4QllQM2gxci1xUTNMdzNpVl94OHQyVHpJNmtBdnJRRE1CUHJVYWk2VGlMY3lDLV9DZFlLQQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T02:41:00+00:00"
-    },
-    {
-     "title": "Seahawks\u2019 Byron Murphy Sack Leaves Joe Milton\u2019s Season in Jeopardy - Yahoo Sports",
-     "score": -0.8,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYklyWmFMWk1pdmtjbzFzMDFTb1JQSzhpdWcySmI2N0FBVDNidElrS2EyUlFrZkZ3LVNJdU53U2xuaWs1d2xKUmQwd0tnWDVPNjd6TGtFSDVTUjVFMW9zTzBneVE4Rm00WTJVeWNqbHdEMHR2OGF0UkdxdGM1VTFNNUxhM0RXeV9qVmlYMHdQVQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T02:39:00+00:00"
     }
    ],
    "mult_injury": 0.85,
    "mult_matchup": 0.8,
    "mult_weather": 1.0,
-   "mult_sentiment": 0.963,
+   "mult_sentiment": 0.967,
    "base": 14.821000000000002,
-   "adj": 9.71,
+   "adj": 9.75,
    "trending_adds": 0,
    "slot": null,
    "notes": [
@@ -4428,7 +4429,7 @@
    "def_ratio": 1.25,
    "implied": 25.0,
    "weather": null,
-   "sentiment": -0.094,
+   "sentiment": -0.128,
    "n_articles": 15,
    "headlines": [
     [
@@ -4448,6 +4449,14 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Bucky Irving 'Doing better,' per coach - Fantasy Footballers Podcast",
+     "score": 0.15,
+     "source": "Fantasy Footballers Podcast",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXlDYTJSOWFFTHhrNXJpaWh2UXV2Y2NxelY2UXc4VEE0dzJDSDVPUTFZMmQxMDJYMTVTdjVkNU1aVkM4dzZfUjM4TFJBOF8wcWVPRUx5WUNQMmtmaVdfSkt5SWhrT2pIZ2g3eGZLZ2lRQzJralNsQmNvYUVsRV9uX0t1OVZKVUVLZmwtamF2RQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T23:40:00+00:00"
+    },
     {
      "title": "Bucky Irving 'Doing Better' After Return to Bucs amid NFL Retirement Speculation, Says Todd Bowles - Bleacher Report",
      "score": 0.15,
@@ -4481,28 +4490,12 @@
      "published": "2026-12-21T18:11:49+00:00"
     },
     {
-     "title": "Todd Bowles: Bucky Irving doing better, \"encouraging\" that he's back in Tampa",
-     "score": 0.15,
-     "source": "profootballtalk.nbcsports.com",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-bucky-irving-doing-better-encouraging-that-hes-back-in-tampa",
-     "scorer": "llm",
-     "published": "2026-12-21T18:09:59+00:00"
-    },
-    {
      "title": "NFL Injury Report, Week 16: Latest news, updates for Bijan Robinson, Bucky Irving, Trevor Lawrence and more players for fantasy football - Yahoo Sports",
      "score": 0.0,
      "source": "Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNb1pzUWUtTFFpMmk0UDllSXVwUFkzbTNHOEM0RmxibGdickZuWnUtTHNHZUJZTnRtMFI3ejFSaWhhbkhvN0ZRSjFNUGVJRUhZeUFKVUljWHhFVXNaMEdnQzJJOHRKRUx4b09icjV2cVJBWWtyb3ZrSWp3UjBrOG8yM1M5dWlxOFZlRXdMSGc1REdWM3FnODQwbVd3V19JS2xUMFRhYnVfSlJ2V0RaS1dsWGNpMVktSjNDa1VjcllhaXk4NTVJUVI0V2tKWlRQaXpka1pjUUFPejdHTVFzV2hjcS1Semo2OHYxeElKV1pHbjZsLU5DS29ZWUdhaEtpWlBCTDhRTWUtZnhGQjJKUXlWV1FESHVhZw?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T18:01:22+00:00"
-    },
-    {
-     "title": "Bucky Irving 'Doing better,' per coach - Fantasy Footballers Podcast",
-     "score": 0.15,
-     "source": "Fantasy Footballers Podcast",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXlDYTJSOWFFTHhrNXJpaWh2UXV2Y2NxelY2UXc4VEE0dzJDSDVPUTFZMmQxMDJYMTVTdjVkNU1aVkM4dzZfUjM4TFJBOF8wcWVPRUx5WUNQMmtmaVdfSkt5SWhrT2pIZ2g3eGZLZ2lRQzJralNsQmNvYUVsRV9uX0t1OVZKVUVLZmwtamF2RQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T18:00:37+00:00"
     },
     {
      "title": "Bucs RB Bucky Irving \u2018In Care of Mental Health Professionals\u2019: Report - Yahoo Sports",
@@ -4567,12 +4560,20 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzMU1tMWk3cDJ1bDJpdnZFWXYtZWdaekpRSG9Kc3JhUlFNZGYxSldPS2I2bm5BdzZHVmdGTWlVRU8wY09feVJIdzMtRElWUnZnY3dUUWUyODdNYi1XRlE?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T15:35:25+00:00"
+    },
+    {
+     "title": "Latest on Bucky Irving's Status, Return to Bucs Revealed in New NFL Rumors amid Ankle Injury - Bleacher Report",
+     "score": -0.5,
+     "source": "Bleacher Report",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd05CT0VmZFQ2d1ctRENZWld4aHN5b3VOdFFSVkVUM2E0U3VJX0lRNXotZG5iT3M2RmxjV0xZbDdpQjNtYkthR1hRSmpfT01HVVZRdmZpcjJMRFVMWGFJdV9xSnpJbUtZclJOSXp2c2JxSmZaazR0TDlkRWQtQmNLWF8tZ0FwZGtMRDBBdUViNUxWRVMtNkpSOUU0aTZMbjlsOUQzVldjVWVxLWlsZGJtOF8tMnhoRFYxdmN6Nm9mNDBDcDU4?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T15:18:39+00:00"
     }
    ],
    "mult_injury": 0.0,
    "mult_matchup": 1.181,
    "mult_weather": 1.0,
-   "mult_sentiment": 0.992,
+   "mult_sentiment": 0.99,
    "base": 5.630999999999999,
    "adj": 0.0,
    "trending_adds": 0,
@@ -4606,7 +4607,7 @@
    "def_ratio": 0.94,
    "implied": 26.5,
    "weather": null,
-   "sentiment": -0.077,
+   "sentiment": -0.074,
    "n_articles": 15,
    "headlines": [
     [
@@ -4651,6 +4652,14 @@
      "published": "2026-12-21T15:14:55+00:00"
     },
     {
+     "title": "Foster Moreau or Jalen Coker: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkR0bTU3UmJsQlRuV2dZeE91MEhoMVlTVmN0RmZLMWgyWkYxZ0UxTXo2SUdFMkdQU2hCNnNIaGNJa3FCVXNacnVYVnc4M2djVXNsM3RrclMxdEtiMl9RTXFOUHkzdDhqdVExMVFtU3VJWXk0NVByTlhiZllkeEUwVUtJSnFfOFduZ2NLZmg0TGdDaW5WZDB5N0JabVlNWWRSRkhYTXFLSDFyVl9DYUJuQlZ3?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T13:02:43+00:00"
+    },
+    {
      "title": "Jalen Coker Limited production in Week 15 - Fantasy Footballers Podcast",
      "score": -0.15,
      "source": "Fantasy Footballers Podcast",
@@ -4681,6 +4690,14 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXdTYk93azN5NjZHdEw4aW1Xb0R3LUdyTVBOcXZEUUF4VTg3cTFaX0tjVG1VZzYyWHRQcXVnNWJzZ1V5NlZjQVJYcXlNRUt6cTNtbGZ3TTdUeUI5SnBZTExFNTRVNXNqR2ZSSGNsSml5Uk9xNlpNUFFXTHJsRi1KQkl6anFpVFlDNHdFRU9sWGtiQ29jd3NtbV9JRkMxR2t5SWc?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T22:42:58+00:00"
+    },
+    {
+     "title": "Jonah Coleman or Jalen Coker | Who Should I Start Week 15 - FantasySP",
+     "score": 0.0,
+     "source": "FantasySP",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mRmhBZVJYcGFsT2RDX2JTZjV0Q0dkRDBSMFpwamFoN1hvSU5Wd0JmeGtyaDRmX3dCVEg3dE9PcWdnNlNWLTFWOEFsbF9oNHk5Y2ZSNEVoR3ppSXNJNjRJRThHM1lGZnJaNHBmdmprQUVUT0R4SV8wamdxYw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T21:03:02+00:00"
     },
     {
      "title": "Caleb Douglas or Jalen Coker - FantasySP",
@@ -4729,22 +4746,6 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVUViQlNRS2JGd0VoOHdocjRTWHIxQVdGajMzb2NIamxCcUVJRkkxVlc1VHhDUEV4MDlzLVlsNFh5TThoTHZRRzZvTkVoQ3EyNldsSTF3SXlsaDh3ZURPQVpWQXFZeEhRYTBpY3N4SHhteFJuLUhXdGViTkp1VHNidGNWMUlDTDY5U0hPREFQbHBnSTBIMXU1eVQtOGhod3Z1WGdv?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T08:00:00+00:00"
-    },
-    {
-     "title": "Irvin Charles or Jalen Coker: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRThTTjFidExtdWtESVlhaGt2aktsamgyQ3hiSDhsaVdiSEt5U2NwTDlLT0lHQ1FHaTlSS0pGT3pOTEpic3A3UGtsR1ZBOWpDdjlMb0JMU1E3bGpiQWRzalRuYlNWWEthUzJqVE1DdmNoNkdaeEVoUWdjbmZfWGZlcVhodmpPMjRPNmpTRHJmRXJmNW53OU9yX0tZOEJ2ZTVBVFBKem5zNXB0dXFHOTVHelFB?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T22:38:08+00:00"
-    },
-    {
-     "title": "Carson Beck or Jalen Coker: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3gyWEo5T01heUFDSjEwaHFHYURCTXQ4SnFoYU1mWllzQnN1dGw2ejdoRmR3NnZGVXNONjlzVDBacG1makdpcUJmbEFrdEFWenp0MVN0czlDM21NNU9iU1JtMXFOWFdLOVE2X0lua3dyckE4cnl3YXlGRGFWQUhHb1NOOG5Yd1Z3am9vQXhOUk1IU0xfcUU0SzMyZGljT203eEJkeldlejJ4MjlDU0VB?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T08:46:49+00:00"
     }
    ],
    "mult_injury": 1.0,
@@ -4782,7 +4783,7 @@
    "def_ratio": 0.98,
    "implied": 18.5,
    "weather": null,
-   "sentiment": -0.13,
+   "sentiment": -0.127,
    "n_articles": 15,
    "headlines": [
     [
@@ -4851,6 +4852,14 @@
      "published": "2026-12-20T00:37:16+00:00"
     },
     {
+     "title": "Darnell Mooney or Devaughn Vele or Ray-Ray McCloud III: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9uU1c2QVVxeE1fd0l2UmRlUVZNdXlSU3Y5SlpBaGNhQWktSEJESWlCYXN6cEJtdm9tQmhMMUZwOVQxanVGbUJIUndjRWF2dGtkY3VrcUJObS13SWFNSjdGdDlBdUFvUi1xS0wwUmxfazg4UXZiS2pyQWs5OVdfSy16VzRGeVozUEd4V191Nk5WY1RFeUVVb09SMllSOVpjMFAzV1h3N2g2VW9nZ1hhUGRra1hYcnlGRXEtMlFqT3YtUVM3WDVjTkVmeXhhZw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T00:02:06+00:00"
+    },
+    {
      "title": "Devaughn Vele or Josh Cameron: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
      "score": 0.0,
      "source": "RotoBaller",
@@ -4913,14 +4922,6 @@
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQnp0VXhfVm40dF9tZ0ZxX0puQXdlQUJld05BRkZKT284Q19qUVI4UHBVT0JsTTR2ZVdscS0tcEM2OXAzSERybFpWU2lzMGJlYW5GNHJHczVZSzRyb0VPM0x2cUx0bXdrclNaM2ZKR0VZVVM1WDV0ZDB5aUh1b19zd0RPaXlJOURaVzNDbjNLY3V1NnhLWERYd19MRjZlNC13WTNVTll6V0l2bTMtbU5vcjF4NXUySWlIbUdvUE4zRTdqVEdlaUxmcVpyZFkyT3lHX3NSV1RXTzcxSVpqb1RsRWdfQTQ?oc=5",
      "scorer": "llm",
      "published": "2026-12-17T22:13:41+00:00"
-    },
-    {
-     "title": "Devaughn Vele or Keon Coleman or Rome Odunze or Will Dissly: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM1RZUUNpM3JtdXlTYTJXWUpnVWstd1FqeU9xUlhTdVQtNTVqMnVCd1hRMGZwWGVNREZwQUJ3bzdod1ZKbmVsXzkyS3NXNERTWnFGSExRYkZ2YVFaRFF2LWtTOVFMY1A4TndJVHFkdXR2eGlCRGFHVE93dEJRZzVRcll5U00yUHA5cVRvYUNHeFQ4cVh0ZmZDZGlrd0w0bjlkc1phRmc1YlVrbWtHVGNsbml4ZlpLdGlyb2dEY1kxVjF6VnhvRGYtOGxEallXVlVXN0tr?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-17T21:25:56+00:00"
     }
    ],
    "mult_injury": 1.0,
@@ -4958,7 +4959,7 @@
    "def_ratio": 0.94,
    "implied": 19.0,
    "weather": null,
-   "sentiment": 0.145,
+   "sentiment": 0.128,
    "n_articles": 15,
    "headlines": [
     [
@@ -5019,12 +5020,20 @@
      "published": "2026-12-21T01:23:29+00:00"
     },
     {
-     "title": "Breece Hall or Raheim Sanders - FantasySP",
+     "title": "Malik Benson or Raheim Sanders: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
      "score": 0.0,
-     "source": "FantasySP",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaeHJ0UDVVQ2tCSEQtcWk2ZkFHM0EzSFFFb2JTMUFndElWN0NRbUxDZ2QyMWZ3NnkzZ3pVQmRaa1pmQlNTaHhjNzBrZW5JMEVJMDhCSWthREFCaUNiVDJOd3YyeDl0eVlDYm1VMzY0NE9jbUFVMDNKeDdtOUg?oc=5",
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFV3UV9vTUZnV05nZ0VpTkg5MkZ1UHpLNDY0dTlrN0hvWTYyOXNhSmZHd2x3c3c1SENVLUs2MlVPSFl4ZzlHQjdKNjc5Vi1MSV96MVdXVzF1LVdHejRqX3BHcnlISXRzRGppU2sxbG9NZjRiUTNSNVc1cGpHX3dldFZpTlVtRjF5TGItd1M2cW9sTW9jbXpQTHdWaXM1R0RjUmJ0c014X1ViWkdnWEZpd3Q2S20?oc=5",
      "scorer": "llm",
-     "published": "2026-12-20T20:27:05+00:00"
+     "published": "2026-12-21T00:39:31+00:00"
+    },
+    {
+     "title": "Mike Washington Jr. or Raheim Sanders: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3hjLXh6TVFkbmp2Yl9wLVZ2U183cV80NWdCamVldm80OFQxNE56NlpmWkx6cHQyNWRoMkU5ZWFzekg5YVd5T2ZObzRrNklNNUNRYUtWd054dnFaTVNHM1BtQWRfc0tDbkxsNHN4V0U3MjN3NjRNdDdPdXJvX1RsdDBhOUtySkxjbldfdzgwc1A5MHhqUFNuenFJS21MbUFnVDZfOHA4bVdBTGlDVFZpRkVnY09uYVZNLWY4?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T21:56:46+00:00"
     },
     {
      "title": "Myles Price or Raheim Sanders: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
@@ -5089,23 +5098,15 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFJPa0FmaDJCQ2ZBWm90VXVfdFIxZWJHN0tHTWtBNUlzQ1NBQ2xGWmhsZldBVDFaU2hCcEJKV0VsVEw1N0Z3SlZYOXJldjR2c2Z1WFlSaE5NNlJqbVhLSnBaWFl0cEJTRU00WUF4UmhuY1liSWJYd2xnSDdmZGhkLXlBa1BLXzRSQmp4Vnc0Z2s5WDRGUV9BOTl6YXZHcnNYdDF0QzJBRFBFMWdDZU85ckwxeHBKcGFteFE?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T14:33:18+00:00"
-    },
-    {
-     "title": "Browns-Giants fantasy and prop bets: Bet on Raheim Sanders - Yahoo Sports",
-     "score": 0.3,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVBydmh6VVZHR1BNMnYtT2lVc0M3OE9hNDJHMl9hTDhqNWFaNVUzNHVVY0hPT1pNZ0tuUnJnZWZIR3N1RWJYeHNJNjB2RFVyRHJkM1lfTlNKTWlmZ2pWbGczSkw4V1BQRVp1NHZwUmhNRU54d05VSndwdlRLUjVWZmRZaWdSYzlLT0NHZnAzbDdUUQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T12:00:00+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 0.89,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.012,
+   "mult_sentiment": 1.01,
    "base": 9.428,
-   "adj": 8.49,
-   "trending_adds": 335032,
+   "adj": 8.47,
+   "trending_adds": 266104,
    "slot": null,
    "notes": [],
    "matchup_grade": "D",
@@ -5134,7 +5135,7 @@
    "def_ratio": 0.93,
    "implied": 29.5,
    "weather": null,
-   "sentiment": 0.042,
+   "sentiment": 0.045,
    "n_articles": 15,
    "headlines": [
     [
@@ -5195,20 +5196,28 @@
      "published": "2026-12-20T23:38:17+00:00"
     },
     {
-     "title": "Matthew Golden held in check in Week 15 win - FantasyPros",
-     "score": -0.15,
-     "source": "FantasyPros",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY3otcGdxTUtBMkphdDlQX2dyV0NaOWl0RzlNS3dxdk01UGEwNjBxTTZYQW5oVC1EcGQxcXdBSThQLWowQlQ0V19ILVc2TjBtWl9nWkNXOGptRzRVWHhjRXlFQ2pxc0VoQ2l3NnZnNjlMcENSS1laeFprallsUm0wTkprYkFQTVNJUS1wSXhR?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T23:24:58+00:00"
-    },
-    {
      "title": "Matthew Golden catches four passes in Week 15 - Yahoo Sports",
      "score": 0.0,
      "source": "Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOamt5OWFvVU9ET2g5OGZoeENVUElLYUs1bllkS2RLRDcwQjdDUEtDeTROR1paMXVCMlY2d1hWSk9VTmR5cVlTZDJYTWdtandIeFpUakJ2aDdGVWtxY2tXNGstQWVJUG9uWkdaZkJoWHNSODFxZHlxX0ZVd3dySmIxeVdDZkx5VXhMMWFGbUVfSlg?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T22:18:15+00:00"
+    },
+    {
+     "title": "Matthew Golden catches four passes in Week 15 - Yahoo",
+     "score": 0.0,
+     "source": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1kODF1SkVjTHZKZDQwQWdZOVhCWFBkYXdYOWh4ZXhsZmZVU1hzNzB6ZF9lT3hVOEI2U0NZWmt2U0NqZllzQUZwdnBPWnhTR3lnal9aUnFWaVdQS0pTY2h3Y3hvTnA2MHl1Zk9zYU5GVWVwRng5TXp4ZDVvakVtOThWUS05c3hZZXc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T22:18:15+00:00"
+    },
+    {
+     "title": "Matthew Golden Fantasy Outlook & Stats - FantasySP",
+     "score": 0.0,
+     "source": "FantasySP",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzQTk1UUY1SEFLbldOdTNvaThfTkVEUTdpTzBNeEN2ZnVmRDNPVUJtMlRDXzZVR2NTZnJNSlFVMExFNGpEa1ZCcW1xVlZfalExajltSFRFa0tTak5JNHlEb2xOOEFkQ2Va?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T21:00:45+00:00"
     },
     {
      "title": "Packers vs. Dolphins prediction, props: Matthew Golden dazzles in Week 15 - New York Post",
@@ -5225,14 +5234,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODNsekhzb3MwWDNzMkhLeFEteGUyQmg5ZTRGaEN1TEE2LUtJSlBuaTQ1UEF5cTM0Uk5BX1JpUHhGc2lCRVBpZmJvR0NwWUVzRHV1TVhpV19rQ0tYQkdNTXc2QmhrX3MwLUJUdnR4SnFwWXEwNUNXcFFLMllmNjZSV2xST0x3Zm4t?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T08:00:00+00:00"
-    },
-    {
-     "title": "Green Bay Packers Receive Massive Matthew Golden Prediction - Yardbarker",
-     "score": 0.1,
-     "source": "Yardbarker",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1dlT0xySEJXU18xcjZGMUgzM0FxNkVOU3pSZjBtaE52dUdqU29Vb180MFhNUUlpRzZqU1VxX0VhUVNaaS1NQTczbXg1dUhOWWs3RlkwaXBmQXNoNVlHbnJ6a2xaRGxKQmF3RFFqY0xMUTVockpiUjUxbDBzdFp4YVQxS0h2MEtMcVIyZ29BRDBGN0M2Ym9TaWswV3BEcThxUlpPSGo0REczN196bTRxNm00cVh0LThI?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T23:38:54+00:00"
     },
     {
      "title": "Fernando Mendoza or Matthew Golden | Who Should I Start? - Week 15 - PPR - FantasyPros",
@@ -5259,28 +5260,28 @@
      "published": "2026-12-19T15:25:57+00:00"
     },
     {
+     "title": "Germie Bernard or Matthew Golden: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVZTUVlYNmpiLWpHUHZzOVU0WjBkNHdqUVpSYTU0OTRSOHJmSXdWWEhwc1FOWlBoamhPUzRIVHlvY1BrU2FVazBrQ0pfbFVTbkZLZjBrMnVrWjRwemlFVGx2bktzUHFmWUwyS0pFRTlJS2N2Nm54UzBlSGxvUzVvVURSM2tXR0M4VE5FLWZRNnhSVmJjZFNwMk9EQTZvQkNTSmFZTlVDRllXdFRBTnBWbW9sU3MzNTg?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T14:55:11+00:00"
+    },
+    {
      "title": "Matthew Golden flips the narrative on Packers\u2019 draft decision and separates himself from a loaded 2025 receiver class - Yardbarker",
      "score": 0.3,
      "source": "Yardbarker",
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYTc2REhqZ1J6M1E0WWFvbXhHZkh1Q2tETF81QUxmYklrZERPZnl4VFlpYVRZTEUyT0Mzcjk1Qm1VX3FRZGxCOFZLR0p1ejkxekprTzUwb3VYSkNsS2VzcHBMVGUwRnU1aWtCZ2ZSZ3lxZXExSmxtdHJUSlVlTFE2SkFuaDRXaV9BWVpLdjdsRG1yQ1ozVS1IcHk0WFlaMnRxR1Z4YjJ5NFhhYlNjN1BnMGc2clo0LUtQbFM0S1BlcVpyYVVOY2ZGMDhfR2ZReEF5WXNJd3dQZTJWQTk4Q2lBMjZFRXZrbnRPLW1sZjFlV2NHS3dsdlZfQlJsbW8xNnBPQlRoeA?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T13:04:13+00:00"
-    },
-    {
-     "title": "Derius Davis or Matthew Golden: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2pvcXBnRTJJVl85MTNidFRoS1Y2VTFxRHV0ejZRZzNnaFBmclRfWTZENzNQTHlEcU4zLWxWbkdRRkVMSTdKYTJLaDRwSGxTd28tOW1RTnlvSmVKeGxTUjRkMnhzNWxRMzRpQUY4OVMxYU5VYnVUcDJtd1pYeTl3UHowdjY5bzdFQmN5LVVKbGR2S3dpTTI5em1pMmlSbXlOSG0xOWpXNG1lMGp4SmVUNWtXeUE?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T10:55:52+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 1.108,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.003,
+   "mult_sentiment": 1.004,
    "base": 17.424999999999997,
-   "adj": 19.36,
+   "adj": 19.38,
    "trending_adds": 0,
    "slot": "WR",
    "notes": [],
@@ -5310,7 +5311,7 @@
    "def_ratio": 1.0,
    "implied": 19.0,
    "weather": "Indoors",
-   "sentiment": 0.199,
+   "sentiment": 0.201,
    "n_articles": 15,
    "headlines": [
     [
@@ -5411,14 +5412,6 @@
      "published": "2026-12-21T01:11:49+00:00"
     },
     {
-     "title": "SHOVEL ALERT! Fernando Mendoza threads a toss to Ashton Jeanty for 20-yard TD - Raiders.com",
-     "score": 0.3,
-     "source": "Raiders.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGktYkpSbHFyUkRFaEYzMk1neFJTbUh5emVHSnQzbkxVV0pLc0FpbF9iMHZuYlEtYklyMUJ4UktfdmhDYmJuaEdfVnB3dnJMQVN3Q3gwdXFQX094MEtueXZVaVoyTi1yc0x3Z2lmMzVuOVpyWGhuMy00WEs4dWV5VWZHLV9IeFpKXzBQMksxYnBTekNMOVJQc1NXQnJFVldxVlR6Ym1qWElvbVRkTFZHaEZtSkg?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T23:06:55+00:00"
-    },
-    {
      "title": "Mendoza's shovel-pass TD to Ashton Jeanty restores Raiders' lead against Broncos - NFL.com",
      "score": 0.3,
      "source": "NFL.com",
@@ -5449,6 +5442,14 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmc1SzBPN0MwdlNkaXFNc2VLcmxlUFh3N2Rpd21Na1lDT2tiT3hadzVFSXhwQVhHRUpIMXRQMEZrREFMN0t6dnJZWi13TUtQcEs3WjhralRrdnhEQ0ZiRHdKZk1kYjNOTzdrajZmSTJPUXY1VGdJWWlCX3BidWxGUGVlX2dMMTF4SzFUbndJOXp1emdCZzNQQVBOSTZ1dzNyRWo4TlZwNjBqOWNnR2c?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T22:55:24+00:00"
+    },
+    {
+     "title": "Touchdown Las Vegas Raiders! Ashton Jeanty 20 yd pass from Fernando Mendoza 17-20 Q2 0:29 - hitc.com",
+     "score": 0.35,
+     "source": "hitc.com",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZlJhRURlRVNWX3dCRlN4aGdwR2lkVm82NlJUbS1CT0c0dUJUQW9PLVNxbVlQVXQ1NFQ5UGFUTWZCQl9mVm9PYmJtdmN4ejlvcG1yYWh6bWo2OU0wQzFPZzM1SkNfUk5QWGpLMDNMdVpwMlVpM2FwSVY1N2VrdUZiZHVpSmpHTVUtNDBVVjBvMks5VmlnV2xuOWhhYk1yaW1meHZleS0zMmhudllheUE?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T22:48:41+00:00"
     }
    ],
    "mult_injury": 1.0,
@@ -5472,8 +5473,8 @@
    "opp": "ATL",
    "is_home": true,
    "on_bye": false,
-   "injury_status": null,
-   "injury_detail": null,
+   "injury_status": "IR",
+   "injury_detail": "Hamstring",
    "proj": 8.71,
    "recent_avg": 10.33,
    "recent_games": 3,
@@ -5486,26 +5487,74 @@
    "def_ratio": 0.91,
    "implied": 24.5,
    "weather": null,
-   "sentiment": -0.614,
+   "sentiment": -0.649,
    "n_articles": 15,
    "headlines": [
     [
-     "Drew Stevens placed on IR, Riley Patterson claimed - Yahoo",
+     "Commanders Place K Drew Stevens On IR, Claim K Riley Patterson - NFL Rumors - ProFootballRumors.com",
      -1.0,
-     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOW0waHhaQ19JaXFmSGNHWlZaV1pDSE5nTVFEbjBOV3d0VF9uOFZtTHloNTI2eXZWRkpTa09UYVRvaVFZMkQzZm8za2c0YzVrV3lXcXVDaVRZUm5VdXljRUNlZnZ5UDJQOU8wY0NIbzByR2FqVmlhbVdRMUZXZkVja0h3?oc=5"
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdF9BXzNqSmNkcU1aeFZOekhkVmg1ZWtneDdrUlYzZzJMSTdvTTNyX2ptNVNJLW5Sam10SGVPbnRBeHUzQVU4Y0QzZ0lES1ZjUWpZY3c1ZU95QjExaXlEWE5LdE1uTXNzeGJWazFtc093bHNrYkt6aVFrd0Zyd1cteWYtQ0YzWk82Vk9tZkNYY19xY1QwSTJzendsOXdhQW1wYTJoa2Fn?oc=5"
     ],
     [
-     "Commanders Officially Sign Veteran Kicker After Drew Stevens Injury - Heavy.com",
+     "Commanders Officially Sign Veteran Kicker After Drew Stevens Injury - Yahoo Sports",
      -1.0,
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTRXdHRBcGpaeHlnVTE2T1p6d0xUeHFMNGhOTE5NZzR3SHRHcUhDUmoxblYyT2pzWU1BOFJncm1aVjNmRlBXRW1RRzdkYW5XVzBKdlRzekluUGM5Sno3ZmdiOS1HTkpmWHBvbElTeHBpa1BPTVl6dVp2T1ZmRFRXRXBIWHp1VU1YVnk3dnF1XzF1WGYxbFJWNFlXTmk5OFQ4SjNtd0pBVVdaRWVHdFRhV3g0WmwtcFgwQllZ?oc=5"
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVR5N1hYMEJ4UkZKaUVYbE04cm85TzFBaXk4RGNOeUswRTEyQkt1NXBZbTVRUzdMb2l2dk1vM2ZpSE1Sd0wxYXBuMHRjUld1UWdDdTN1UlZTZmd0OGlvLUxuNWZiQkpna3BGbFFOb1VwQXdVaGNyZkg5djVQWllqdkVrOWdjRUtGMkxUdm5hckVxWUsybHRhdzJ3?oc=5"
     ],
     [
-     "Drew Stevens Sent to IR - Fantasy Footballers Podcast",
+     "Commanders Put Drew Stevens on IR, Claim Kicker Who Replaced Jake Moody - Sports Illustrated",
      -1.0,
-     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVFkwbmYwTWNSUXE1MEtlbXpJcHN6OGJpb0haMjhxcFN6MW1SQTNoV1VUR3pkcXEyeHl1bTRybHZNVjBlaS1fcTRvN2NZQWFXNi1GV0xNQlZkdzVlYjVzZ0xZejNNNUNvQWR5Y0VsNzktY1U5MmJWdTRUMElYVnM?oc=5"
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2RpUEV6X3JLNjBRM0Z1U2dIdEFZRFM0TnNmRlBnTGRodHZVVndFMzBKVVhqcWdtTThMWk1jRFBqbXZyU0lWWFNKSmMxVU0yY09HQkpVRFlpT3dtQmtHNVQwbU4tbTJJdFJxcFZQOXduWDg1Q3hmZ2s0WVJwaUViWm51VnE5NDVN?oc=5"
     ]
    ],
    "articles": [
+    {
+     "title": "Commanders Place K Drew Stevens On IR, Claim K Riley Patterson - NFL Rumors - ProFootballRumors.com",
+     "score": -1.0,
+     "source": "NFL Rumors - ProFootballRumors.com",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdF9BXzNqSmNkcU1aeFZOekhkVmg1ZWtneDdrUlYzZzJMSTdvTTNyX2ptNVNJLW5Sam10SGVPbnRBeHUzQVU4Y0QzZ0lES1ZjUWpZY3c1ZU95QjExaXlEWE5LdE1uTXNzeGJWazFtc093bHNrYkt6aVFrd0Zyd1cteWYtQ0YzWk82Vk9tZkNYY19xY1QwSTJzendsOXdhQW1wYTJoa2Fn?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T01:52:21+00:00"
+    },
+    {
+     "title": "Commanders Officially Sign Veteran Kicker After Drew Stevens Injury - Yahoo Sports",
+     "score": -1.0,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVR5N1hYMEJ4UkZKaUVYbE04cm85TzFBaXk4RGNOeUswRTEyQkt1NXBZbTVRUzdMb2l2dk1vM2ZpSE1Sd0wxYXBuMHRjUld1UWdDdTN1UlZTZmd0OGlvLUxuNWZiQkpna3BGbFFOb1VwQXdVaGNyZkg5djVQWllqdkVrOWdjRUtGMkxUdm5hckVxWUsybHRhdzJ3?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T01:33:00+00:00"
+    },
+    {
+     "title": "Drew Stevens (hamstring) to miss Week 16 - NBC Sports",
+     "score": -0.7,
+     "source": "NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXVVZHFqMndTUW1fQ01hTTlGVllYZXc2akNveWxDRU1MckVfdEFPNmU1V1huMW8xN2VVN0lCUFV2REFjcURWNi1sZXVNTUpuYVBJV2g3ZUROLTFfbmlJSjFrZUVRekFBeDhLSU1jTS04S041N01Oay1ocHJDakhaRlc2ZUVtLVJPNjVlQ3BkRmU2c2NURlBReEMxVFB1RGJBQkFnVEV0SQ?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T01:05:17+00:00"
+    },
+    {
+     "title": "Commanders\u2019 disaster loss to Falcons gets even worse with Drew Stevens update - ClutchPoints",
+     "score": -0.9,
+     "source": "ClutchPoints",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbURwdEhSd3Y3emtubUVyTzZtd2poRFZRS3pSUW05elJyRnJmbzhNdGtzMEQ5V2RkeHVtVmVpRmdIcW1aR0l0X3RIbU9fS3ZqTmZSTTJ4QkktRUNyQmtHZkRBV1h5TGdic3pZd3ZERmF1YVo4YUhOZlJGQ3VybWw1UG5pcjJ2MUlrSUY0UzVXazlMLW5VYzNYYmVnNzFHakNaTlF4RnI2RDcwb3FzRDZiUFhLLUtYODBNbW91QWQxM1h3MVlZZkNV?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:56:17+00:00"
+    },
+    {
+     "title": "Drew Stevens Out Week 16 with hamstring strain - Fantasy Footballers Podcast",
+     "score": -0.7,
+     "source": "Fantasy Footballers Podcast",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0ZmV2pKd2ZxMlpRZk1sZ0NUeXBYQ1Z3VmR4WUpMU29xNDZCRlRPSEtEdlJmQzM5WmJzNmM5dlE0T19kQkt1TG5Sd1N6M2xkX1FRLXBUaHN4b3FOdmViWWNoTXhZQ0FKd3ZQZjRRTVRYTVVxcnRXZWd5MEh6NzBWVm85OWwtdngwVVNxMWJfZndBN3F2TWZzNWZNOE1ldw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T23:40:00+00:00"
+    },
+    {
+     "title": "Commanders Put Drew Stevens on IR, Claim Kicker Who Replaced Jake Moody - Sports Illustrated",
+     "score": -1.0,
+     "source": "Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2RpUEV6X3JLNjBRM0Z1U2dIdEFZRFM0TnNmRlBnTGRodHZVVndFMzBKVVhqcWdtTThMWk1jRFBqbXZyU0lWWFNKSmMxVU0yY09HQkpVRFlpT3dtQmtHNVQwbU4tbTJJdFJxcFZQOXduWDg1Q3hmZ2s0WVJwaUViWm51VnE5NDVN?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T22:58:25+00:00"
+    },
     {
      "title": "Drew Stevens placed on IR, Riley Patterson claimed - Yahoo",
      "score": -1.0,
@@ -5513,14 +5562,6 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOW0waHhaQ19JaXFmSGNHWlZaV1pDSE5nTVFEbjBOV3d0VF9uOFZtTHloNTI2eXZWRkpTa09UYVRvaVFZMkQzZm8za2c0YzVrV3lXcXVDaVRZUm5VdXljRUNlZnZ5UDJQOU8wY0NIbzByR2FqVmlhbVdRMUZXZkVja0h3?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T22:35:06+00:00"
-    },
-    {
-     "title": "Commanders Officially Sign Veteran Kicker After Drew Stevens Injury - Heavy.com",
-     "score": -1.0,
-     "source": "Heavy.com",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTRXdHRBcGpaeHlnVTE2T1p6d0xUeHFMNGhOTE5NZzR3SHRHcUhDUmoxblYyT2pzWU1BOFJncm1aVjNmRlBXRW1RRzdkYW5XVzBKdlRzekluUGM5Sno3ZmdiOS1HTkpmWHBvbElTeHBpa1BPTVl6dVp2T1ZmRFRXRXBIWHp1VU1YVnk3dnF1XzF1WGYxbFJWNFlXTmk5OFQ4SjNtd0pBVVdaRWVHdFRhV3g0WmwtcFgwQllZ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T22:33:45+00:00"
     },
     {
      "title": "Drew Stevens Sent to IR - Fantasy Footballers Podcast",
@@ -5539,14 +5580,6 @@
      "published": "2026-12-21T21:55:19+00:00"
     },
     {
-     "title": "Commanders place clutch rookie kicker on injured reserve",
-     "score": -1.0,
-     "source": "SB Nation",
-     "link": "https://sports.yahoo.com/nfl/articles/washington-commanders-injury-clutch-rookie-202949736.html",
-     "scorer": "llm",
-     "published": "2026-12-21T21:53:59+00:00"
-    },
-    {
      "title": "Commanders put K Drew Stevens on IR, claim Riley Patterson off waivers",
      "score": -1.0,
      "source": "profootballtalk.nbcsports.com",
@@ -5563,36 +5596,20 @@
      "published": "2026-12-21T21:48:02+00:00"
     },
     {
-     "title": "Commanders\u2019 disaster loss to Falcons gets even worse with Drew Stevens update - Yahoo Sports",
-     "score": -0.9,
-     "source": "Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN2NIN0ZCWTNkYTZGMWZRcGlJeVU2THkxZ0ExZEJOUjlpbk4tUktFc3hYRGZRYVNmS0NFS2QzQ1dPM1d4bWdfZzYyZ0NRZXpJQmpPblhyR29Lc0c2Mnp6UDNjT0xzR19xVzNzZFhMbDZEUFNDN1BaQzloNXdDaDh6UDIzUDlmSkx4U05VTWNvZVJaWFhm?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T21:26:17+00:00"
-    },
-    {
-     "title": "Drew Stevens (hamstring) to miss Week 16 - NBC Sports",
+     "title": "Commanders K Drew Stevens Out vs. Vikings With Strained Hamstring, Dan Quinn Says - Yahoo Sports",
      "score": -0.7,
-     "source": "NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXVVZHFqMndTUW1fQ01hTTlGVllYZXc2akNveWxDRU1MckVfdEFPNmU1V1huMW8xN2VVN0lCUFV2REFjcURWNi1sZXVNTUpuYVBJV2g3ZUROLTFfbmlJSjFrZUVRekFBeDhLSU1jTS04S041N01Oay1ocHJDakhaRlc2ZUVtLVJPNjVlQ3BkRmU2c2NURlBReEMxVFB1RGJBQkFnVEV0SQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T20:33:11+00:00"
-    },
-    {
-     "title": "Commanders Lose Drew Stevens Days After Kicker Said He Is Better Than You - Athlon Sports",
-     "score": -0.8,
-     "source": "Athlon Sports",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1udDBPcUhQMlM2MV9XYUJ2d0hFb0UwekRYT3lVSG92WGQtV1M5elBfeUdQRWdCMWJJNUcxOFhHR19rRDBVekl0VzAtOGlPU3BQRDBHZS1vOEFLdFhqWHlnU3U3aWh4eTBEN3NlZ3ZLN1ExSW5vLUt0bGhn?oc=5",
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUY3SXlYTUtCZ3RZQlItOURjaVNaWi1QWEw2cnZ1Vk9pdXA3bFdLaTdaX0lPWGVIT2huNTRSbTI1aHdpQnNwZ2Z1MWxBdjY4Qm1BbUlzVEE0TUFyRHhXc3hNb1RtMkhqbDVfMjFSd3VpZ3BoVTB1NURRSHk4Z1JoaEFSU1lmVEVC?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T20:22:46+00:00"
     },
     {
-     "title": "Drew Stevens Out Week 16 with hamstring strain - Fantasy Footballers Podcast",
-     "score": -0.7,
-     "source": "Fantasy Footballers Podcast",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0ZmV2pKd2ZxMlpRZk1sZ0NUeXBYQ1Z3VmR4WUpMU29xNDZCRlRPSEtEdlJmQzM5WmJzNmM5dlE0T19kQkt1TG5Sd1N6M2xkX1FRLXBUaHN4b3FOdmViWWNoTXhZQ0FKd3ZQZjRRTVRYTVVxcnRXZWd5MEh6NzBWVm85OWwtdngwVVNxMWJfZndBN3F2TWZzNWZNOE1ldw?oc=5",
+     "title": "Drew Stevens or Jadarian Price: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3F1bTRhZjRIVjRwTHZRejVvaFl0Y04taGloajFCaEVOc3NDYnd5ZlVyZ0tXcGxIY2M5UnJuYjJzbnRMSEpEdnFsTGNicWNYNWZQQnNfeUJBWEJDSkFWZmx4VkhBSGl5MGlSNHlTblZPZGMyYm1pUUdfR3QxUGxzRlRSWXB4QzRCVjZja3RYX3VEcXRLUHRndFYzTU1mYndpcWg0ZFJBTDJTRkN1ZTU2XzM0c0g?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T20:13:01+00:00"
+     "published": "2026-12-21T09:42:25+00:00"
     },
     {
      "title": "Drew Stevens misses lone field goal in Week 15 - FantasyPros",
@@ -5603,39 +5620,25 @@
      "published": "2026-12-21T07:09:39+00:00"
     },
     {
-     "title": "Drew Stevens or Quinn Ewers: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "title": "Brock Wright or Drew Stevens: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
      "score": 0.0,
      "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3RQUXltU1RaeTFSaklLRUQ1YWp6VkFHNkt6QVhYNW94SHkwQUZkVF9xaFZZcnN6b2ZTT1JjYmFXTGVhRnVFWVRmekpaem9OU3gtZk9wZ3RweG0zV29fbk9DNXNXWVF0dzJ4SU1LVjV6bVZMbndJcXZFQ1c1MXhabTVpSEpMdGZCemdKQVI2Z21OdnV6R3ZCYi1BOVFBSWlManRsZEhsSllQM1NLUkJUdg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUXhBaEk4MloxeGJvWGhQb01uLUVjcjBLdUVMZTdJNTdVVmphcVFXUzNKNWZPSzJLUGdKdmNCSnNnaVBlN216SnZMTUhPOWpDTW81WVU3a2tTVE5ZcnNnR0p2NExCMnhkWmFrTXNjN2MyOWpNQmNLYXJacVJuN0oxcVh4QmJqQXlaYWhKX2FCcGl1WkppQUdmdnkwTmdLbnlJeUpqU2ctUnZMZ3ZtbkhPZDFR?oc=5",
      "scorer": "llm",
-     "published": "2026-12-20T18:39:23+00:00"
-    },
-    {
-     "title": "David Montgomery or Drew Stevens: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObFdUNXRRMGEtVVZHN0NkMFBGbHZzRGZrZi1HcFNUNE5leFpQeTVYejVsMEJjd0ptN3VNNUlvT1haeWVrVHBlMmpOTGdFSUNBTHVVSUstWGt6QXNBOVJZSG01VEswT0RGN0pvbFBpeHo1TUp2NXJfWkZ0bWFBdEgzN2RsX1ViMmRGTXR4V3dxdGpVX05weVE1QzBueWE5aXc3d2VmOVVXZ0lMTTFtSU9JdXBlLTNybWM?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T14:36:04+00:00"
-    },
-    {
-     "title": "Andy Dalton or Drew Stevens: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmtMSG9aZzRiNnNVb1p3d1ZqT2tXclgzRzJnSnRoTnJFRzVfVThSZnVfYnd0MVYzQzIxUjZnamR5UlRPWV96UnZkQ0pzMnFJOUNEbXQ2eWMwNE9vUDJHa3dodmlJdXJqczVGWHlpLVBmMWpFRTJIcFhJanFnUk9TVS05MEVDbTZRZERPaHBOWEJfeFE5ZHI0Nnc4dHdQM3VfeGRJcURqOFY1WUlpSHlwdw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T08:09:07+00:00"
+     "published": "2026-12-20T14:31:52+00:00"
     }
    ],
-   "mult_injury": 1.0,
+   "mult_injury": 0.0,
    "mult_matchup": 0.992,
    "mult_weather": 1.0,
-   "mult_sentiment": 0.951,
+   "mult_sentiment": 0.948,
    "base": 9.196,
-   "adj": 8.68,
+   "adj": 0.0,
    "trending_adds": 0,
    "slot": "K",
-   "notes": [],
+   "notes": [
+    "IR (Hamstring)"
+   ],
    "matchup_grade": "D",
    "ros_value": 9.52,
    "group": "roster"
@@ -5662,7 +5665,7 @@
    "def_ratio": 0.61,
    "implied": 22.0,
    "weather": "Indoors",
-   "sentiment": 0.026,
+   "sentiment": 0.025,
    "n_articles": 15,
    "headlines": [
     [
@@ -5682,6 +5685,14 @@
     ]
    ],
    "articles": [
+    {
+     "title": "NFC Notes: Dan Campbell, Jared Goff, Ty\u2019Ron Hopper, Lions, Packers - NFLTradeRumors.co",
+     "score": 0.0,
+     "source": "NFLTradeRumors.co",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3FwcEp5ZWVheXhrNGw0UWJiZEZZQzQ4WkI3TVFPQ29ldS1rQi1Pcl9mTmNEZS1TSVRqLXRZbVl1SlhuVElpVDRCYkd2ckRYNFduT2JQTTkzWC0xejlzamZlLU5zYTUyMWFHY2lsMTk1QlNFUTd6UnAyVGtjY19odWhneV92cEhfR1ZHSC1pUU8?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T01:00:48+00:00"
+    },
     {
      "title": "Jared Goff recounts how his teammates 'didn't flinch' amid in-game adjustments during Week 15 - NFL.com",
      "score": 0.0,
@@ -5728,7 +5739,7 @@
      "source": "Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXpvbDVUaHRKelVvZmx6M0p6WkI0NUY2dlotVHN6ZGI0YjJoM1VwUDBrS1pGcE9wQ0M1SU5OakE3Ti1NZVdFUlV0LUlUVXVHelV5Z01yX2VtYWp2TjZOa045dVBiWVVEU3NEb0xUU2s2aUtpd1hoTEhwN25FYnJuanlfZlo3MEhRYWdEdXAtcw?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T07:42:00+00:00"
+     "published": "2026-12-21T07:42:12+00:00"
     },
     {
      "title": "Jared Goff shouts out Lions\u2019 defense for \u2018swarming\u2019 Vikings - Yahoo Sports",
@@ -5793,14 +5804,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1VIUUFDQThpSEZkYVhwSzFja3VxQzFtSDVHUWtlUnZORVJGWVFlWWhfSmNHTmd6X0FhRTBRX3hxT2VqSG5UaVhXMlhZMFBHREl2bm9RMDlfZ0JEY20tczVPcnhqOEtMcFFuTlYwVGtNZjhwQ0ozRlk4NjJGaFY1bTktNnM1SnZ1QkVTcTlB?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T01:10:00+00:00"
-    },
-    {
-     "title": "Jared Goff's Wife Christen Harper Shares a Family Update for the Holidays - Sports Illustrated",
-     "score": 0.0,
-     "source": "Sports Illustrated",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZkRkdnRqa25UQVpiTzU4aFF3WThnQWk2UG5WUkFxNUxVZFhYQ0VrWUpWSWNBZW9feXdyMzhRaEFLZWhXS2NORmdEZzJrdl9ISnR0N1hCY25mNXMwUDBpSmNORDNPOWJVYlEtZGZET0w4MlRZVElnUllKOE1NOVVWNmJlYWd5SmdFTXBCcW94cDA1Y0hHamFhRWo1ZV93QUNJal9ZYWhaVmJvdHljMHhiR0VR?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T01:00:00+00:00"
     }
    ],
    "mult_injury": 1.0,
@@ -5838,9 +5841,14 @@
    "def_ratio": 1.18,
    "implied": 25.0,
    "weather": null,
-   "sentiment": 0.069,
+   "sentiment": 0.059,
    "n_articles": 15,
    "headlines": [
+    [
+     "Todd Bowles Reacts to Cade Otton\u2019s Game-Winning Catch | Press Conference - Tampa Bay Buccaneers",
+     0.4,
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTzNrLUY1NTh5WElzd0hINlBuRDB6alF5TkU3TEZNbC1yNEkyc3hPU1lvV243YTl1eVU1eFM2X0FndzlRcUI3VllPRFg4SWRhcFBkeExua2xNNzJ6dm1fakJrbTMwZlA3TjlQYTNZN0lwc2Z2ZGMwMFduNEtqSFVFMWx6ZmxDU25ucmI3UWR1U0locUVkSENZZXZnaTVxemtYd3hv?oc=5"
+    ],
     [
      "Fourth-and-ten, season on ONE throw \ud83d\ude33 Cade Otton dives for the fingertip catch as time expires for Tampa Bay. When Mayfield pointed to the back corner, did he know Otton could actually get there? \ud83d\udc47 #buccaneers #CadeOtton #nfl... - NewsBreak: Local News & Alerts",
      0.3,
@@ -5850,14 +5858,25 @@
      "Mayfield & Otton Connect for Game-Winning Walk-Off Touchdown | Bucs vs. Ravens Highlights - Tampa Bay Buccaneers",
      0.3,
      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkRjOTNTSGlOQnN1OTBETGV2dlhnempRemdQOWNqQVhaWXVWbWtXZFBKQjZNZ2dGVVZabUdrNlpOZWM3TnNnMndWWldyamdqNG9KMGZWQWY3T1pwS0tuTXBlaUhraVlzVk95YWEyWkY1ZjdDTWN1clpCMGh5OVQxdkZ6QXY3dzVzeDQxOHdNRGtvR2JlLVc0UURGWFFZRUc4elE?oc=5"
-    ],
-    [
-     "Cade Otton - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News - RotoBaller",
-     0.3,
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbG5RblNmUWZQMEFUSDhzcWNKeWFieUR4MEMycjJqd0g2SEtTM3paTW9kQ01HV1N2a3BFQ3U4RzlxNnQ4T1JnQzZjYm14a2tXbXZSNmc1SW9yNGpXVnBEMDYwQmFOZGplajBZalNDYzlsU2lLQ2FkbzVVMXc0UENUXzk5bjBGMTJGSFNFZGxVUTJhYUNUMFdXR0tEX3FCRGUxRU5B?oc=5"
     ]
    ],
    "articles": [
+    {
+     "title": "Cade Otton Only two catches against NOLA - Fantasy Footballers Podcast",
+     "score": -0.15,
+     "source": "Fantasy Footballers Podcast",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHl4RzA0UlZxXzVCeVpWellkR0RLdjg2bHNhNENDQ1RmdzN2QUw0SjFfcFZNN2FKZFJIV3JiclB2R3RwQjdLdFkxZmdhaklNUEdXX1J1RG9kQUEtQ19iSzJZR3JlZUJzSW5BVlZjTjhFelduUDYwbEFRa0t2b1kwOF9qSGhzaWFqaDlodXR4VDRqRGItNHc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:52:08+00:00"
+    },
+    {
+     "title": "Cade Otton News: Only two catches against NOLA - RotoWire",
+     "score": -0.15,
+     "source": "RotoWire",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd0c4SV9XTTFRMDNYYzZSUXpkdXI0MG9IN3NqeTJHUXRnZm9hR3ludml3MFBhTFpXOTIwejVrSVdmVS14TUxfQW5BQ3J0RW5tMkJlcDgwLW9rQTBSNDIzWGhjM0JWaWJYTllCSDZXMmZBRXh3c1VQaHhCZDVSb0VDa1hvV19UWFlheU5wYUwweVh6NXpRdU0zUDlxQ0c?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T00:33:29+00:00"
+    },
     {
      "title": "Fourth-and-ten, season on ONE throw \ud83d\ude33 Cade Otton dives for the fingertip catch as time expires for Tampa Bay. When Mayfield pointed to the back corner, did he know Otton could actually get there? \ud83d\udc47 #buccaneers #CadeOtton #nfl... - NewsBreak: Local News & Alerts",
      "score": 0.3,
@@ -5875,12 +5894,12 @@
      "published": "2026-12-21T10:52:03+00:00"
     },
     {
-     "title": "Cade Otton or Germie Bernard: Who Should I Pick Up? Fantasy Football (2026) - RotoBaller",
+     "title": "Cade Otton or Chris Brooks: Who Should I Pick Up? Fantasy Football (2026) - RotoBaller",
      "score": 0.0,
      "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOanFzWFdsWXZRNzVnZGdKWHlsT2lEQ3J2V2taVEFERm5RMmdHQnBwUVZrZzRiSEc3ZWZPMG55YlFqOFU4cG9mcndkZGNXcjJCZi13d2E2SXNNcHBIVjRid3FrZlY5cm9jdWVvNm9McVZWcWs2a3ZGY21yT0Z3MlZOX0w2NFZJWnpGYklERFFoa2Izb3Zsb2lXeDIwakdxXzdqb0F0U3NOeUk?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYS1XZ184RTc3X2VjeG9CMjN6UjR4Zm84ZUV5a0Y0QWFhNHVweUtVSFBoTXk0V0tqcFZ4U3cxcnRzR3ZybWlzM2hSYWtGWDAtVGhrYVVLYm56Z09QQ2ZDS2VoOHlNdnp1b0dOYWlKLVRDUFE0eGhjLTUwWUlOeFM4bEF1NHJLUTBkc0QtWUJuc3RkVEtRb1NGMkRtQkpER1NEeFNKV3NB?oc=5",
      "scorer": "llm",
-     "published": "2026-12-21T03:37:23+00:00"
+     "published": "2026-12-21T05:32:43+00:00"
     },
     {
      "title": "Tampa Bay Buccaneers tight end Cade Otton's first reception goes for 15 yards on fourth-and-1 - NFL.com",
@@ -5899,12 +5918,28 @@
      "published": "2026-12-20T17:02:35+00:00"
     },
     {
+     "title": "Todd Bowles Reacts to Cade Otton\u2019s Game-Winning Catch | Press Conference - Tampa Bay Buccaneers",
+     "score": 0.4,
+     "source": "Tampa Bay Buccaneers",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTzNrLUY1NTh5WElzd0hINlBuRDB6alF5TkU3TEZNbC1yNEkyc3hPU1lvV243YTl1eVU1eFM2X0FndzlRcUI3VllPRFg4SWRhcFBkeExua2xNNzJ6dm1fakJrbTMwZlA3TjlQYTNZN0lwc2Z2ZGMwMFduNEtqSFVFMWx6ZmxDU25ucmI3UWR1U0locUVkSENZZXZnaTVxemtYd3hv?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T16:33:35+00:00"
+    },
+    {
      "title": "Cade Otton\u2019s Fantasy Football Run Faces a Test With Godwin Returning - LWOSports",
      "score": -0.15,
      "source": "LWOSports",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwQTlKLXRSU09KSUNseU1yalJmQjBSUW1oaDJuR2NnenltMjZmTVJXMzduWGdtMy1JN19nV1BhNVZvZE1YRHN5Um9tWWhqaU02bnMtdTdoMTFmYUxrYmJaRDhsUUhsWHVqRklDZXZNZFRDREtNdjlsaVhyOW5rb0U?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T22:15:03+00:00"
+    },
+    {
+     "title": "Cade Otton Fantasy Outlook & Stats - FantasySP",
+     "score": 0.0,
+     "source": "FantasySP",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PN0VaOWxUYkpDLUJHejRXY25Hb2E4Q05qZGRUSUVnZDJUYng2NVIweThTNEU4aXZ0dHJJNFYzVTNJM0x3NURJbHRVRDZUaHlscnl5LW4wNlNOaXpwOEtGWldraw?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T21:13:52+00:00"
     },
     {
      "title": "Cade Otton - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News - RotoBaller",
@@ -5945,47 +5980,15 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fZDV2dTM4Y04wVHN0blc1YXhJdHBaWUtKTkEwQ3VkV24zRWxuZ0xqWkFZZEdkeHpLeFg5cTM4UVpGaFpkaG81U2hSSC05R0d2aHhPUE1yaUh4UDZyanhXbWZaMGZxMTZSdXByME00aTZEdw?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T00:38:39+00:00"
-    },
-    {
-     "title": "Anthony Gould or Cade Otton: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMS1qbXQwbHpzRlpMQ2hXbHlTaEVad3cza2JnZFdxOS1PVGxxeWRYUktVakFJMkdNLXVaYUtWVzZqLThscGNqdTZCSWhabXpqel9Gd2dfSS13VGxqN0RXa0d2em5OVWpnbUx5WWsxaUd4S0hZNlJhcGFHUzdjSnpGN3l3Ul81bmoxUklvcHpPaTBRaWthS201VHl4TXF2c19PYTBNZGlFZl9paFNNcTY3eg?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-18T22:28:10+00:00"
-    },
-    {
-     "title": "Cade Otton Week 15 Preview vs. the Saints - 95.7 WDAE",
-     "score": 0.0,
-     "source": "95.7 WDAE",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb09ZQkg4Zm8zM050TUd1ZDg1Q2ZBOHRsb2x3eEplanNIYW5fdnVZazhGX1JIMzZ5YzdJaFBiZGQ1aDNCNE5icU93dUw4QmdrSHgtZGNzemhYamFqVW1MSTBDTHBFdWU0Vi1uWllhRjlVUnNqbDJzb05TLVN1bWVqamF1SnoxYVBuTWlGcmFfQ2M?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-18T20:38:10+00:00"
-    },
-    {
-     "title": "How Unique Is Cade Otton? - JoeBucsFan.com",
-     "score": 0.0,
-     "source": "JoeBucsFan.com",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EYk9UTzFXN05xZUYyTDlhRDZPR1haMVBfLWdZekIzVVNITC1yaWFGSTVGb2I2Y1FsdTZlUzR1bEtQZzI1aHJSN1VzVHY0Vkt6VFRqM2dfam1RanVHWlZTeDdPMXo5d0VseFlESg?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-18T18:29:48+00:00"
-    },
-    {
-     "title": "Fantasy Football Week 15 Start 'Em Sit 'Em: Cade Otton or Kyle Pitts? - Sports Illustrated",
-     "score": 0.0,
-     "source": "Sports Illustrated",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU21uRmpSZXE2NnEteFg3b01WRXpwa2g1NHdXbGZCaEwxdEktSE5YUnhxUTM5WGo5ZVMzNF9BNC1DakJvMTlzQWFKSUJQb3BsVGdaaElkcUFsMlZGMDBtSFBQSHJGS01pYzl2dnFHV2cxa2xSVFRHSFVDMEJEZTdrT2NFcHVkT09FUnRibzE2OHZkYzlaZEJqaFE0cnhYN2EydDQxYjlfTQ?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-18T18:02:05+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 1.144,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.006,
+   "mult_sentiment": 1.005,
    "base": 9.786,
-   "adj": 11.26,
-   "trending_adds": 49194,
+   "adj": 11.25,
+   "trending_adds": 38658,
    "slot": "TE",
    "notes": [],
    "matchup_grade": "A",
@@ -6014,9 +6017,14 @@
    "def_ratio": 1.0,
    "implied": 29.75,
    "weather": null,
-   "sentiment": 0.045,
+   "sentiment": 0.071,
    "n_articles": 15,
    "headlines": [
+    [
+     "Bills\u2019 Josh Allen gives \u2018best back in football\u2019 James Cook props for huge game vs. Bears - Yahoo Sports",
+     0.5,
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVE9neV83MWtpaXctTnF2dXpyLW5sYkNNMjNFMk00cjA3amJCUENjZE45a3d4dGhxOTVKWVRBRXJ5Q0c1WWp5SEJ0QTJ3a0wyUnlJd0psNXE2dld5dVlfTGI1d0hwVS1nd0hVdlJJeFRxUHRWZUpKMkVmMFZadVg0blpZS2U4M0E?oc=5"
+    ],
     [
      "Dalvin Cook sends message to Bills about his brother James Cook after big game vs. Bears - Yahoo Sports",
      0.45,
@@ -6026,14 +6034,17 @@
      "Next Gen Stats: Bills' James Cook hit blazing speed on 48-yard run vs. Bears - Yahoo Sports",
      0.4,
      "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVWZ6bHhsdm5HR1ZkS2dXVHE2cEhCMU1Wa0tuRm9aZ1ZDbHhzaWpfZ2x1bTZaZXlfdWtjaERhZEp4SzRYVTM4ZS1FUFJTaXZONk12WEtVVzRUZGV0QUMteHZOOV9RUWQwdU1tRTVkVjY3M1FKYWY4Tk1HbGM2ZXVnckJEX29IZw?oc=5"
-    ],
-    [
-     "\u201cThat\u2019s how you lose great players\u201d: Josh Allen\u2019s ex-teammate calls out Joe Brady for keeping James Cook from breaking LT's record - Sportskeeda",
-     0.1,
-     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc09JaGU1d3Zxc0dNUWQxTDdwZUNGMlJtdW5KekVNWFpVbzU5TEs2M0JWcm5VZ25EaGFGUURteTFDdG16aDRjVmxfRmFoRXhNcFRKOHQ3Unl5UkRsUXFSOEozajR0ZGdQckN0WDQwMjBKVEFKNzdfRGhmNDVqNkhHRV9hMUlOcS1BZlc2V1plUE11dld0YmpqSjJScVVkODhLXzQzOWVPSEtSeEhmdUVoREI3cjFxWnBwdEdRQ08ySXIwSHJRV0xZTVRsZW44ZGxYb1lfVTdHMWI4bnc?oc=5"
     ]
    ],
    "articles": [
+    {
+     "title": "Bills\u2019 Josh Allen gives \u2018best back in football\u2019 James Cook props for huge game vs. Bears - Yahoo Sports",
+     "score": 0.5,
+     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVE9neV83MWtpaXctTnF2dXpyLW5sYkNNMjNFMk00cjA3amJCUENjZE45a3d4dGhxOTVKWVRBRXJ5Q0c1WWp5SEJ0QTJ3a0wyUnlJd0psNXE2dld5dVlfTGI1d0hwVS1nd0hVdlJJeFRxUHRWZUpKMkVmMFZadVg0blpZS2U4M0E?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-22T01:47:00+00:00"
+    },
     {
      "title": "Bills Bashed for \u2018Toxic\u2019 James Cook Decision - Yahoo Sports",
      "score": -0.05,
@@ -6145,22 +6156,14 @@
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNY0xLZHJmOUMzcXZkZjhpWTYzblRZaG5sOW9oaXIzU0pYR2xZd180a1NNUFdXbDlaQ3BacE5kZFBQU0RlMDlqSjZyUHR0SVExVkIzbmNaRFo0QWZMY25KYTJSSG9Mc2Njb2xhSXcyTkdmOHNFUGQ0akRtU0o0b1lZa2FFaElCUUozdDc2UVpnMGVldUtCeW9uMjlqNzk0Y09RZk9RWGtIZTlYdENvWm9CSHl5YzFYaHdJekswNENVLVFlQ1ljX3RBYmpyZmUwT1kxWjhpb2l2R0lXWFd6OUZZYzFCY2ZzTi1SVXJRLVZCYUhyWEk?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T20:35:23+00:00"
-    },
-    {
-     "title": "\"James Cook would be in MVP conversation\": TJ Ward makes thoughts known on Bills RB being denied historic TD by Joe Brady - Sportskeeda",
-     "score": 0.1,
-     "source": "Sportskeeda",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeW82M2RhdTlqQzNjQUY3Y3MxbExfRmhLTlJSNUNPR1RGdU1xU0h1b3Mxbm51OGdUc1dVR1V4RGwwU3YxN2hHVVRMR3ptN0Judi15TWxqS2xOTGw3c2xISElldDRNelFQRHpHT2VfaGlKLXlNaTF0SjlfYWQ2SGozRkZhb01Bc05NajhzUEZWUWhsTTRFdDh3WktmXzhyeTFhOHlZTlN1Q1ZVbk5LaUpKOFZEUGtFY3JoZ2J6LTVtLXBidGhWbURzY2NGaw?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T20:34:00+00:00"
     }
    ],
    "mult_injury": 1.0,
    "mult_matchup": 1.154,
    "mult_weather": 1.0,
-   "mult_sentiment": 1.004,
+   "mult_sentiment": 1.006,
    "base": 18.859,
-   "adj": 21.85,
+   "adj": 21.89,
    "trending_adds": 0,
    "slot": "RB",
    "notes": [],
@@ -6190,13 +6193,13 @@
    "def_ratio": 1.05,
    "implied": 24.0,
    "weather": null,
-   "sentiment": -0.087,
+   "sentiment": -0.088,
    "n_articles": 15,
    "headlines": [
     [
-     "Breece Hall's Fantasy Appeal Slipping Away as Teammate Ascends Into Lead Role - NFL News | Fantasy Football - RotoBaller",
+     "Braelon Allen's 27 Touches Put Breece Hall in the Back Seat - Draft Sharks",
      -0.5,
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbExWNHB2UUdsSi1yMS1aSG0xY1c4ekxFMFNxRENWTkJxRmkwUFR5c2lhWTBiVzhZTG9uaHAwaG8wa0d5bFcyOUI1OWxWSGhYNjBGa3l5dlhRXzBFb1BDQ0xJaGNEOW5FOEFVemo3X2FJWkdCQlpicW1XTlFEN3k3ZUFTd1Z1dkx6VE8zQTFnS0tpU1JtY2NIaVFLU2pYSl92ZHg1OTNHZnBVdVR5LVU4NHpfb3RGTUduV0d3c3VVTkg?oc=5"
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxORE1iMXNoSGl1aTNJazhlMXEtYXpzNjF6SmdSbE1MdkVKSEM2Q1pGckhvQXVMT2s2UEFVX2ZrazVyWURzdWN4UjItbmtRbGdiV1JnbWpzOEdFb3ZGT1NqZmxISVBpMXdjMnFGNUd2MkxWZlZVdU9qXy00Vk82VFpCUXhnVjJpZDNhc05yLVNYTWtfWllwa3BwOVNuenhPYncySUhrOENWUTNPTmIxX1lXczRJQTc?oc=5"
     ],
     [
      "Week 16 Fantasy Football Fallers: Do We Need to Worry About CeeDee Lamb, Amon-Ra St. Brown, and Breece Hall? - Sports Illustrated",
@@ -6227,20 +6230,28 @@
      "published": "2026-12-21T14:16:38+00:00"
     },
     {
+     "title": "Breece Hall or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQVp5ekZwY2xJaE9TQjNLdHRRTGRLcVBpbUpJNUZOc3EzRGRjQUxGcVNXWHFoNjZjbjdXb0l0dkxBMlBnU1J4QmREbGVMTWRtWnZTal82SXVjTFd3SGpZa0U0TWpobmhzTHJUWXhjNUlOQVU5UVRrdGUtNkhuV0pYWXZaU1F3NjZmWnVMYkxlbzEtZ1RueklfNlQ1RXZFNEZEcXN4S3JDbjRiTGZLbFB3c0thU00?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T07:57:20+00:00"
+    },
+    {
+     "title": "Braelon Allen's 27 Touches Put Breece Hall in the Back Seat - Draft Sharks",
+     "score": -0.5,
+     "source": "Draft Sharks",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORE1iMXNoSGl1aTNJazhlMXEtYXpzNjF6SmdSbE1MdkVKSEM2Q1pGckhvQXVMT2s2UEFVX2ZrazVyWURzdWN4UjItbmtRbGdiV1JnbWpzOEdFb3ZGT1NqZmxISVBpMXdjMnFGNUd2MkxWZlZVdU9qXy00Vk82VFpCUXhnVjJpZDNhc05yLVNYTWtfWllwa3BwOVNuenhPYncySUhrOENWUTNPTmIxX1lXczRJQTc?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-21T07:46:10+00:00"
+    },
+    {
      "title": "Why Breece Hall could be the offseason's top trade fantasy candidate - Yahoo Sports",
      "score": 0.0,
      "source": "Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc245ZTBxZ01TT2VONGtVeHhVbS1yeklYa00wVlYwekRwanZRbm1mMGFXS181ZU5OOEF1TUs4NUI4YzBLTDdRanZMOFdETHFBcTNzQzFkd3NTUFFlXzBwakZGcnY0ODIxcmV2dDZrdFdyMkFuU1NRdmtWalE4dVZTenpYRU9vUU5aSXRqcnpvaERjeG9uaktsekNWMHFfWTZxY2pEeXhDRzVtZm8wN2V3ZXR3Yw?oc=5",
      "scorer": "llm",
      "published": "2026-12-21T04:11:00+00:00"
-    },
-    {
-     "title": "Breece Hall's Fantasy Appeal Slipping Away as Teammate Ascends Into Lead Role - NFL News | Fantasy Football - RotoBaller",
-     "score": -0.5,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbExWNHB2UUdsSi1yMS1aSG0xY1c4ekxFMFNxRENWTkJxRmkwUFR5c2lhWTBiVzhZTG9uaHAwaG8wa0d5bFcyOUI1OWxWSGhYNjBGa3l5dlhRXzBFb1BDQ0xJaGNEOW5FOEFVemo3X2FJWkdCQlpicW1XTlFEN3k3ZUFTd1Z1dkx6VE8zQTFnS0tpU1JtY2NIaVFLU2pYSl92ZHg1OTNHZnBVdVR5LVU4NHpfb3RGTUduV0d3c3VVTkg?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-21T01:27:15+00:00"
     },
     {
      "title": "Breece Hall Outplayed by Allen in Week 15 win - Fantasy Footballers Podcast",
@@ -6259,28 +6270,20 @@
      "published": "2026-12-21T01:11:36+00:00"
     },
     {
+     "title": "Breece Hall or Omar Cooper Jr.: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
+     "score": 0.0,
+     "source": "RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGJmT3VJeDVvbTNpWkQwU0RWQXB5a1ZWeDZjVDRXS21RVjJEZXJVTnVONEw4UnUtZWFibmJCSWF2QnFENVFCVlJWd3FUT193aHM5NkliQ1RPZzR1Sk9RUFVkeVMtaWJCa0RodG91UlVvYWdtRE9xX293bkhMUm45U0tjaklQazA5SllTV0NTaDB4SDhTSDNyRWw1azhPZ3Y0ZkVZbG1tNktUQWt6eU1LUDRR?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-20T21:29:10+00:00"
+    },
+    {
      "title": "Breece Hall Fantasy Outlook & Stats - FantasySP",
      "score": 0.0,
      "source": "FantasySP",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9leTlPLVN4dW44ZGFNaXR4LThZdUJxS1ZkY0lZMTBGZWtNMElpY2V1ZkhkZ1RRNU54WS1hY0lzTS05OU1hNTBwWFMzYXc2Q1FtZy1nUjVWRDRrYXlVLTZ1SXNuUHY?oc=5",
      "scorer": "llm",
      "published": "2026-12-20T21:29:09+00:00"
-    },
-    {
-     "title": "Breece Hall or Raheim Sanders - FantasySP",
-     "score": 0.0,
-     "source": "FantasySP",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaeHJ0UDVVQ2tCSEQtcWk2ZkFHM0EzSFFFb2JTMUFndElWN0NRbUxDZ2QyMWZ3NnkzZ3pVQmRaa1pmQlNTaHhjNzBrZW5JMEVJMDhCSWthREFCaUNiVDJOd3YyeDl0eVlDYm1VMzY0NE9jbUFVMDNKeDdtOUg?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T20:27:05+00:00"
-    },
-    {
-     "title": "Breece Hall or Omar Cooper Jr.: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-     "score": 0.0,
-     "source": "RotoBaller",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGJmT3VJeDVvbTNpWkQwU0RWQXB5a1ZWeDZjVDRXS21RVjJEZXJVTnVONEw4UnUtZWFibmJCSWF2QnFENVFCVlJWd3FUT193aHM5NkliQ1RPZzR1Sk9RUFVkeVMtaWJCa0RodG91UlVvYWdtRE9xX293bkhMUm45U0tjaklQazA5SllTV0NTaDB4SDhTSDNyRWw1azhPZ3Y0ZkVZbG1tNktUQWt6eU1LUDRR?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-20T18:22:44+00:00"
     },
     {
      "title": "Who Should I Start for Week 15? Braelon Allen, Ashton Jeanty, Adonai Mitchell, Breece Hall, George Pickens, Konata Mumpfield, Jaylen Waddle, Tre Tucker, Courtland Sutton - RotoBaller",
@@ -6307,14 +6310,6 @@
      "published": "2026-12-19T22:37:01+00:00"
     },
     {
-     "title": "Breece Hall 'Likes' A Post That Takes a Swipe Against Garrett Wilson - AOL.ca",
-     "score": 0.0,
-     "source": "AOL.ca",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xanltYVRkRjFxZUxDQ3gyaTJFNVNCUTh5MVFUVGQ5a0JKdWZKWkRwVFNFeldnaTQ5eWh0TzhxaXlCZjRPUGRfVVZSLVYwLWdHeTZvcFdsc29rMUFDX2FHMzBiR19UR3NIY0NRN1ItNjExb1NBT01yd3Z1OA?oc=5",
-     "scorer": "llm",
-     "published": "2026-12-19T18:37:07+00:00"
-    },
-    {
      "title": "Breece Hall 'Likes' A Post That Takes a Swipe Against Garrett Wilson - AOL.com",
      "score": 0.0,
      "source": "AOL.com",
@@ -6329,6 +6324,14 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjB3VkprajNmbmFaQUg0c05FYV9jWDk0d0FhLUU5b295NU1rc0VTS2JFejE4RnlWOURXeTBubGFsaDktZFllMFRXZlVEV0twX3llY01HREppRWhSREtTU2hzYVc3bV9IQUNCMEFLUjVmRzkxTEhOZ0xrX2l5bnBvUFM2ajlvLXpJVFA4aDFVUUJKaEM3UElOdzZRUk5FWUlVZHg4Wm8wZ29FdEZYQ0E?oc=5",
      "scorer": "llm",
      "published": "2026-12-19T18:00:30+00:00"
+    },
+    {
+     "title": "Breece Hall Fantasy Football News, Rankings, Projections | New York Jets - FantasyPros",
+     "score": 0.0,
+     "source": "FantasyPros",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsYkh5V1RlMEd6SlpTb1lsOFp0R3ozTHZ4cHRlcGNFSmN6R3JZUFNyemN3VFdTalpMSXFBdHhRanJPd3U2d1JIVHA3cXJncmpLbWwwVXhSdk1wSEdKMkxHbFMyMjMwVF9pM3VsM2RsQmpDaUZiUFE?oc=5",
+     "scorer": "llm",
+     "published": "2026-12-19T08:00:00+00:00"
     }
    ],
    "mult_injury": 1.0,
@@ -6425,14 +6428,48 @@
  },
  "waiver_recs": [
   {
+   "player_id": "1433",
+   "weekly_gain": 10.47,
+   "ros_gain": 9.35,
+   "drop_id": null,
+   "bid": "$2 of $15",
+   "score": 19.69,
+   "bid_detail": {
+    "value": 10.5,
+    "horizon": 0,
+    "rivals": 0,
+    "teams": 11,
+    "rival_max_budget": null,
+    "trending_adds": 93528,
+    "pct": 0.107
+   }
+  },
+  {
+   "player_id": "12185",
+   "weekly_gain": 11.63,
+   "ros_gain": 10.18,
+   "drop_id": null,
+   "bid": "$2 of $15",
+   "score": 16.72,
+   "bid_detail": {
+    "value": 11.6,
+    "horizon": 0,
+    "rivals": 11,
+    "teams": 11,
+    "rival_max_budget": 100,
+    "trending_adds": 0,
+    "pct": 0.147
+   }
+  },
+  {
    "player_id": "4943",
-   "weekly_gain": 9.52,
+   "weekly_gain": 9.55,
    "ros_gain": 13.32,
    "drop_id": "12472",
    "bid": "$1 of $15",
-   "score": 16.18,
+   "score": 16.21,
    "bid_detail": {
-    "value": 9.5,
+    "value": 9.6,
     "horizon": 0,
     "rivals": 0,
     "teams": 11,
@@ -6442,14 +6479,31 @@
    }
   },
   {
+   "player_id": "3678",
+   "weekly_gain": 8.31,
+   "ros_gain": 8.65,
+   "drop_id": null,
+   "bid": "$2 of $15",
+   "score": 16.03,
+   "bid_detail": {
+    "value": 8.3,
+    "horizon": 0,
+    "rivals": 5,
+    "teams": 11,
+    "rival_max_budget": 100,
+    "trending_adds": 28755,
+    "pct": 0.111
+   }
+  },
+  {
    "player_id": "9229",
-   "weekly_gain": 7.92,
+   "weekly_gain": 8.02,
    "ros_gain": 14.3,
    "drop_id": "12472",
    "bid": "$1 of $15",
-   "score": 15.07,
+   "score": 15.17,
    "bid_detail": {
-    "value": 7.9,
+    "value": 8.0,
     "horizon": 0,
     "rivals": 0,
     "teams": 11,
@@ -6459,139 +6513,88 @@
    }
   },
   {
-   "player_id": "1433",
-   "weekly_gain": 1.75,
-   "ros_gain": 9.35,
+   "player_id": "6650",
+   "weekly_gain": 8.38,
+   "ros_gain": 6.21,
    "drop_id": null,
-   "bid": "$1 of $15",
-   "score": 11.05,
+   "bid": "$2 of $15",
+   "score": 14.75,
    "bid_detail": {
-    "value": 1.8,
-    "horizon": 0,
-    "rivals": 0,
-    "teams": 11,
-    "rival_max_budget": null,
-    "trending_adds": 101392,
-    "pct": 0.023
-   }
-  },
-  {
-   "player_id": "12524",
-   "weekly_gain": 1.07,
-   "ros_gain": 8.22,
-   "drop_id": "12472",
-   "bid": "$1 of $15",
-   "score": 9.26,
-   "bid_detail": {
-    "value": 1.1,
-    "horizon": 0,
-    "rivals": 0,
-    "teams": 11,
-    "rival_max_budget": null,
-    "trending_adds": 58240,
-    "pct": 0.013
-   }
-  },
-  {
-   "player_id": "11562",
-   "weekly_gain": 0.0,
-   "ros_gain": 8.66,
-   "drop_id": "12472",
-   "bid": "$1 of $15",
-   "score": 8.16,
-   "bid_detail": {
-    "value": 0.0,
-    "horizon": 0,
-    "rivals": 0,
-    "teams": 11,
-    "rival_max_budget": null,
-    "trending_adds": 45216,
-    "pct": 0.0
-   }
-  },
-  {
-   "player_id": "12185",
-   "weekly_gain": 2.95,
-   "ros_gain": 10.18,
-   "drop_id": null,
-   "bid": "$1 of $15",
-   "score": 8.04,
-   "bid_detail": {
-    "value": 3.0,
-    "horizon": 0,
-    "rivals": 11,
-    "teams": 11,
-    "rival_max_budget": 100,
-    "trending_adds": 0,
-    "pct": 0.047
-   }
-  },
-  {
-   "player_id": "6797",
-   "weekly_gain": 1.77,
-   "ros_gain": 12.08,
-   "drop_id": "12472",
-   "bid": "$1 of $15",
-   "score": 7.81,
-   "bid_detail": {
-    "value": 1.8,
-    "horizon": 0,
-    "rivals": 0,
-    "teams": 11,
-    "rival_max_budget": null,
-    "trending_adds": 0,
-    "pct": 0.01
-   }
-  },
-  {
-   "player_id": "3678",
-   "weekly_gain": 0.0,
-   "ros_gain": 8.65,
-   "drop_id": null,
-   "bid": "$1 of $15",
-   "score": 7.74,
-   "bid_detail": {
-    "value": 0.0,
+    "value": 8.4,
     "horizon": 0,
     "rivals": 5,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 29505,
-    "pct": 0.0
+    "trending_adds": 25160,
+    "pct": 0.11
    }
   },
   {
    "player_id": "1264",
-   "weekly_gain": 0.0,
-   "ros_gain": 7.14,
+   "weekly_gain": 7.21,
+   "ros_gain": 6.99,
    "drop_id": null,
    "bid": "$1 of $15",
-   "score": 7.2,
+   "score": 14.34,
    "bid_detail": {
-    "value": 0.0,
+    "value": 7.2,
     "horizon": 0,
-    "rivals": 5,
+    "rivals": 2,
     "teams": 11,
-    "rival_max_budget": 100,
-    "trending_adds": 36900,
-    "pct": 0.0
+    "rival_max_budget": 71,
+    "trending_adds": 36912,
+    "pct": 0.083
    }
   },
   {
-   "player_id": "6650",
-   "weekly_gain": 0.0,
-   "ros_gain": 6.21,
+   "player_id": "2747",
+   "weekly_gain": 9.84,
+   "ros_gain": 8.34,
    "drop_id": null,
    "bid": "$1 of $15",
-   "score": 6.36,
+   "score": 14.01,
    "bid_detail": {
-    "value": 0.0,
+    "value": 9.8,
     "horizon": 0,
-    "rivals": 5,
+    "rivals": 2,
     "teams": 11,
-    "rival_max_budget": 100,
-    "trending_adds": 24840,
-    "pct": 0.0
+    "rival_max_budget": 71,
+    "trending_adds": 0,
+    "pct": 0.059
+   }
+  },
+  {
+   "player_id": "5189",
+   "weekly_gain": 9.62,
+   "ros_gain": 8.21,
+   "drop_id": null,
+   "bid": "$1 of $15",
+   "score": 13.72,
+   "bid_detail": {
+    "value": 9.6,
+    "horizon": 0,
+    "rivals": 2,
+    "teams": 11,
+    "rival_max_budget": 71,
+    "trending_adds": 0,
+    "pct": 0.058
+   }
+  },
+  {
+   "player_id": "2020",
+   "weekly_gain": 8.66,
+   "ros_gain": 8.62,
+   "drop_id": null,
+   "bid": "$1 of $15",
+   "score": 12.97,
+   "bid_detail": {
+    "value": 8.7,
+    "horizon": 0,
+    "rivals": 0,
+    "teams": 11,
+    "rival_max_budget": null,
+    "trending_adds": 0,
+    "pct": 0.039
    }
   }
  ],
@@ -6606,8 +6609,9 @@
  },
  "alerts": [
   "11557",
-  "11584"
+  "11584",
+  "13968"
  ],
- "total": 126.84,
+ "total": 118.21,
  "warnings": []
 }
