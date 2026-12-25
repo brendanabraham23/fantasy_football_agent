@@ -1,5 +1,5 @@
 # Brendobendo - Week 16, 2026
-_Refounders Football League   - generated Thu Dec 24 11:48 PM_
+_Refounders Football League   - generated Fri Dec 25 02:44 AM_
 
 ## Recommended lineup
 
@@ -9,19 +9,20 @@ _Refounders Football League   - generated Thu Dec 24 11:48 PM_
 | RB | Ashton Jeanty | RB | LV | vs TEN | 16.5 | 17.5 | C (19/32) | 27.2 | Indoors | +0.03 (15) | - | **18.7** |
 | RB | James Cook III | RB | BUF | @ DEN | 16.6 | 17.5 | B (21/32) | 27.8 | 53F, wind 7mph | +0.04 (15) | - | **17.7** |
 | WR | Matthew Golden | WR | GB | @ CHI | 17.7 | 19.8 | B (21/32) | 22.0 | 29F, wind 13mph | +0.04 (15) | - | **16.9** |
-| WR | Jalen Coker | WR | CAR | @ PIT | 11.6 | 7.9 | D (9/32) | 22.8 | 36F, wind 4mph, snow | -0.26 (15) | - | **10.2** |
-| TE | Cade Otton | TE | TB | @ ATL | 7.0 | 12.2 | C (14/32) | 22.8 | 46F, wind 13mph | +0.04 (15) | - | **7.5** |
-| FLEX | Breece Hall | RB | NYJ | vs NE | 11.3 | 7.2 | B (20/32) | 22.2 | 47F, wind 4mph | -0.09 (15) | - | **11.3** |
+| WR | Jalen Coker | WR | CAR | @ PIT | 11.6 | 7.9 | D (9/32) | 22.8 | 39F, wind 3mph, snow | -0.26 (15) | Questionable | **8.7** |
+| TE | Cade Otton | TE | TB | @ ATL | 7.0 | 12.2 | C (14/32) | 22.8 | 48F, wind 14mph | +0.04 (15) | - | **7.5** |
+| FLEX | Breece Hall | RB | NYJ | vs NE | 11.3 | 7.2 | B (20/32) | 22.2 | 45F, wind 3mph | -0.09 (15) | - | **11.3** |
 | K | Jason Myers | K | SEA | vs LA | 8.3 | 11.7 | B (24/32) | 21.0 | 41F, wind 7mph | +0.14 (15) | - | **9.5** |
 | DEF | Denver Broncos | DEF | DEN | vs BUF | 6.1 | 5.0 | - (-) | 24.8 | 53F, wind 7mph | +0.00 (0) | - | **5.1** |
 
-Projected lineup total (adjusted): **124.3**
+Projected lineup total (adjusted): **122.7**
 
 Your current Sleeper lineup already matches the recommendation.
 
 ## Injury and bye alerts
 
 - Bucky Irving (RB, TB): Doubtful (Personal)
+- Jalen Coker (WR, CAR): Questionable (Quadriceps)
 
 ## Roster rankings by position
 
@@ -30,7 +31,7 @@ Your current Sleeper lineup already matches the recommendation.
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Jared Goff | QB | DET | vs NYG | 24.0 | 20.3 | A (26/32) | 28.2 | Indoors | +0.04 (15) | - | **27.5** |
-| 2 | Malik Willis | QB | MIA | vs LAC | 20.4 | 5.1 | C (14/32) | 19.0 | 78F, wind 8mph | +0.02 (15) | - | **14.7** |
+| 2 | Malik Willis | QB | MIA | vs LAC | 20.4 | 5.1 | C (14/32) | 19.0 | 79F, wind 7mph | +0.02 (15) | - | **14.7** |
 
 ### RB
 
@@ -38,23 +39,23 @@ Your current Sleeper lineup already matches the recommendation.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Ashton Jeanty | RB | LV | vs TEN | 16.5 | 17.5 | C (19/32) | 27.2 | Indoors | +0.03 (15) | - | **18.7** |
 | 2 | James Cook III | RB | BUF | @ DEN | 16.6 | 17.5 | B (21/32) | 27.8 | 53F, wind 7mph | +0.04 (15) | - | **17.7** |
-| 3 | Breece Hall | RB | NYJ | vs NE | 11.3 | 7.2 | B (20/32) | 22.2 | 47F, wind 4mph | -0.09 (15) | - | **11.3** |
-| 4 | Raheim Sanders | RB | CLE | @ BAL | 6.2 | 12.1 | D (7/32) | 19.2 | 42F, wind 6mph | +0.00 (15) | - | **6.4** |
-| 5 | Bucky Irving | RB | TB | @ ATL | 0.0 | 15.3 | A (28/32) | 22.8 | 46F, wind 13mph | +0.11 (15) | Doubtful | **1.5** |
+| 3 | Breece Hall | RB | NYJ | vs NE | 11.3 | 7.2 | B (20/32) | 22.2 | 45F, wind 3mph | -0.09 (15) | - | **11.3** |
+| 4 | Raheim Sanders | RB | CLE | @ BAL | 6.2 | 12.1 | D (7/32) | 19.2 | 44F, wind 8mph | +0.00 (15) | - | **6.4** |
+| 5 | Bucky Irving | RB | TB | @ ATL | 0.0 | 15.3 | A (28/32) | 22.8 | 48F, wind 14mph | +0.11 (15) | Doubtful | **1.5** |
 
 ### WR
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Matthew Golden | WR | GB | @ CHI | 17.7 | 19.8 | B (21/32) | 22.0 | 29F, wind 13mph | +0.04 (15) | - | **16.9** |
-| 2 | Jalen Coker | WR | CAR | @ PIT | 11.6 | 7.9 | D (9/32) | 22.8 | 36F, wind 4mph, snow | -0.26 (15) | - | **10.2** |
+| 2 | Jalen Coker | WR | CAR | @ PIT | 11.6 | 7.9 | D (9/32) | 22.8 | 39F, wind 3mph, snow | -0.26 (15) | Questionable | **8.7** |
 | 3 | Devaughn Vele | WR | NO | vs ARI | 8.2 | 6.0 | C (14/32) | 25.5 | Indoors | -0.07 (15) | - | **7.8** |
 
 ### TE
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Cade Otton | TE | TB | @ ATL | 7.0 | 12.2 | C (14/32) | 22.8 | 46F, wind 13mph | +0.04 (15) | - | **7.5** |
+| 1 | Cade Otton | TE | TB | @ ATL | 7.0 | 12.2 | C (14/32) | 22.8 | 48F, wind 14mph | +0.04 (15) | - | **7.5** |
 
 ### K
 
@@ -75,16 +76,16 @@ _On IR/taxi: Joe Milton (IR)_
 
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Spencer Rattler | QB | NO | vs ARI | 27.3 | 24.9 | +0.0 | +16.7 | 281032 | Devaughn Vele | $1 of $15 |
-| Baltimore Ravens | DEF | BAL | vs CLE | 9.2 | 10.0 | +4.1 | +4.7 | 180840 | Buffalo Bills | $1 of $15 |
-| Los Angeles Chargers | DEF | LAC | @ MIA | 9.5 | 12.0 | +4.3 | +5.4 | 72186 | Buffalo Bills | $1 of $15 |
-| Detroit Lions | DEF | DET | vs NYG | 7.9 | 10.3 | +2.8 | +4.2 | 408519 | Buffalo Bills | $1 of $15 |
-| Charlie Smyth | K | NO | vs ARI | 9.0 | 6.7 | +0.0 | +7.7 | 233368 | - | $1 of $15 |
-| Gunnar Helm | TE | TEN | @ LV | 9.5 | 10.0 | +2.0 | +1.7 | 614264 | Devaughn Vele | $1 of $15 |
-| New York Jets | DEF | NYJ | vs NE | 8.5 | 8.0 | +3.4 | +3.6 | 50590 | Buffalo Bills | $1 of $15 |
-| Chase McLaughlin | K | TB | @ ATL | 8.0 | 7.3 | +0.0 | +8.2 | 94272 | - | $1 of $15 |
-| Jordan Addison | WR | MIN | vs WAS | 11.5 | 13.2 | +1.4 | +4.4 | 135135 | Devaughn Vele | $1 of $15 |
-| Anthony Richardson Sr. | QB | IND | vs CIN | 23.8 | 26.2 | +0.0 | +16.5 | - | Devaughn Vele | $1 of $15 |
+| Spencer Rattler | QB | NO | vs ARI | 27.3 | 24.9 | +0.0 | +16.7 | 288280 | Devaughn Vele | $1 of $15 |
+| Baltimore Ravens | DEF | BAL | vs CLE | 9.2 | 10.0 | +4.1 | +4.7 | 184029 | Buffalo Bills | $1 of $15 |
+| Los Angeles Chargers | DEF | LAC | @ MIA | 9.5 | 12.0 | +4.3 | +5.4 | 72123 | Buffalo Bills | $1 of $15 |
+| Detroit Lions | DEF | DET | vs NYG | 7.9 | 10.3 | +2.8 | +4.2 | 403677 | Buffalo Bills | $1 of $15 |
+| Jordan Addison | WR | MIN | vs WAS | 11.5 | 13.2 | +2.9 | +4.4 | 130329 | Devaughn Vele | $1 of $15 |
+| Charlie Smyth | K | NO | vs ARI | 9.0 | 6.7 | +0.0 | +7.7 | 251312 | - | $1 of $15 |
+| Gunnar Helm | TE | TEN | @ LV | 9.5 | 10.0 | +2.0 | +1.7 | 595798 | Devaughn Vele | $1 of $15 |
+| New York Jets | DEF | NYJ | vs NE | 8.5 | 8.0 | +3.4 | +3.6 | 51910 | Buffalo Bills | $1 of $15 |
+| Chase McLaughlin | K | TB | @ ATL | 8.0 | 7.3 | +0.0 | +8.2 | 98232 | - | $1 of $15 |
+| Xavier Restrepo | WR | TEN | @ LV | 11.0 | 10.8 | +2.4 | +2.7 | 137236 | Devaughn Vele | $1 of $15 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
