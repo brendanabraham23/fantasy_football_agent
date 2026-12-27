@@ -1,5 +1,5 @@
 # Brendobendo - Week 16, 2026
-_Refounders Football League   - generated Sun Dec 27 09:01 PM_
+_Refounders Football League   - generated Sun Dec 27 11:05 PM_
 
 ## Recommended lineup
 
@@ -15,7 +15,7 @@ _Refounders Football League   - generated Sun Dec 27 09:01 PM_
 | K | Jason Myers | K | SEA | vs LA | 8.2 | 11.7 | B (24/32) | 21.0 | - | +0.20 (15) | - | **9.5** |
 | DEF | Buffalo Bills | DEF | BUF | @ DEN | 6.6 | 2.0 | - (-) | 28.2 | - | +0.00 (0) | - | **4.9** |
 
-Projected lineup total (adjusted): **123.7**
+Projected lineup total (adjusted): **123.8**
 
 ### Changes vs. your current Sleeper lineup
 
@@ -79,16 +79,16 @@ _On IR/taxi: Joe Milton (IR)_
 
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Spencer Rattler | QB | NO | vs ARI | 27.2 | 24.9 | +0.0 | +16.5 | 72000 | Devaughn Vele | $1 of $15 |
-| Xavier Restrepo | WR | TEN | @ LV | 12.5 | 10.8 | +3.6 | +3.5 | 115236 | Devaughn Vele | $1 of $15 |
-| Quentin Johnston | WR | LAC | @ MIA | 11.3 | 13.6 | +2.4 | +4.9 | 136192 | Devaughn Vele | $1 of $15 |
-| Baltimore Ravens | DEF | BAL | vs CLE | 9.2 | 10.0 | +4.3 | +4.0 | 32004 | Denver Broncos | $1 of $15 |
-| Gunnar Helm | TE | TEN | @ LV | 10.2 | 10.0 | +3.0 | +2.0 | 245602 | Devaughn Vele | $1 of $15 |
-| Detroit Lions | DEF | DET | vs NYG | 7.9 | 10.3 | +3.0 | +3.5 | 75951 | Denver Broncos | $1 of $15 |
-| Charlie Smyth | K | NO | vs ARI | 9.2 | 6.7 | +0.0 | +7.7 | 89864 | - | $1 of $15 |
+| Spencer Rattler | QB | NO | vs ARI | 27.2 | 24.9 | +0.0 | +16.5 | 68824 | Devaughn Vele | $1 of $15 |
+| Xavier Restrepo | WR | TEN | @ LV | 12.7 | 10.8 | +3.8 | +3.6 | 90160 | Devaughn Vele | $1 of $15 |
+| Quentin Johnston | WR | LAC | @ MIA | 11.3 | 13.6 | +2.4 | +4.9 | 119343 | Devaughn Vele | $1 of $15 |
+| Baltimore Ravens | DEF | BAL | vs CLE | 9.2 | 10.0 | +4.3 | +4.0 | 25884 | Denver Broncos | $1 of $15 |
+| Gunnar Helm | TE | TEN | @ LV | 10.2 | 10.0 | +3.1 | +2.0 | 225113 | Devaughn Vele | $1 of $15 |
+| Detroit Lions | DEF | DET | vs NYG | 7.9 | 10.3 | +3.0 | +3.5 | 70695 | Denver Broncos | $1 of $15 |
+| Charlie Smyth | K | NO | vs ARI | 9.2 | 6.7 | +0.0 | +7.7 | 74496 | - | $1 of $15 |
 | Anthony Richardson Sr. | QB | IND | vs CIN | 19.1 | 26.2 | +0.0 | +16.1 | - | Devaughn Vele | $1 of $15 |
-| Keenan Allen | WR | SF | @ KC | 9.6 | 10.7 | +0.8 | +4.1 | 118848 | Devaughn Vele | $1 of $15 |
-| Chase McLaughlin | K | TB | @ ATL | 7.7 | 7.3 | +0.0 | +8.1 | 26312 | - | $1 of $15 |
+| Keenan Allen | WR | SF | @ KC | 9.6 | 10.7 | +0.7 | +4.0 | 99736 | Devaughn Vele | $1 of $15 |
+| Chase McLaughlin | K | TB | @ ATL | 7.7 | 7.3 | +0.0 | +8.1 | 23128 | - | $1 of $15 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
