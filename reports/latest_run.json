@@ -5,7 +5,7 @@
   "league_id": "1389327094277767168",
   "season": 2026,
   "week": 16,
-  "generated_at": "2026-12-27T16:48:21+00:00",
+  "generated_at": "2026-12-27T17:47:55+00:00",
   "options": {
    "news": true,
    "weather": true
@@ -2279,6 +2279,45 @@
    "ros_value": 9.18,
    "group": "candidate"
   },
+  "13296": {
+   "player_id": "13296",
+   "name": "Caleb Douglas",
+   "position": "WR",
+   "team": "MIA",
+   "opp": "LAC",
+   "is_home": true,
+   "on_bye": false,
+   "injury_status": null,
+   "injury_detail": null,
+   "proj": 12.21,
+   "recent_avg": 9.0,
+   "recent_games": 3,
+   "usage_pts": 6.8,
+   "targets_avg": 3.7,
+   "carries_avg": 0.0,
+   "recent_form": 7.35,
+   "def_rank": 17,
+   "def_teams": 32,
+   "def_ratio": 1.01,
+   "implied": 19.0,
+   "weather": "79F, wind 5mph",
+   "sentiment": 0.0,
+   "n_articles": 0,
+   "headlines": [],
+   "articles": [],
+   "mult_injury": 1.0,
+   "mult_matchup": 0.922,
+   "mult_weather": 1.0,
+   "mult_sentiment": 1.0,
+   "base": 10.752,
+   "adj": 9.91,
+   "trending_adds": 93208,
+   "slot": null,
+   "notes": [],
+   "matchup_grade": "C",
+   "ros_value": 10.61,
+   "group": "candidate"
+  },
   "11783": {
    "player_id": "11783",
    "name": "Ryan Flournoy",
@@ -4034,45 +4073,6 @@
    "notes": [],
    "matchup_grade": "F",
    "ros_value": 3.98,
-   "group": "candidate"
-  },
-  "12535": {
-   "player_id": "12535",
-   "name": "Isaac TeSlaa",
-   "position": "WR",
-   "team": "DET",
-   "opp": "NYG",
-   "is_home": true,
-   "on_bye": false,
-   "injury_status": null,
-   "injury_detail": null,
-   "proj": 4.3,
-   "recent_avg": 4.6,
-   "recent_games": 3,
-   "usage_pts": 2.47,
-   "targets_avg": 1.3,
-   "carries_avg": 0.0,
-   "recent_form": 3.0,
-   "def_rank": 13,
-   "def_teams": 32,
-   "def_ratio": 0.98,
-   "implied": 28.25,
-   "weather": "Indoors",
-   "sentiment": 0.0,
-   "n_articles": 0,
-   "headlines": [],
-   "articles": [],
-   "mult_injury": 1.0,
-   "mult_matchup": 1.11,
-   "mult_weather": 1.0,
-   "mult_sentiment": 1.0,
-   "base": 3.9099999999999997,
-   "adj": 4.34,
-   "trending_adds": 311984,
-   "slot": null,
-   "notes": [],
-   "matchup_grade": "C",
-   "ros_value": 4.45,
    "group": "candidate"
   },
   "4018": {
@@ -6495,11 +6495,11 @@
    "bid_detail": {
     "value": 3.9,
     "horizon": 0,
-    "rivals": 6,
+    "rivals": 7,
     "teams": 11,
     "rival_max_budget": 100,
     "trending_adds": 107880,
-    "pct": 0.07
+    "pct": 0.074
    }
   },
   {
@@ -6512,11 +6512,11 @@
    "bid_detail": {
     "value": 2.6,
     "horizon": 0,
-    "rivals": 6,
+    "rivals": 7,
     "teams": 11,
     "rival_max_budget": 100,
     "trending_adds": 124292,
-    "pct": 0.05
+    "pct": 0.053
    }
   },
   {
@@ -6614,28 +6614,28 @@
    "bid_detail": {
     "value": 1.1,
     "horizon": 0,
-    "rivals": 7,
+    "rivals": 8,
     "teams": 11,
     "rival_max_budget": 100,
     "trending_adds": 102808,
-    "pct": 0.023
+    "pct": 0.024
    }
   },
   {
-   "player_id": "6650",
-   "weekly_gain": 0.0,
-   "ros_gain": 8.12,
-   "drop_id": null,
+   "player_id": "13296",
+   "weekly_gain": 1.36,
+   "ros_gain": 3.46,
+   "drop_id": "11834",
    "bid": "$1 of $15",
-   "score": 7.5,
+   "score": 7.64,
    "bid_detail": {
-    "value": 0.0,
+    "value": 1.4,
     "horizon": 0,
-    "rivals": 5,
+    "rivals": 8,
     "teams": 11,
     "rival_max_budget": 100,
-    "trending_adds": 30272,
-    "pct": 0.0
+    "trending_adds": 93208,
+    "pct": 0.029
    }
   }
  ],

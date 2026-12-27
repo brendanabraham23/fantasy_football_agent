@@ -1,5 +1,5 @@
 # Brendobendo - Week 16, 2026
-_Refounders Football League   - generated Sun Dec 27 04:48 PM_
+_Refounders Football League   - generated Sun Dec 27 05:47 PM_
 
 ## Recommended lineup
 
@@ -88,7 +88,7 @@ _On IR/taxi: Joe Milton (IR)_
 | Charlie Smyth | K | NO | vs ARI | 9.1 | 6.7 | +0.0 | +7.7 | 109704 | - | $1 of $15 |
 | Anthony Richardson Sr. | QB | IND | vs CIN | 19.1 | 26.2 | +0.0 | +16.2 | - | Devaughn Vele | $1 of $15 |
 | Keenan Allen | WR | SF | @ KC | 9.7 | 10.7 | +1.1 | +4.1 | 102808 | Devaughn Vele | $1 of $15 |
-| Chase McLaughlin | K | TB | @ ATL | 7.8 | 7.3 | +0.0 | +8.1 | 30272 | - | $1 of $15 |
+| Caleb Douglas | WR | MIA | vs LAC | 9.9 | 9.0 | +1.4 | +3.5 | 93208 | Devaughn Vele | $1 of $15 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
