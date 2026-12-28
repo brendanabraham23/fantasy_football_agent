@@ -1,21 +1,21 @@
 # Brendobendo - Week 16, 2026
-_Refounders Football League   - generated Sun Dec 27 11:05 PM_
+_Refounders Football League   - generated Mon Dec 28 10:48 PM_
 
 ## Recommended lineup
 
 | Slot | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Jared Goff | QB | DET | vs NYG | 24.1 | 20.3 | A (26/32) | 28.2 | Indoors | +0.02 (15) | - | **27.5** |
-| RB | Ashton Jeanty | RB | LV | vs TEN | 17.4 | 17.5 | C (19/32) | 27.8 | Indoors | +0.06 (15) | - | **19.6** |
-| RB | James Cook III | RB | BUF | @ DEN | 16.6 | 17.5 | B (21/32) | 28.2 | - | +0.04 (15) | - | **17.9** |
-| WR | Matthew Golden | WR | GB | @ CHI | 17.6 | 19.8 | B (21/32) | 22.0 | - | +0.17 (15) | - | **17.0** |
-| WR | Jalen Coker | WR | CAR | @ PIT | 11.3 | 7.9 | D (9/32) | 22.8 | 47F, wind 5mph | -0.15 (15) | Questionable | **8.9** |
-| TE | Cade Otton | TE | TB | @ ATL | 6.8 | 12.2 | C (14/32) | 21.8 | 41F, wind 4mph | +0.00 (15) | - | **7.2** |
-| FLEX | Breece Hall | RB | NYJ | vs NE | 11.3 | 7.2 | B (20/32) | 22.0 | 46F, wind 3mph | -0.06 (15) | - | **11.2** |
-| K | Jason Myers | K | SEA | vs LA | 8.2 | 11.7 | B (24/32) | 21.0 | - | +0.20 (15) | - | **9.5** |
+| QB | Jared Goff | QB | DET | vs NYG | 24.3 | 20.3 | A (26/32) | 28.8 | Indoors | +0.01 (15) | - | **27.7** |
+| RB | Ashton Jeanty | RB | LV | vs TEN | 17.4 | 17.5 | C (19/32) | 27.5 | Indoors | +0.30 (15) | - | **19.9** |
+| RB | James Cook III | RB | BUF | @ DEN | 16.6 | 17.5 | B (21/32) | 28.2 | - | +0.05 (15) | - | **17.9** |
+| WR | Matthew Golden | WR | GB | @ CHI | 17.6 | 19.8 | B (21/32) | 22.0 | - | +0.03 (15) | - | **16.8** |
+| WR | Jalen Coker | WR | CAR | @ PIT | 11.3 | 7.9 | D (9/32) | 22.8 | - | +0.05 (15) | - | **10.6** |
+| TE | Cade Otton | TE | TB | @ ATL | 6.8 | 12.2 | C (14/32) | 21.8 | Indoors | -0.04 (15) | - | **7.2** |
+| FLEX | Breece Hall | RB | NYJ | vs NE | 11.3 | 7.2 | B (20/32) | 22.0 | - | -0.11 (15) | - | **11.2** |
+| K | Jason Myers | K | SEA | vs LA | 8.2 | 11.7 | B (24/32) | 21.0 | - | +0.17 (15) | - | **9.5** |
 | DEF | Buffalo Bills | DEF | BUF | @ DEN | 6.6 | 2.0 | - (-) | 28.2 | - | +0.00 (0) | - | **4.9** |
 
-Projected lineup total (adjusted): **123.8**
+Projected lineup total (adjusted): **125.7**
 
 ### Changes vs. your current Sleeper lineup
 
@@ -25,7 +25,6 @@ Projected lineup total (adjusted): **123.8**
 ## Injury and bye alerts
 
 - Bucky Irving (RB, TB): Out (Personal)
-- Jalen Coker (WR, CAR): Questionable (Quadriceps)
 
 ## Roster rankings by position
 
@@ -33,38 +32,38 @@ Projected lineup total (adjusted): **123.8**
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Jared Goff | QB | DET | vs NYG | 24.1 | 20.3 | A (26/32) | 28.2 | Indoors | +0.02 (15) | - | **27.5** |
-| 2 | Malik Willis | QB | MIA | vs LAC | 20.8 | 5.1 | C (14/32) | 19.0 | 77F, wind 5mph | +0.01 (15) | - | **14.9** |
+| 1 | Jared Goff | QB | DET | vs NYG | 24.3 | 20.3 | A (26/32) | 28.8 | Indoors | +0.01 (15) | - | **27.7** |
+| 2 | Malik Willis | QB | MIA | vs LAC | 20.8 | 5.1 | C (14/32) | 19.0 | - | -0.71 (15) | - | **14.1** |
 
 ### RB
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Ashton Jeanty | RB | LV | vs TEN | 17.4 | 17.5 | C (19/32) | 27.8 | Indoors | +0.06 (15) | - | **19.6** |
-| 2 | James Cook III | RB | BUF | @ DEN | 16.6 | 17.5 | B (21/32) | 28.2 | - | +0.04 (15) | - | **17.9** |
-| 3 | Breece Hall | RB | NYJ | vs NE | 11.3 | 7.2 | B (20/32) | 22.0 | 46F, wind 3mph | -0.06 (15) | - | **11.2** |
-| 4 | Raheim Sanders | RB | CLE | @ BAL | 6.3 | 12.1 | D (7/32) | 19.8 | 44F, wind 3mph | -0.06 (15) | - | **6.5** |
-| 5 | Bucky Irving | RB | TB | @ ATL | 0.0 | 15.3 | A (28/32) | 21.8 | 41F, wind 4mph | -0.70 (15) | Out | **0.0** |
+| 1 | Ashton Jeanty | RB | LV | vs TEN | 17.4 | 17.5 | C (19/32) | 27.5 | Indoors | +0.30 (15) | - | **19.9** |
+| 2 | James Cook III | RB | BUF | @ DEN | 16.6 | 17.5 | B (21/32) | 28.2 | - | +0.05 (15) | - | **17.9** |
+| 3 | Breece Hall | RB | NYJ | vs NE | 11.3 | 7.2 | B (20/32) | 22.0 | - | -0.11 (15) | - | **11.2** |
+| 4 | Raheim Sanders | RB | CLE | @ BAL | 6.3 | 12.1 | D (7/32) | 19.8 | - | -0.07 (15) | - | **6.5** |
+| 5 | Bucky Irving | RB | TB | @ ATL | 0.0 | 15.3 | A (28/32) | 21.8 | Indoors | -0.36 (15) | Out | **0.0** |
 
 ### WR
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Matthew Golden | WR | GB | @ CHI | 17.6 | 19.8 | B (21/32) | 22.0 | - | +0.17 (15) | - | **17.0** |
-| 2 | Jalen Coker | WR | CAR | @ PIT | 11.3 | 7.9 | D (9/32) | 22.8 | 47F, wind 5mph | -0.15 (15) | Questionable | **8.9** |
-| 3 | Devaughn Vele | WR | NO | vs ARI | 8.4 | 6.0 | C (14/32) | 26.0 | Indoors | +0.00 (15) | - | **8.1** |
+| 1 | Matthew Golden | WR | GB | @ CHI | 17.6 | 19.8 | B (21/32) | 22.0 | - | +0.03 (15) | - | **16.8** |
+| 2 | Jalen Coker | WR | CAR | @ PIT | 11.3 | 7.9 | D (9/32) | 22.8 | - | +0.05 (15) | - | **10.6** |
+| 3 | Devaughn Vele | WR | NO | vs ARI | 8.4 | 6.0 | C (14/32) | 26.0 | Indoors | -0.05 (15) | - | **8.0** |
 
 ### TE
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Cade Otton | TE | TB | @ ATL | 6.8 | 12.2 | C (14/32) | 21.8 | 41F, wind 4mph | +0.00 (15) | - | **7.2** |
+| 1 | Cade Otton | TE | TB | @ ATL | 6.8 | 12.2 | C (14/32) | 21.8 | Indoors | -0.04 (15) | - | **7.2** |
 
 ### K
 
 | # | Player | Pos | Team | Opp | Proj | Recent | Matchup (def rank) | Implied | Weather | Sentiment (n) | Injury | Adj pts |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Jason Myers | K | SEA | vs LA | 8.2 | 11.7 | B (24/32) | 21.0 | - | +0.20 (15) | - | **9.5** |
+| 1 | Jason Myers | K | SEA | vs LA | 8.2 | 11.7 | B (24/32) | 21.0 | - | +0.17 (15) | - | **9.5** |
 
 ### DEF
 
@@ -79,77 +78,77 @@ _On IR/taxi: Joe Milton (IR)_
 
 | Player | Pos | Team | Opp | Adj pts | Recent | Lineup gain (wk) | Value vs drop | Adds (48h) | Suggested drop | Bid |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Spencer Rattler | QB | NO | vs ARI | 27.2 | 24.9 | +0.0 | +16.5 | 68824 | Devaughn Vele | $1 of $15 |
-| Xavier Restrepo | WR | TEN | @ LV | 12.7 | 10.8 | +3.8 | +3.6 | 90160 | Devaughn Vele | $1 of $15 |
-| Quentin Johnston | WR | LAC | @ MIA | 11.3 | 13.6 | +2.4 | +4.9 | 119343 | Devaughn Vele | $1 of $15 |
-| Baltimore Ravens | DEF | BAL | vs CLE | 9.2 | 10.0 | +4.3 | +4.0 | 25884 | Denver Broncos | $1 of $15 |
-| Gunnar Helm | TE | TEN | @ LV | 10.2 | 10.0 | +3.1 | +2.0 | 225113 | Devaughn Vele | $1 of $15 |
-| Detroit Lions | DEF | DET | vs NYG | 7.9 | 10.3 | +3.0 | +3.5 | 70695 | Denver Broncos | $1 of $15 |
-| Charlie Smyth | K | NO | vs ARI | 9.2 | 6.7 | +0.0 | +7.7 | 74496 | - | $1 of $15 |
-| Anthony Richardson Sr. | QB | IND | vs CIN | 19.1 | 26.2 | +0.0 | +16.1 | - | Devaughn Vele | $1 of $15 |
-| Keenan Allen | WR | SF | @ KC | 9.6 | 10.7 | +0.7 | +4.0 | 99736 | Devaughn Vele | $1 of $15 |
-| Chase McLaughlin | K | TB | @ ATL | 7.7 | 7.3 | +0.0 | +8.1 | 23128 | - | $1 of $15 |
+| Spencer Rattler | QB | NO | vs ARI | 27.2 | 24.9 | +0.0 | +16.5 | 92528 | Devaughn Vele | $1 of $15 |
+| Gunnar Helm | TE | TEN | @ LV | 10.3 | 10.0 | +3.1 | +2.0 | 106841 | Devaughn Vele | $1 of $15 |
+| Detroit Lions | DEF | DET | vs NYG | 8.0 | 10.3 | +3.1 | +3.5 | 51813 | Denver Broncos | $1 of $15 |
+| J.J. McCarthy | QB | NYG | @ DET | 21.0 | 16.0 | +0.0 | +11.2 | 14862 | Devaughn Vele | $1 of $15 |
+| Anthony Richardson Sr. | QB | IND | vs CIN | 19.2 | 26.2 | +0.0 | +16.1 | - | Devaughn Vele | $1 of $15 |
+| Quentin Johnston | WR | LAC | @ MIA | 11.4 | 13.6 | +0.7 | +4.9 | 83776 | Devaughn Vele | $1 of $15 |
+| Xavier Restrepo | WR | TEN | @ LV | 12.7 | 10.8 | +2.0 | +3.6 | 39934 | Devaughn Vele | $1 of $15 |
+| Charlie Smyth | K | NO | vs ARI | 9.2 | 6.7 | +0.0 | +7.7 | 36392 | - | $1 of $15 |
+| Chase McLaughlin | K | TB | @ ATL | 7.7 | 7.3 | +0.0 | +8.1 | 17424 | - | $1 of $15 |
+| Sam Darnold | QB | SEA | vs LA | 18.4 | 24.1 | +0.0 | +13.8 | - | Devaughn Vele | $1 of $15 |
 
 _Lineup gain = change in this week's optimal lineup total. Value vs drop compares the average of projection and recent form against the suggested drop._
 
 ## News driving sentiment
 
-**Bucky Irving** (-0.70)
-- [Irving announced on IG he won't be playing for Tampa Bay again - DAZN](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0ZoXy0yNVhBMzczbzZ6V2U3VmdYdGRNTGVsTG1FWlJTVTc0SzVMczctbUc1LTVHZG55RC1PNDU0U1U3cW9sblFWejU1bWtuNUV6VnluTW1ySFBmWHMzeFVYQ1hBM25QV013UzRFMzlCMjhla0tsdEpTYk9WazR5Wm5oU1R3b1hSSVJSeFdMczdFNnhoci1CZVlDc0pMckZJNGhrZkNWVnJmVE9BSDA1b1dDZmZzeFl5N2dUMUhXbExiQ1lJSzhLcjY2LWFMYVJxaEU0?oc=5) (-1.00)
-- [Bucky Irving not expected to play again in 2026, per report - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLWNVUFlmVnZzcWUtVDJmVEJkLWRoSm5wTjZYdlA0azkyUWlVbDB0NHh0X3FlWHYtcDM1ZzcwQlJVYTV1azJPcVBvUC00RkpsQlU2SzM0MFJUSTVNbzM2eXF5U25jZUJKQkk3bmcyenFQMUluTTdvejhLNVEtVWhmanJycTZxR1YtTk00?oc=5) (-1.00)
-- [Bucky Irving not expected to play again in 2026, per report - Bradenton Herald](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YRzN6dUpGZldNbmlCOWhncTBjYUczb3RkWWxTVzFCazJrNW1hUEhsNkl2eTVhOGhBdTVRVjJmU2xVMmJqVV9zc2I0V1pIZFpWbHJ3TTFhaldWcVExWE5vWGVURGg?oc=5) (-1.00)
+**Malik Willis** (-0.71)
+- [Miami Dolphins Quarterback Malik Willis Reportedly Out For Final Two Games, Headed For Core Muscle Surgery - dallassportsjournal.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzhCZk5lQnhkczNRZEk4QU9kZ2swcEF3bVVLM2VJM2dndmhSdW1kak1zSDN4YVNrenZmYVVNWHo3cmdMV2pMMnIteDRhSFl1cWxidjcwOUprTTZiNDZmUmdYbUVFTDZaUmZtS3VzdVNlLTJ5YlR3NDJ4XzlVUzdkM0lOLS12RENEQ2dBN0ZSZjREelI5SGl3YmJrTXBwTmQt?oc=5) (-1.00)
+- [Report: Dolphins QB Malik Willis to have season-ending surgery - Sportsnet.ca](https://news.google.com/rss/articles/CBMioAFBVV95cUxNYk9hNmJQV25IQW42eGVLSmJ4SEkyZmZ0N2RESjZlT0ZZdjNpdVY1LTdlNGJSNlZPa05pVVdaVEtEdnBfRUQ4dGRxXzZPYWN3S1NySzRsZE5FbFIzdVRWWmpncmVxWW5BNmFBQWZyeHRWVzNXMmtHMTA5NHotVE1DTWRPdzhjNkl2UlJ2dXQtOWpYdk5WVEFMSEtvUlB0YUN6?oc=5) (-1.00)
+- [Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source says - Mankato Free Press](https://news.google.com/rss/articles/CBMigwJBVV95cUxQemY1S3ItRlJ3SEQ5YWJlWGNWN0ZIc0dyOFBCVm1vVmdZekhQVmljZ2YyVlRQZkN4YXBOejJXQjhUeS14V3hqRTVGdGJZcXR1VFhnSkJESjJlOHloZm5FWVVRVklwcDdyaFlzMWFZMjBaeGllV0hTVlZSUWNGNEpfUUU2ZFBPVDVjMXdFS3VyTEk3TVViRUtRdUZ2SmpPVlVnU0c1X3h6US1IRmIwbV83Y2RKZjZoOUNJS2hNWW5XR182elRzeHliVzczZXFna3A0cnRlTUhtVjlvaHZCSXRjVEcxQ0tkWmJTZmVjclJUUGhzSmxEQ082M3MwTDg5MG5JdnF3?oc=5) (-1.00)
 
-**Jason Myers** (+0.20)
+**Bucky Irving** (-0.36)
+- [Bucky Irving Could Miss Final Two Games of the Season - NFL News | Fantasy Football - RotoBaller](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamdnc1RCT2tmQ0JBV0VXQWFmdl9CcU9CbUFfdzNtSEJsc2lxNXdXM1BtejJQQ0ZxRjJsOXNHNGxiT2VrVTlLcERXQ0ZkTFlSdUxUZ2NteklKWHlrR1VHRE9QWlNOVmNDMFdyZjNBaE1xQWV4b1NleEZoczZIWlMwZ1RaZjZSY0dWV3JQUGdnYk1NTmcyQkdsWFhNOG5DNnJTWHVDek1OZFM?oc=5) (-0.80)
+- [Todd Bowles Gives Response to Bucky Irving Saying He's Done With Buccaneers - Yahoo Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWxQaDFzXy1NWEtCNm5UcWNPZ2QtX1RZY2tXTkpNX3NLNXFWNWlydHc4R3lzVVRIYXMyTzN2MTJ3WUFzQ3NBMVhCelBSS0xiTWVkVUtjSUMtU1FOUDFYNWxJOWpvWGhsSXBHakU5X1FWWWRkbFp0dFlHVG1KckZ4clpHZ0xyNG9femE4SGR3?oc=5) (-0.60)
+- [Has Bucky Irving reached a point of no return with the Buccaneers? - A to Z Sports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUU5KTGdBUnlLSWdBTXMtTmxGYXJKX0w4MWFDR0NUaFVfMUtwNnlOV2xnYkstQlNRcWh0NGJoUnhOeWFrOWZWZVQzUHBMc3FwM3N5X1loQ0V2WlNJZjlnOW5qSUJTRmJ1eTU4dTFRLXFYTEdsRjBnU3haTmdpOW1xbHhxVlNzeXE1aG1vWGJKdkZiT0ZMa2cwMlIyQk05UGdvNDY5RDE2OC15RU9KbVZnaGVKQTRzaHhuTUU0?oc=5) (-0.60)
+
+**Ashton Jeanty** (+0.30)
+- [Ashton Jeanty Powers Raiders Past Titans 16-10 With 100-Yard Rushing Home Finale - Athlon Sports](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRWdUM01JZ0hhRXZpSmNFcTlMaXRJNDBNTDdXdUd4ZnlpWW00ZnpkeEZPVTVBM1A5T1I0Y29SU0dKMzVfNDlxbDFaMHBCZDRwVXpyOXZGQ2JvVE9lOHBIc2tkSkJrWWszNGhzZ1VtX1Y0bnl6Y1FOSjNuS2tqVTZZYW95bjlQa2ZxMkttWFlQQWl4SElEZGtJZm04ZlYyLUloWTNPcUJEZVE?oc=5) (+0.60)
+- [Fantasy football Week 17 risers and fallers: Ashton Jeanty climbs, Derrick Henry tumbles - CBS Sports](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWnBhRFhQVU9vWGNzV2hzTng0Z2hOSFJLWmFmM19mS05CdjQ3eFVka3BVOHJMZHdueENNdXpuem1mMHZjRy13TnEwWDFvVVIta1plY1gyQmFUNlM0eVlSRlRwSF9tYzVJOUR0RU5RRTBjc3NMYzh0MGdiZkZ4bFByNkxJQ2JOOUdXRnNyVHZMVWZ1OC1udjhHWklibEJmV2ljQkdkNUhfMzJ2MFREY3FzMmZqWGlCb1loUW9qWnNkbzRONGhSLXFDMU4wcnNaWUJ1?oc=5) (+0.50)
+- [Jeanty Breaks Marcus Allen's 43-Year-Old Raiders Franchise Record - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGFremlRQ3g5UDVtSFd3emQ2Z3pvbXhrTU54LWJZaFVWZ25wSXpOeHo1LUdmYmVhV29Wa1dYbTJ5UEk4SFdiRnJwR3B3VTUzYVhuZi1SenA0aGVsVUlTQy1JRkR5bVpfbVNMVjBzd25ibzdkTGFMWW1vTkh5dXp0Vk15aWxjTEdmMmhr?oc=5) (+0.50)
+
+**Jason Myers** (+0.17)
 - [Jason Myers perfect in Week 16 - FantasyPros](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnNqSkVocENFaUxnY3hOVmU2VXp5ZTdyVldfSnRaVmhHZUhvMy1hakNuMjJLXzhvUFBtZk1YZFdyMC1PcHhrUmltRnBkSW13RHcwOW1GNGxfUm11QlY4SEtYd2ZROFk2YTNzZklmWE1LR2pqOXROejQ2dUJCQ2szN9IBhgFBVV95cUxNcnJRNHlqeHhsNVlJLXZNa2tWVVNVbmpYbUp0YWV1Z25ncUROV2hvSnZWNWIyWDNFbFkybWwwU0twZ252QXo2ZjZPMHAxdE5yOFBGWF95dG5pZzR3OUItc2dtbU83Q2VEQ1VDNFNhWTV6WDZZV25jcnJ4WGhpTVl4SDhuSEljUQ?oc=5) (+0.50)
 - [Jason Myers Perfect in Week 16 win - Fantasy Footballers Podcast](https://news.google.com/rss/articles/CBMijgFBVV95cUxOanNpVmJvWEtmOWxPWnFVc1BlNVJLMW5xdWswNU90djJJZmhGb1ZrU2huY3NsLTBxWWloSkh1RFZvbENyd09ZejNJZ1BnS2ZRbE9xLWsyaDZWY3JHVGhLWUllbmcxR05VZkc0Um1FS2diUGkzdlZ3YTJSVEFTZlItVEVpRHgyV3RGZ3dibl9n?oc=5) (+0.40)
 - [Jason Myers News: Perfect in Week 16 win - RotoWire](https://news.google.com/rss/articles/CBMilAFBVV95cUxOb2ZzMDcyZWU4SEh1TlhQWTFqSjZRZVhKWjlfd0lHTHdJM05oc194Z0tmLVdMWUtoNWxRbmFDWlhMNzREZzNLajVFNWVIU3VzZXNFcVFhSFBlY0ZvdzZQY0d2R3IyZVpXT2o0VFNsX3VqS081MTFUMkJQcEV4ZzhYOWtGNl9jdTB5QklEY3V6R3dwajA1?oc=5) (+0.40)
 
-**Matthew Golden** (+0.17)
-- [Matthew Golden’s 22-Yard Touchdown Pulls Packers Even With Bears on Christmas - gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWJWUmJwb1FpemNrOTJrMnZIaVFIa3lHNkhMS0J1eVgzMHMyUkpmWkpzcmsyaUxQQmxzZk9CSnhyMUZFdTVIX2ppQWlSbXZ4OHppQXNnbURQYTN6R3pfdUlCb2ozWm5tb3F6S21MckdqMUJudVRWdWJ0MWhPbmIxQUdDYUN3RTBzVVJ5eURfZjhZc0Rkemcw?oc=5) (+0.35)
-- [Matthew Golden scores TD in Week 16 loss - NBC Sports](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdnhBNDNiSjhiZy1saWp1czZ0d2tCLUxHbmZOX2NKMDV4N0ZhSDlYTDhOM0V4RjlCa2dtaTlWOVpfRDdZZE9tWkJ0MlZvWVE0MDhIeWtGRWlWVTZ5N3M3SUdFenVnUW9uWEE0cXpYMDg3X0lYbm9IZFI5TUMzM21HR1ZLbWtBWFR0ckJfdnM4WU9SWW81UkVQanhFTU8yUGYtR2s0TnctenFsUQ?oc=5) (+0.30)
-- [Matthew Golden finds end zone in Week 16 loss to Bears - FantasyPros](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEljQkNVZ1ExMHBVNFBvem0telpRVGN4bk4xcVVTclZTZ3YyQ1VIS05FRXRreUFYN2hWenNpRW9ONGRjR3VhaGxJUGRSMW94bDY3dXJOdzl1NmdJdC1RREVHMy0zeklvdFdHc1A0b1lxYlBvd2d0UmFSXzhsaXFXZVQ3cW9TLXg4M1BWUlFzQk5wTklaZTI4SkRrb3ZpZ3pr0gGmAUFVX3lxTE9TMFVsLTdpbFhYRGlJNGxfT2dDaFNmOEpTMzlUX21wcHc2NkFGaHZ6RnpHY0hYbHgzalFfeW1XQW5CSTBHRDJGVlRsbjJlR1lwNzJKS2ozdjFOSW4xQ0xxZWF1MVEtS3NsaHQzbW1UNEx2b29iUmdpemZzNXlsYWJiYkQzX29QMTNEX20tWjBJOVBidTlyZHYyc3BBR1RfMFE4WjlBNUE?oc=5) (+0.30)
+**Breece Hall** (-0.11)
+- [Breece Hall Headlines Fantasy Football Players to Drop in Week 17 - Sports Illustrated](https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXVmWDRnb2M3RWQycjR5ZlZqRXdqVjN4LU5LYm42QlFvaUx6T2dqTFpnVUE0ZDVHV2NDcUY0VFRaTm5sc3RyWnZGUjQ0SEVsZHNTblNCbS04ZThZWDJ5RW9EOXMzOFVsVWZnNDNNekVmU2dpZFZBTUZfRENPR1dNNmt3NUxyelJ3MElJODdMWmRUZG9QMk5ZYTlvWXhDOGlGLURuNy1DbnF2WWc1M3c?oc=5) (-0.50)
+- [Braelon Allen Outruns Breece Hall. Can You Trust Him Against Minnesota? - Draft Sharks](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUVNGcExqaXc2ajFHQjk0Mkg2d0Z5ejZfVmtBVzNXdlNEbDBIaTZCdnNIV0JjLWFWQTI0czFhbXhFV0ZnZXlDNjZXN0IxeWI1eE5KckFseE95MEluRHpwVi1DbVI0dUoxODVBTDhVWkVfRzdEWENqb2Vpakhsek50Z1BaYlM1WVhHQlB6N3FJb1FtVXlGd3hNTzBaa0tyZnI4VkljeFl1ckxvTnh6cFVwNG03N0tQb2hqT3M1d3lDLXBHS3M?oc=5) (-0.40)
+- [Jets reporters, fans are just about done with Breece Hall after another killer mistake - Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOE50OWJFS0Y1bUxuRHpzVnJKVE1vbkI4czBfaUpscGZXMVVRc055YW5OVzZ2eHRpbm8wRFd1bTFIMEtBem1fcm9FcmZna3dsZjVmY2NoVC1xQTliZGNKTDRuSDJkeHBnMW9lS1c3VFRtNWl4QWJocjR4b1N2MXhxTW9tX3p6eW5yN1E?oc=5) (-0.35)
 
-**Jalen Coker** (-0.15)
-- [NFL Week 16 Injury Report: Jalen Coker questionable, Pat Freiermuth out for Week 16 - NBC Sports](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNkJGNkFqbVNIVDZ3b3p3WW5rSGhzbmNmQ0cwNUVYcW5oU0NjWllfN2FUVzRVaDNKUVhwTXFHVHpWeTdmT0VwR3lSSEo1MktOSDdnNy1BUEg5VXE2U2xLYzhQbHc0NVdhakJNUU5xeXVlX05fSjVVcmdLSktnU3RPUy1MMmtDdC0wY1VENFNLRTdpRllENzltX3F5ekVCOVN4NnZ3YjVoeTdNbWUyaXUycUVXdHlQek5sU2ZUdGtWSWVrVGxGTnhqNkZIczUzak1HdjJWREJPd2Q?oc=5) (-0.40)
-- [Jalen Coker Questionable for Sunday - Fantasy Footballers Podcast](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVmpMdHg1WXJIeDFPdnhPTVVka3JUTFpTWF9fa2RlTThIMGZkWlV5T0VEVjdXcUhfbUVBaWRPVjhERjkyd2pqUjVNaVpCMk9oVHRRZEFDMUtnczRrOTBzaUZnNnZXQjQwb3B0WTVxZXFKalhNbXNwR1F1NUxqVXVTTUZPQWVOcjN1bXVLaXRMYw?oc=5) (-0.40)
-- [Panthers Assess Jalen Coker Ahead of Steelers Matchup - Limapagi](https://news.google.com/rss/articles/CBMickFVX3lxTE1ySnc3amdZY2pBREh3cVduYnZKUVJqeWNMTXBYSDVrelhIMWU4aVJzOFVYU21rLWwwdDRuSU4wZWZfUjBFZFNIdUpWdzRKOWUwRENYX1M0cm5QQUtXVnozUW93OXhNbFUxYmEzcGJXRDIwZw?oc=5) (-0.30)
-
-**Ashton Jeanty** (+0.06)
-- [Ashton Jeanty makes impact in passing game again - Yahoo Sports](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzVsMVk5dUpRWnRONFpub0FMZlM5QlhJLXAxVHRKOUlkNm9lc0RBYjlNOElPT21vZTgxaDh2bV83bVFMR2JicEd3RGY4RExSVno5czduanJRU2R2cTFXRHdqVG1zQ081U01RamJrRm9fMlR5SW9CakNVQW5jRGs2UVEwQXBjLW56ZUNBQ01KQWg?oc=5) (+0.35)
-- [Ashton Jeanty displays his stiff-arm strength on 31-yard reception against Broncos - NFL.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmc1SzBPN0MwdlNkaXFNc2VLcmxlUFh3N2Rpd21Na1lDT2tiT3hadzVFSXhwQVhHRUpIMXRQMEZrREFMN0t6dnJZWi13TUtQcEs3WjhralRrdnhEQ0ZiRHdKZk1kYjNOTzdrajZmSTJPUXY1VGdJWWlCX3BidWxGUGVlX2dMMTF4SzFUbndJOXp1emdCZzNQQVBOSTZ1dzNyRWo4TlZwNjBqOWNnR2c?oc=5) (+0.30)
-- [NFL Week 16 Highlights McBride Jeanty and Kittle - Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50MW5PTURObGZYelBTZ19rVjRJQW5aWjVrbHV5UG9ZeGFqZGRlOWI1eWJjVE10cVY2NmtrNnNRdDFnTjVsQjRpTHNwZFI1WldINFNCUGZqeU4zem5JbXU3TXFOWQ?oc=5) (+0.15)
-
-**Breece Hall** (-0.06)
-- [New York Jets Are Trying to Ease Out Breece Hall as No. 1 Running Back - Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUtMaEVOMWtNT2s1UWNBYnZhZlg2MTlNOGk2LUk2RURwVTlZM3Y1M0V5UGI1UXFpbDhGVlJKbHV4LUhMR2FDZjdnbUVQVGEzcy1Na2NzSkZjR1dLeWhDaUpOOU5STlkxM1NQOTQ3OEhla3BENmprVG13TnoyNmpBN2pBZFdSLXdv?oc=5) (-0.50)
-- [Dynasty Risers and Fallers: The Growing Threat to Breece Hall’s Value - Draft Sharks](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mZjZnbEE4YXpyOUFSTlBiR1V5eTN4NGFFakVBRGhWX21OOTA1cDRvdk8yOHFreERaOW12dTQ0RTZVUGtsdFlFREo0anZGWUNpTjQtMktFU2IxN1puX19OeUVodE5WS3NXZ0tzX3R2OA?oc=5) (-0.30)
-- [Kevin Byard III catalyzes a red-zone takeaway for Patriots against Breece Hall - NFL.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOFBrSENReDVaMlRaOGRVOWdXb0VqdTFZaGZMUzdjT1BTRmJHbFJNdWVoanc2X3pUcDRMUWNxQjBTSmFwRzR2M2o4dmE3UDlzcE55RU1xMG1HWWpFdU9YaV9BWFoya1piMTVIRHlidE84TW9ZRXRVMWUwbmE0SS1pUUFWUHpjTEtZOUNhY0NQWERaUERFeFNtTmthbG5wQVk3WGVXVVAtZVA?oc=5) (-0.15)
-
-**Raheim Sanders** (-0.06)
-- [Browns' Raheim Sanders: Role reduction for Week 16 - CBS Sports](https://news.google.com/rss/articles/CBMingFBVV95cUxQc19TYURadFkxOThzc25CbHlmYlFNeVp2Z1ZJUGRLS0FvdXhwTXQtRUdxMFN4X2pzWDRBNFZwbWVBczVaVkV3N3ZZMWJXYWlaVGZaSEtQbWZXcEpCS2cxUVl5U2ZHNTkxRWs3YWUwNDRlOEIxYkJRcGFGZHhNTGVKUzVsZF8wR2tnV3F2TVQ3TXdOQlFyOHpiLS1JYlVJUQ?oc=5) (-0.50)
+**Raheim Sanders** (-0.07)
 - [Raheim Sanders News: Role reduction for Week 16 - RotoWire](https://news.google.com/rss/articles/CBMingFBVV95cUxQdkcwb0ltamM0RnF4M0hTUTZ2a05UNmJLNlVOdWU3MmJnRkNFR0hZaVBPUzNTWFpGS3hJNGd6dGRoYV9NNnJad1NrOGhudWthWUpqamE4anBjVVJPVTloOUhKVHYtaEYtQW03M25tNkpiM19SbXBySjA0WG15M1hxRXhsQk1hVVFjMXBBYWljN2ZnUkhGNWhoWmVMczctQQ?oc=5) (-0.50)
-- [Raheim Sanders or Tyrone Tracy: Who Should I Start in Week 16? - RotoWire](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFRxR0hza3VvbnlWYkk2aHY2WTNrODZQOTh3MDY2c3FaaDI0LW9hRk1oeFZNMFpGcWJ4NHhURGMxX2oxYnM2XzAtdExTSXdzRjJPNHNreFcxMWNkSDd2b2lYSHNYM3B1M3phRnF3LXRSMUh0VDNDLWtGYW0zRFk3ajVoOEU3N3o2RjE4?oc=5) (+0.00)
+- [Browns' Raheim Sanders: Role reduction for Week 16 - CBS Sports](https://news.google.com/rss/articles/CBMingFBVV95cUxQc19TYURadFkxOThzc25CbHlmYlFNeVp2Z1ZJUGRLS0FvdXhwTXQtRUdxMFN4X2pzWDRBNFZwbWVBczVaVkV3N3ZZMWJXYWlaVGZaSEtQbWZXcEpCS2cxUVl5U2ZHNTkxRWs3YWUwNDRlOEIxYkJRcGFGZHhNTGVKUzVsZF8wR2tnV3F2TVQ3TXdOQlFyOHpiLS1JYlVJUQ?oc=5) (-0.50)
+- [Browns' Raheim Sanders: Limited role in Week 16 overtime loss - CBS Sports](https://news.google.com/rss/articles/CBMirAFBVV95cUxOeWYxNHRyWnRHa2VDc0FSczlCMHRkbkpMYWJqdmZ5MlQ4al9leklUaHp5TzJEVjdVcERSZ1VWaWNWTUplank1U2NBbjJYWXV6U0dCWlQ2dXA5OHp6UnVKV0plOGhpR2ZSODM5bFJET2tsME9abC1idmtvZTZ1dGtCN0tBSDZvODliN0hTTlYxaG9vejIwZjkzVE9QcFZuNWZzUEFicV9yOTZsR3Vk?oc=5) (-0.15)
 
-**James Cook III** (+0.04)
+**Jalen Coker** (+0.05)
+- [Jalen Coker Finds end zone in win over Pittsburgh - Fantasy Footballers Podcast](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3R1QXdVbXVHSzQ3S3BJZkdCVE0zWXJuT2d0YmZkYWx1Skh4RmJmZnFBcDExRG9iNHp6WnoxYXBtZGtCRnY2MDQtbm1WcHI4T1cyd2dScVBxSk1obENBVGdPMFh5RnhrNl9MU291NXBuRUE4SFRhQXIzd1ZwdFV6WDBSdXNaelBoXy1jdTZlTHpRdE5VbWh1ekRlNjY1RUZydVE?oc=5) (+0.30)
+- [Bryce Young finds Jalen Coker for a 4th-down TD to extend Carolina's lead - ESPN](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVQ3M2R3ZGZNTkQxR2g4dVB1QWRrLW84SGxSVm5oenFUUDA3Z2hiOHNfWTZlY3YxeHVoTWFzbzI5b3ZLSWliRWRTTGhNcTQyZFFwWGk2bGVGTE9adEdZUEF6b19kdWxxSEhBdVpFeGlvX0M3VmhFcndHLXFpMUlJckEtMFQyX2xTdkdheHN2MEpITUY2TGxleVVacXE2Wl9MMEVfQ1FR?oc=5) (+0.30)
+- [Young's fourth-down TD toss to Coker extends Panthers' lead to 16 - NFL.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGg1Qzd1bTU3N1ZNNmhXOGNtVm1nRlQ5ZXRKTV96M0lNXzE5M0tTd2dRbnZWLVRSclFEZXZjTEp2ZUJSN1RPaXFpaU1wRjZVbzB2akpZMHdraHMxNzNpRHZWQ1dBSmEwSmlkbHB4aFRpaTYwWWJ0R0FzOEpqQW81TGJHVzhEUUFaa0lCcmRHLVFETGVJdWc?oc=5) (+0.30)
+
+**Devaughn Vele** (-0.05)
+- [Devaughn Vele quiet in Week 16 - FantasyPros](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUFpxNGxVSmYtOWhrd2Y1bFh5Mi1IVjdRWDA0U0JMdWNWSU10QWRLVTgzeEV1LUtWUG1xWVlYRmEtRkN5eWgyN1k0NzFNX0dWbDVCRE5XdURQZ0VhUFBMbGhjcDYzTkxJdEdtY0JuX1hNVWs2N0N6Y1cwTTM2SkJmMtIBhgFBVV95cUxNa3lsQS1oc0dKcXlpZWM4WnJhU2F5RFpNM0xkTzYxRVlPRGFlQzlmQzl2QXVVRWpaZnVNck5OWDNwYXdrZlBUQlRfTmIyZnVlZmdFODFoOEtQU3ZaLVVROXo3c1RPcjI2NXJkaXBDQTVEVjVwV1NRak96NWdCRjhrOGdYUlhudw?oc=5) (-0.30)
+- [Vele does little in Week 16 win over the Cardinals - NBC Sports](https://news.google.com/rss/articles/CBMitwFBVV95cUxORzY3Z0xtQU9QWlBkN0pEdHA0bGNsTS16Q3ZGSG83OWE3Y0lUeUFiYUJWQ2RicWswVTVFZ3NtLXVRODNCYlg4VTl2OVBfZGFUVHFCR0RhOWEtanBMVmtiejZ2T3dxMFBqWV9VaDE1cmNMZHpIdDFiZEJPNDZQOUw2NFhnWmxlNHhSalNtOF9Td0tpZ2RWQ2dSWV9weElQdElrQ0ppNUpicXF5ck1QOHBBQWNvNjgtSUE?oc=5) (-0.30)
+- [Devaughn Vele not a big factor in Week 16 - Yahoo](https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3FNODc2RllUWTRJLVIwWFBGcENsSTNRUndoRU56SVIwckNQMzZUazBoNXN4N05yZDIzOXhacUt2VDUyVHgxWXItalk3RWdJNHVtWGFubjBDN0dzZTFOckp1YW1qd0xWUUk5ZFQwc2V6c0lMRXFRWm5WNGpqZEdyR0xB?oc=5) (-0.20)
+
+**James Cook III** (+0.05)
 - [James Cook Makes Buffalo Bills History Never Done Before - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOG5vWFl3NlN4VGVYNlZGaF9XeGxyZkpGZlc5bTAyZUtSamRaUm9oM0RqNkxoVXFSVDNVOU5iemppb0VTUENubGdiNi1tVzdEZkZLNlBtREpnbHpiazlFcElxOXRUdFBFX1o4TGtRek5sNzBVY3FXYWx4bTVPMkdGQ3hPZmRxUWNWSjV3?oc=5) (+0.40)
-- [James Cook Makes Buffalo Bills History Never Done Before - Heavy.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3B4SWt1SFlQZmZWcHExSnhndUlSdGdTMFQtV2Q5YkZJMmtoSV9nRm5zMmo2aHJIWHVDcnBnQW1oM2UtMFVJYXNPUGZJOGpQRXJHWXZqQS05Y2wwakNWUE82X240MGd3dm9WYzVDMEUzOXE1eFN2TUE4TmliNEl5TXU3am9NOEoxRnduSlJjN3N0OWozMGFpanpyaGtJa3pRZVE?oc=5) (+0.40)
+- [James Cook Powers In for Buffalo Bills Touchdown - CBS Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmQxZ2Y1RnU1ejhVZWFCcTlDLWRJV0RZY3lEODhyNGVTZXB3ckc2N0ZQcDVuZjh1dTktUWp5TUpLbTE4T2ROcjBRRjNlQ083dV9CS3FoMXcwMk1jZGcxVkp5cS1OdGhxZ1ZtMGtBeEJXdEdoNnRCWGo2VG44a3VnYzF6enB0MkJONWtTaTVXcVJMaUs0?oc=5) (+0.30)
 - [James Cook Gets Alarming Trend After Bills Christmas Day Win - Heavy.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWJkQ0FfNy1uTmF5WDhuY05jWUtvLURSTjNsQ2htaHA4VGJPVmtxcWllQ2ZQdE1mVDVSMl9iMURmMzhia1o1WGNLUkZ6RU1wQjc4RVhHZkZYMXRnS0trUktkWlRUTV9TVG9Fb0ZfbUlMZVNEZG9IZnB2TWV4THZ6ckJNYw?oc=5) (-0.30)
 
-**Jared Goff** (+0.02)
-- [Jared Goff Is Saving His Steadiest Season for When the Injured Lions Need It Most - Athlon Sports](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdmQ1U2JQeEszeUZwc05Fel9EWGQtTnQxbUJ1X3dVYmVobjluai1LS2I3Q3Y4OU9jWjhCV2V6WHIxTUFjdDVpZVNHVEJ5M2trLTRGUElvVG9lUVRpM3NhTVNtRGd2NXh2dUY2RUFYTGxoRVk5REJIT0RSQWxZRnZvZXljQl96UW1JYUd3ekx0SVlXSWJzWGdndHl4T242aS1GUnJXRUpiMWNkXzBoVk9qdlZLSGxLcjI5NVZPb3d4TDlkUQ?oc=5) (+0.30)
-- [Lions’ Dan Campbell drops ‘fine wine’ truth bomb on Jared Goff - ClutchPoints](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZm9Sb2JRYlpPVjZpY1FkSHdLWFJXYmlsdVBDQzZGYmt1QTM3bEIzVXJmV3lOaVFieERFVTlsZ0w2T3RNVENubVUxSzJxQ2R4VjlWZ3U2ZVJCZTVDMWZQYmV2TF93TE0wVXkxUElxQnVYejYxbWNQdTMzQ01mQTNPQWtrRzUwTndmN3hYaw?oc=5) (+0.10)
-- [Lions' Jared Goff Gets Wild Elon Musk Inspired Gift From Ex-Illini Luke Altmyer - Yahoo Sports](https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2NaLXdpOHRTX0REaHphTTRkNTFzdWRkSmR6Mi0wNUlkSURGSUpQbEJNclZRdnU1VjZ3RWVLeG5WWjNSVmt6UmdBVmt1bklQbDZQaW00UjBzaFNfWGRuRjU0YklrVW5pd0U1bWgycHg4N2FWb0pKQXhxNUhtNk1meDhiSFRmQQ?oc=5) (+0.00)
+**Cade Otton** (-0.04)
+- [Cade Otton catches just two passes in Week 16 win - FantasyPros](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaEd2Sm5BTFdUbjZnMWFMcTA5cUVNeFNjZDdwQ1duUlNJU25fQV9IMlNJU0ljQW9hYU9zLWJpenZPUzk4TDlPT005X1R0c3B6eXZfNTZYZ180bmJ5UFI1S3JXN3czaXFsRHU5Wk1ETlAzWlYyNV9pNjZxdng3bTByUzJyTjNGYW1vZ2ZodlB2VVZNYkcwZDJpTUpn0gGfAUFVX3lxTFB6SGtGU3pZZEk2aEFxeGUxT3B2ZUhQd2l4YkVZUjFnSFFhN3dYMnhoOWdzcU1zVG5FSWtuRndjZ2RWd1dLN2lfR21JNzE4VEFIM3ZfdkJ1Z2dJR1RKZTk3bFRZZW5XQmZndFlLd0RGQ0hWZTZNd1F4bEdPZ0w3LUdWc3NjTk9GLWlYWHlreG9BLW1xMVNmZVhVS1hjWWRIaw?oc=5) (-0.20)
+- [Cade Otton Two snags in victory - Fantasy Footballers Podcast](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmJxckJ2bEswWk4tR0hNUGttXzV2dWRfVG5fQ2doLTNqeDlyMHphYnp5N1NlTDFZdGFUVFJybWFtMHk0bHVsa05UckV1OThpS2NBWXdGQjJpcklJMGN6dWVHeWU5Q28tM05hWWxjTkFIc3M4aXZUTlczWFV4eEYxenh5YjN5S3pIekE?oc=5) (-0.15)
+- [Cade Otton News: Two snags in victory - RotoWire](https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0FGbll3U0RMdm1oeFd6LUdQNnhxa2ZIZjFNd2hIUDhGMnZuT1p5MzQ3aDBwRnZkRF9kTUNzdGFyeFA2RUZIUVBLR0xDM2Nnb2JoTjZ4T0M5WGtEbE1jZm1PWlNLa1hhUG5sOHJrRUFUVXhYMm4yTkR1SjZzLVR0c1I0VUE3N3JreHlUdUVjM0Y?oc=5) (-0.15)
 
-**Malik Willis** (+0.01)
-- [Malik Willis off the injury report for Week 16 - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUEJJbFBqZC15cHpYcFFFOE1scFd4ekVIeHFpQy11MW9XM2pTM2lvNkppS29fNURDbmtaNGVvdFhvbHd1RTgyamxKTmEyRmduYnQwcGlZSWE4bDd5YUpHZThVNWliRUU0amFqRUVPMmd2eDBFN3h5cmNKcUVMQlUxY1J6bG12WmFLakFB?oc=5) (+0.30)
-- [Malik Willis' 22-yard strike to Caleb Douglas gets Dolphins inside Chargers' territory - NFL.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkd1VkdUZklYbm1YRGw1M3ZsYTczVEdHS1ZTb3VUeWNQRlFrSmVQaExRdlJHaFNVMmpTU3ZvdDhzNDE3Y0ZWNk5pN0NRR2Z1ZzJyRVVDOEswaGZsNFFrbXB5OHpoeE5RbVhvX1RBTnFFcVF0N1VXc2JSbkxJS1RkVTFVWkRJdHRrS21faEtuM2ZnU2xzUV9CNkw2a2ZJQlJ2RHpLVDhua1UyWk0wNnZnTw?oc=5) (+0.20)
-- [Malik Willis' sideline strike to toe-tapping Chris Bell gets Dolphins inside Bolts' territory - NFL.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXU1dDlhajdWOXo2czgzM1BJNzRHQURub0F5SGxBbm5abWVuTVRBRFpuMnB4ekRfZlZaTEwwa1FPUkRFSFhzSWVFSUQxZGhmbzhkcjltcFpsVmJ3d0pBTVhoQTVXRDJpR2l5aEdVdXlQV1NoWkdMQnp0T21UWlVidTl6cE9LQVhOMDhUSWR5VWVqdWZNa1piTWs2YUROUFVSSFNEa3lOVmtUaUc2VktFN3hkUlNQTXRMc2c?oc=5) (+0.20)
+**Matthew Golden** (+0.03)
+- [Green Bay Packers WR Matthew Golden sets TD catches mark for Texas Longhorns in NFL - Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmdQVU9Wc25nSk1va29uNkNMaFRwYlJjS0R0ZjhYTUVDU1hKSk1ISVF2RU50MHRLbE5NcF9qR2FXWDNxT05HWDVSUlRRaTYwaXE5OG51Tkx2LVY2Sm5BQXhNQ2FEa1RXTUZiMWZfRXRMcF9jclA2SGdkeVJTVl9ncUFjTlFiLTBB?oc=5) (+0.30)
+- [Former Longhorns WR Matthew Golden makes history for Green Bay Packers - Longhorns Wire](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYzZjZVNmamZIdjZSNlFNdVRkall1XzZpZXgzTEFzN3Jld1AxZDA2dVdoVnJ6elJxSnlsM1d0Si1SUmdkdXhucXlpRGx3OUluRGp0NHZMRDZQdTBKdmNkLXc4RVVpQ1RCS0Z4LU1KVDFMTEVINTFfOUxNZVhOZEJ1cnVSYlhxTFZLZk0yNi1GbnFXOHBOdGphZktlQ1BMbU91SkIwRURyNFdPWjNhVmh2R2pxNW1PNDczX01CMXg2U2lZNmVOVVdlTlBkSXlWdU1rOVhZaDA5MFVLT1V6bFB4NUI0S2NlektEcHA4RTNiQjF5NjEwTWhjS0RKc1FXdw?oc=5) (+0.15)
+- [K.J. Osborn or Matthew Golden: Who Should I Start in Week 16? Fantasy Football - RotoBaller](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUG96WlRobmFHb0pOSnRyNVJQaHhnWjA5QVZFWHNaTjJoUnBvc1prZHhHNjhqTVlJMTdYQ3VZYVR0OHpDNUJIR0NkMGZZWjVzeW5tZ1pFZE45U3VfUnJnbVBBRHNFVW5mZ2s0OUlPOVNqTkwtT1hpcTVBWUFvWm14cGJNMUROVEFQckpUTGxzRzlFcFo3SjFUVFljY3dSUE1oWm9QVm83YVFyNXZkNnBiQQ?oc=5) (+0.00)
 
-**Devaughn Vele** (+0.00)
-- [Devaughn Vele or KC Concepcion Jr.: Who Should I Start in Week 16? Fantasy Football - RotoBaller](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaEpVY09XajlSa2R1OGVOT1I2SWJXMTNtT0UtYjdnSXZBUmFER001Smp6LUlqb3hKem01TDhfUUl4VW9SNXdIUzF0VDF2M3ZOWTBkeDZ5RlJYbGRwa0JVbmpMbF81Z1BnWUZPVmxWZ0dBemlkTkt6Z2ZFdll1ak9GZUJzSDBncF9tbUhzRDBPSEhsd1JfUVdFZ1o2VUliVGQ2Z1d3blJadV9tN0dXQU8xWmtHNm0?oc=5) (+0.00)
-- [Devaughn Vele or Harrison Wallace III: Who Should I Start in Week 16? Fantasy Football - RotoBaller](https://news.google.com/rss/articles/CBMivAFBVV95cUxOeTF4N0I5bkw1Z041UjY4SHRYM20wa01NbUxpbF9sN2xPaDJmbkNia3VvOE5YZC1adWFjWEtEN0dUeVVpZHZPN1JuZ1pvejJwU2oyckQzVnJkMVFXZXp2Rk9pVEwwSVppSHgyeWRuX21VUkc5Zm5mLWJOLTdPQ3BlUVJZcHYzNERLTjlxTjI4cEVmTmFyOVBqSmlMMXBtX3VjTXRkaERjc0hwS3g2WXhEa0dEbjVmTTh1bDI1Qw?oc=5) (+0.00)
-- [Cedrick Wilson Jr. or Devaughn Vele: Who Should I Start in Week 16? Fantasy Football - RotoBaller](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjYwbW5oS2duZnhjeG81YzZSWTR0VE0tZVkzZkV3LWltaTJfR3daVlYtYUVMaG8tRFREM2pFNHZQcFR6Z3lXc29rVkU5eXBucXNfbWFyWkxlLU9JWmRvTk5IV2ZLUDZoMHl6cTk0SjFYV0ZsMDBBSG1mWUNmZW1iLUFqRU5pelBJOHQ1UzVRWklVaVZUWFQyVzZ3T0g5c1BhSGVKNmRNcEMwQXl2bUtMeThsMk8yOW4y?oc=5) (+0.00)
-
-**Cade Otton** (+0.00)
-- [Cade Otton or Javonte Williams or Rhamondre Stevenson: Who Should I Start in Week 16? Fantasy Football - RotoBaller](https://news.google.com/rss/articles/CBMizwFBVV95cUxNR3dZTWp6MFZsdTR0YlFEaEl3V2lSMk5pYzB1VG1VOU9HQ2EzZjRNUkw3T1gyazQyOEM1UmZCY21ycGZnY0p0LVdVV1F6VWVJdU5qZE9tTW02N01KLW9SV2huWHNUbTczVmYxVExYUWxHQi1lc2QxcFlXWHdTVFJVWnptTENkZjVZS1NNQUx4eTlRY0drQnh3WmVYQ3hGWUpnSldTV3U2Q2pqOGJqc2owRnNobmhhbTEtdUVreWJHaGJUa3A2a0MzM2lsUFpzcWc?oc=5) (+0.00)
-- [Cade Otton or Ted Hurst III: Who Should I Start in Week 16? Fantasy Football - RotoBaller](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVzk0Z3BZYnFlN2RFem5MQ2paSXZPUjd1T1k0eW1QcVhPamJpb3Z1RjZEZWpXVk9qbkkxaWRjR1ZIbUk4OEpwbWdmM1JIRlZfeVBXcmRlYzdiVHd0aEhnei1FUHhwTnM5bmx1cWtIdFh6Z0lxR1JFdXlkYi1vZndKRGxOdFR1OTY2ZENmdDFuUkpYSU40djJuVTBvTFZmLXMwaTdkZ0UydEwxMXFvNXBB?oc=5) (+0.00)
-- [Aidan O'Connell or Cade Otton: Who Should I Start in Week 16? Fantasy Football - RotoBaller](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmU4QXZMM1Bacm5Sb3ZnZDhaSUZPQ05MQlhXNkY1aGk3em5YeGlNdjNiQkdRdU11V0VCcjVPOTJxNFVWbXRJVkNmTXJQdFJKU05HTlMtcnoxelM4RmlvX0V0RFVsZ1dNLTZ4c3M2T2dCRVRqY3NsUXFXWElLU0xYWEpjUDFzMm9icmdBVWs2SnVtV2Y5T0doQ2k3ZndlaFQ1aEVkdEs5eDcwUENYb0Fod1l3?oc=5) (+0.00)
+**Jared Goff** (+0.01)
+- [Fantasy Football Ultimate MNF FanDuel Showdown Lineup Featuring Jahmyr Gibbs, Jared Goff and Jameson Williams - Sports Illustrated](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaUI0Zzl4bEhkM1FiVDdDbUxaSmR5QVFIM3RNWEplT1hlSGNac1dVTm5jc29SYUstWDhKWmswdHlTWGhqNGk1Zkc1UWdCU0w0YmxCNWpFUXpLTEJYc0VOZGxRUVFpS3hORmwyd0huaktndVU4OXAwR1pLaDRtUUFmNS15dEkyRlgxOTZfdHB1NUNXSzREbGhaVzlQY1dUeVNLMDZCTnRJQmR1cWdLUjIxM1dNODNWU2c0ejJvX2VmZ0FlcGpvNW8xSDA1QVhIcTNGNVlzYmw1UWFPXzZ1?oc=5) (+0.15)
+- [MNF Week 16 Giants vs. Lions Passing Prop Picks for McCarthy and Goff - TheSpread.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEVlQ21HVGpRN1FlWU1qeDVCMEs1M25Ud0tLQldJS3F5SnJpUEt3dTJPNzhZYllRelBEMktmUWtmRl9zYm9jWHlrZ25QN3N2ZjBFQmtSWllubTEtMGxPdHYtS0FuVFlDSEFZN3B6U1FOZ09tclh6VnZ2Tm9UMUR5NGRXTW43dw?oc=5) (+0.00)
+- [Jared Goff Player Props | Giants vs. Lions Prediction - Action Network](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd0RFbldWWTh1WFhxYS1iMWVjdmlDMk9yS2hPaVpsVVhLVXR4dHJrcVAyZjk1ekczbV9xV1NsUTFiVkxZd0tVNnVfLXRQQ0swLXVCUzNGbTFmTXJfeGdKLXFaRVVpcHVTangtSHMtazg4U1dzZ1lxU0U5eDQ4NUFQdjlTMWhzXzF5QTdadnpsM0d5bzI2OFVJNU0ycUZHb0xDdUhQeHNVWmQ1YjlOdWRUNG0yZDZJZUhYbEEtZ1BFcUYtYVVfdTNEQ05GUFNBcDVFQ1BwZi1qQ1RXTGVfNzNWUU5ITEhjTlUyVl95LVVNWGR0YVow?oc=5) (+0.00)
